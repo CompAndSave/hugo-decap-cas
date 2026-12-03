@@ -136,4 +136,4 @@ Once a week is a good habit. Print a short page with both black and color so the
 
 [How to Do a Printer Nozzle Check? | CompAndSave Guide](https://www.compandsave.com/blog/posts/how-to-do-a-printer-nozzle-check-compandsave-guide.html)
 
-[Printer Maintenance Tips to Extend Lifespan | Guide 2025](https://www.compandsave.com/blog/posts/printer-maintenance-tips-to-extend-lifespan-guide-2025.html)
+[Printer Maintenance Tips to Extend Lifespan](https://www.compandsave.com/blog/posts/printer-maintenance-tips-to-extend-lifespan-guide-2025.html)
