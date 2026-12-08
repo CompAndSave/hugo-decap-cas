@@ -1,5 +1,5 @@
 ---
-title: Common Printer Problems And Solutions | CompAndSave 2024
+title: Common Printer Problems And Solutions | CompAndSave
 date: 2024-07-03T01:32:00.000+08:00
 authors: Trisha Olivar
 featured_image: /blog/images/common-printer-problems-and-solutions.png

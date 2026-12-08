@@ -210,7 +210,7 @@ Compare cost per page, consider high-yield or compatible cartridges when appropr
 
 [Compare Ink Cartridge Prices For Printers: OEM vs Compatible](https://www.compandsave.com/blog/posts/compare-ink-cartridge-prices-for-printers-oem-vs-compatible.html)
 
-[Printer Ink Cartridge: How You Can Save Up to 80% in 2025](https://www.compandsave.com/blog/posts/printer-ink-cartridge-how-you-can-save-up-to-80-in-2025.html)
+[Printer Ink Cartridge: How You Can Save Up to 80%](https://www.compandsave.com/blog/posts/printer-ink-cartridge-how-you-can-save-up-to-80-in-2025.html)
 
 [Are Compatible Ink Cartridges Safe for My Printer?](https://www.compandsave.com/blog/posts/are-compatible-ink-cartridges-safe-for-my-printer.html)
 

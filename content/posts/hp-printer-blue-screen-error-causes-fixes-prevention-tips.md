@@ -193,7 +193,7 @@ Using low-quality after-market ink cartridges can cause miscommunication between
 
 ## **Related Articles**
 
-[Common Printer Problems And Solutions | CompAndSave 2024](https://www.compandsave.com/blog/posts/common-printer-problems-and-solutions-compandsave-2024.html)
+[Common Printer Problems And Solutions | CompAndSave](https://www.compandsave.com/blog/posts/common-printer-problems-and-solutions-compandsave-2024.html)
 
 [Fix HP Printer Code Errors Fast: Easy Solutions Inside!](https://www.compandsave.com/blog/posts/fix-hp-printer-code-errors-fast-easy-solutions-inside.html)
 

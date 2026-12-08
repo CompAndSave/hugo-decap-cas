@@ -1,5 +1,5 @@
 ---
-title: "How to Change Ink in Epson Printer: Step-by-Step Guide 2024"
+title: "How to Change Ink in Epson Printer: Step-by-Step Guide"
 date: 2024-07-03T11:11:00.000+08:00
 authors: Trisha Olivar
 featured_image: /blog/images/change-ink-in-epson.png

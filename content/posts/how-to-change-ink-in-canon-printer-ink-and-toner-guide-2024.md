@@ -1,5 +1,5 @@
 ---
-title: "How To Change Ink In Canon Printer: Ink And Toner Guide 2024"
+title: "How To Change Ink In Canon Printer: Ink And Toner Guide"
 date: 2024-07-03T10:04:00.000+08:00
 authors: Trisha Olivar
 featured_image: /blog/images/how-to-change-ink-in-canon-printer.png

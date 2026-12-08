@@ -1,5 +1,5 @@
 ---
-title: "How to Clean Printhead: Automatic and Manual | Guide 2024"
+title: "How to Clean Printhead: Automatic and Manual Guide"
 date: 2024-07-04T01:59:00.000+08:00
 authors: Trisha Olivar
 featured_image: /blog/images/how-to-clean-printhead.png

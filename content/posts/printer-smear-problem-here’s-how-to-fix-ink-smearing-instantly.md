@@ -143,6 +143,6 @@ Most printer smearing issues can be solved without buying a new printer. Fixing 
 
 [Stop Printer Ink Smudging: Easy Solutions for Perfect Print](https://www.compandsave.com/blog/posts/stop-printer-ink-smudging-easy-solutions-for-perfect-print.html)
 
-[Common Printer Problems And Solutions | CompAndSave 2024](https://www.compandsave.com/blog/posts/common-printer-problems-and-solutions-compandsave-2024.html)
+[Common Printer Problems And Solutions | CompAndSave](https://www.compandsave.com/blog/posts/common-printer-problems-and-solutions-compandsave-2024.html)
 
 [Printer Printing Lines: Your Ultimate Troubleshooting Guide](https://www.compandsave.com/blog/posts/printer-printing-lines-your-ultimate-troubleshooting-guide.html)

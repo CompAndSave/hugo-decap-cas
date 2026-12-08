@@ -162,6 +162,6 @@ Exceeding the ADF’s 50-sheet capacity can cause paper jam errors, skipped page
 
 [Printer Wrinkling Paper: Top Causes, Fixes, and Prevention Tips](https://www.compandsave.com/blog/posts/printer-wrinkling-paper-top-causes-fixes-and-prevention-tips.html)
 
-[Printer Maintenance Tips to Extend Lifespan | Guide 2025](https://www.compandsave.com/blog/posts/printer-maintenance-tips-to-extend-lifespan-guide-2025.html)
+[Printer Maintenance Tips to Extend Lifespan | Guide](https://www.compandsave.com/blog/posts/printer-maintenance-tips-to-extend-lifespan-guide-2025.html)
 
 [HP Document Feeder Not Working? Here’s How to Fix It for Good](https://www.compandsave.com/blog/posts/hp-document-feeder-not-working-heres-how-to-fix-it-for-good.html)

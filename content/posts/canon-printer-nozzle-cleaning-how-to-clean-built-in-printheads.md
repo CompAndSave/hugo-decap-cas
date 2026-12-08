@@ -206,4 +206,4 @@ Yes. Printing regularly, using quality ink, and storing your printer in a suitab
 
 [How to Calibrate Canon Printer and Stop Ruining Your Prints](https://www.compandsave.com/blog/posts/how-to-calibrate-canon-printer-and-stop-ruining-your-prints.html)
 
-[How To Change Ink In Canon Printer: Ink And Toner Guide 2024](https://www.compandsave.com/blog/posts/how-to-change-ink-in-canon-printer-ink-and-toner-guide-2024.html)
+[How To Change Ink In Canon Printer: Ink And Toner Guide](https://www.compandsave.com/blog/posts/how-to-change-ink-in-canon-printer-ink-and-toner-guide-2024.html)

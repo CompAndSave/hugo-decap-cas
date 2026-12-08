@@ -211,4 +211,4 @@ Proper storage and printer maintenance, like changing ink in Epson printers and 
 
 [The Best Printer with Cheapest Ink Cartridges for Ultimate Savings](http://compandsave.com/blog/posts/best-printer-with-cheap-ink-cartridges-our-top-5-picks.html)
 
-[How to Change Ink in Epson Printer: Step-by-Step Guide 2024](https://www.compandsave.com/blog/posts/how-to-change-ink-in-epson-printer-step-by-step-guide-2024.html)
+[How to Change Ink in Epson Printer: Step-by-Step Guide](https://www.compandsave.com/blog/posts/how-to-change-ink-in-epson-printer-step-by-step-guide-2024.html)

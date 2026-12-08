@@ -1,5 +1,5 @@
 ---
-title: Printer Maintenance Tips to Extend Lifespan | Guide 2025
+title: Printer Maintenance Tips to Extend Lifespan | Guide
 date: 2025-05-22T01:30:00.000+08:00
 authors: Trisha Olivar
 featured_image: /blog/images/printer-maintenance-tips.png
