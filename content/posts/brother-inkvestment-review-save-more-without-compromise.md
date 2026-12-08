@@ -164,7 +164,7 @@ Brother printer INKvestment tank systems reduce waste by using refillable tanks 
 
 ## **Related Articles**
 
-[Brother Ink Tank Printers: The Ultimate Guide for 2025](https://www.compandsave.com/blog/posts/brother-ink-tank-printers-the-ultimate-guide-for-2025.html)
+[Brother Ink Tank Printers: The Ultimate Guide](https://www.compandsave.com/blog/posts/brother-ink-tank-printers-the-ultimate-guide-for-2025.html)
 
 [Ink Tank vs Cartridge Printers: Which One Saves You More?](https://www.compandsave.com/blog/posts/ink-tank-vs-cartridge-printers-which-one-saves-you-more.html)
 

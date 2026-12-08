@@ -203,6 +203,6 @@ Remanufactured ink cartridges can perform well when properly produced. Problems 
 
 [Remanufactured Printer Cartridges: How Are They Made?](https://www.compandsave.com/blog/posts/remanufactured-printer-cartridges-how-are-they-made.html)
 
-[Are Remanufactured Ink Cartridges Still Worth Buying in 2025?](https://www.compandsave.com/blog/posts/are-remanufactured-ink-cartridges-still-worth-buying-in-2025.html)
+[Are Remanufactured Ink Cartridges Still Worth Buying?](https://www.compandsave.com/blog/posts/are-remanufactured-ink-cartridges-still-worth-buying-in-2025.html)
 
 [Canon Printer Not Accepting Ink Cartridge: How to Solve It Fast](https://www.compandsave.com/blog/posts/canon-printer-not-accepting-ink-cartridge-how-to-solve-it-fast.html)

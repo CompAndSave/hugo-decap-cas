@@ -125,4 +125,4 @@ Most bottled ink lasts about 6 months to a year after opening. Keep it sealed an
 
 [Printers With Refillable Ink Tanks: Our Top 4 Picks](https://www.compandsave.com/blog/posts/best-refillable-inkjet-printer-our-top-4-picks.html)
 
-[Brother Ink Tank Printers: The Ultimate Guide for 2025](https://www.compandsave.com/blog/posts/brother-ink-tank-printers-the-ultimate-guide-for-2025.html)
+[Brother Ink Tank Printers: The Ultimate Guide](https://www.compandsave.com/blog/posts/brother-ink-tank-printers-the-ultimate-guide-for-2025.html)

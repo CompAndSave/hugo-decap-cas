@@ -1,9 +1,9 @@
 ---
-title: Best Cheap Printer Ink Options for HP Printers in 2025
+title: Best Cheap Printer Ink Options for HP Printers
 date: 2025-09-25T01:05:00.000+08:00
 authors: Trisha Olivar
 featured_image: /blog/images/best-cheap-printer-ink-options-for-hp-printers-in-2025.png
-description: Looking for cheap printer ink for HP printers in 2025? Discover the
+description: Looking for cheap printer ink for HP printers? Discover the
   best affordable options that deliver high-quality prints without breaking your
   budget.
 tags:
@@ -16,38 +16,42 @@ tags:
   - cheap printer ink
   - HP printer
 ---
-{{< embedImage image="/blog/images/best-cheap-printer-ink-options-for-hp-printers-in-2025.png" alt="Best Cheap Printer Ink Options for HP Printers in 2025" title="Best Cheap Printer Ink Options for HP Printers in 2025" alignment="center" >}}
+{{< embedImage image="/blog/images/best-cheap-printer-ink-options-for-hp-printers-in-2025.png" alt="Best Cheap Printer Ink Options for HP Printers" title="Best Cheap Printer Ink Options for HP Printers" alignment="center" >}}
+
+*Updated December 2026: we replaced the price and cost-per-page tables, which had gone out of date, with each pack’s page yields, and added a note about HP+ printers.*
 
 We all know how expensive HP ink cartridges can be. The truth is, printing doesn’t have to drain your wallet. By choosing cheap printer ink that’s reliable and high quality, you can keep your HP printer running smoothly, without paying premium prices.
 
-In this guide, you’ll discover the best [cheap ink cartridges](https://www.compandsave.com/blog/posts/top-5-best-cheap-hp-ink-cartridges.html) and affordable alternatives in 2025 that balance cost, quality, and reliability. Whether you’re a student, a home office worker, or managing a small business, you’ll find options that save you money while delivering professional-level prints.
+In this guide, you’ll discover the best [cheap ink cartridges](https://www.compandsave.com/blog/posts/top-5-best-cheap-hp-ink-cartridges.html) and affordable alternatives that balance cost, quality, and reliability. Whether you’re a student, a home office worker, or managing a small business, you’ll find options that save you money while delivering professional-level prints.
 
-## **Why More HP Users Are Switching to Cheaper Ink Cartridges in 2025**
+## **Why More HP Users Are Switching to Cheaper Ink Cartridges**
 
-Original HP cartridges are known for their quality, but they come at a steep price—and if you print often, those costs can pile up fast. That’s why more HP users like you are turning to cheap HP ink cartridges in 2025. These alternatives not only slash your printing expenses but also deliver the reliable performance you need for school projects, business documents, or everyday home use.
+Original HP cartridges are known for their quality, but they come at a steep price—and if you print often, those costs can pile up fast. That’s why more HP users like you are turning to cheap HP ink cartridges. These alternatives not only slash your printing expenses but also deliver the reliable performance you need for school projects, business documents, or everyday home use.
 
 By making the switch, you can:
 
-* Cut your printing costs by up to 70%.
+* Cut your printing costs.
 * Print more pages for less.
 * Still get sharp, vibrant documents and photos.
 * Avoid the stress of overspending every time you need a refill.
 
-In 2025, compatible options have improved significantly. Many suppliers now meet industry standards, meaning you don’t have to compromise quality for affordability.
+Compatible options have improved significantly. Many suppliers now meet industry standards, meaning you don’t have to compromise quality for affordability.
 
-## **Top Cheap Printer Ink Options for HP Printers in 2025**
+## **Top Cheap Printer Ink Options for HP Printers**
 
-You don’t have to overspend on ink to keep your HP printer running. In 2025, there are numerous cheap printer ink options that allow you to save significantly while still achieving the crisp, vibrant prints you expect. Whether you’re printing homework, office reports, or family photos, these picks make it easy for you to cut costs without sacrificing quality.
+You don’t have to overspend on ink to keep your HP printer running. There are numerous cheap printer ink options that allow you to save significantly while still achieving the crisp, vibrant prints you expect. Whether you’re printing homework, office reports, or family photos, these picks make it easy for you to cut costs without sacrificing quality.
+
+Before you buy, check one thing: if your printer’s model number ends in “e” and you turned on HP+ during setup, it accepts only original HP ink. See [Why You Should Avoid HP+ Restrictions](#why-you-should-avoid-hp-restrictions) below.
 
 ### **1. HP 98 and 95 Ink Cartridges**
 
 {{< embedImage image="/blog/images/hp-98-and-95-ink-cartridges.png" alt="HP 98 and 95 Ink Cartridges" title="HP 98 and 95 Ink Cartridges" alignment="center" >}}
 
-Why pay more for ink when you don’t have to? With CompAndSave’s [HP 98 and 95 combo pack](https://www.compandsave.com/hp/98-95-ink-cartridges-c9364wn-c8766wn-2-combo?queryID=undefined&objectID=9940&indexName=magento2_cas_en_products), you get one black (HP 98) and one tri-color (HP 95) cartridge that deliver the same quality and page yield as the originals—without the high price tag. 
+Why pay more for ink when you don’t have to? With CompAndSave’s [HP 98 and 95 combo pack](https://www.compandsave.com/hp/98-95-ink-cartridges-c9364wn-c8766wn-2-combo), you get one black (HP 98) and one tri-color (HP 95) cartridge that deliver the same quality and page yield as the originals—without the high price tag. 
 
 You can stock up with confidence, knowing they’re designed to last up to 24 months. Plus, you’ll enjoy free shipping on orders over $50 and a 1-year satisfaction guarantee. It’s an easy, affordable way to keep your HP printer running smoothly.
 
-{{< embedImage image="/blog/images/hp-98-and-95-ink-cartridges-details.png" alt="HP 98 and 95 Ink Cartridges table" title="HP 98 and 95 Ink Cartridges table" alignment="center" >}}
+* **Page yield:** Black (HP 98) up to 420 pages | Tri-color (HP 95) up to 330 pages
 
 #### **Compatible Printers**
 
@@ -61,11 +65,11 @@ You can stock up with confidence, knowing they’re designed to last up to 24 mo
 
 {{< embedImage image="/blog/images/hp-923e-printer-ink-cartridges.png" alt="HP 923e Printer Ink Cartridges" title="HP 923e Printer Ink Cartridges" alignment="center" >}}
 
-If you’re tired of overpaying for ink, CompAndSave’s [HP 923e ink cartridges 4-pack](https://www.compandsave.com/hp/923e-ink-cartridges/923e-4-combo?queryID=undefined&objectID=24598&indexName=magento2_cas_en_products) is made for you. This bundle gives you everything you need—black, cyan, magenta, and yellow high-yield cartridges—so you can print more for less without sacrificing quality. 
+If you’re tired of overpaying for ink, CompAndSave’s [HP 923e ink cartridges 4-pack](https://www.compandsave.com/hp/923e-ink-cartridges/923e-4-combo) is made for you. This bundle gives you everything you need—black, cyan, magenta, and yellow high-yield cartridges—so you can print more for less without sacrificing quality. 
 
 You’ll get up to 1,000 pages in black and 800 pages per color, which means sharper documents, brighter photos, and more savings in your pocket. Each cartridge is designed to last up to 24 months, and with our 1-year satisfaction guarantee, you can shop with total confidence. 
 
-{{< embedImage image="/blog/images/hp-923e-printer-ink-cartridges-table.png" alt="HP 923e Printer Ink Cartridges table" title="HP 923e Printer Ink Cartridges table" alignment="center" >}}
+* **Page yield:** Black up to 1,000 pages | Cyan, magenta and yellow up to 800 pages each
 
 #### **Compatible Printers**
 
@@ -75,9 +79,9 @@ You’ll get up to 1,000 pages in black and 800 pages per color, which means sha
 
 {{< embedImage image="/blog/images/hp-910xl-ink-cartridges.png" alt="HP 910XL Ink Cartridges" title="HP 910XL Ink Cartridges" alignment="center" >}}
 
-Another cheap printer cartridge is the [HP 910XL ink cartridges 4-pack](https://www.compandsave.com/hp/910xl-ink-cartridges/910xl-4-combo?queryID=undefined&objectID=11397&indexName=magento2_cas_en_products). This value bundle includes black, cyan, magenta, and yellow high-yield cartridges, giving you the page yield and vibrant quality you expect—without the steep price. Each cartridge is carefully tested, lasts up to 24 months in storage, and comes backed by a 1-year satisfaction guarantee, so you can print more and spend less.
+Another cheap printer cartridge is the [HP 910XL ink cartridges 4-pack](https://www.compandsave.com/hp/910xl-ink-cartridges/910xl-4-combo). This value bundle includes black, cyan, magenta, and yellow high-yield cartridges, giving you the page yield and vibrant quality you expect—without the steep price. Each cartridge is carefully tested, lasts up to 24 months in storage, and comes backed by a 1-year satisfaction guarantee, so you can print more and spend less.
 
-{{< embedImage image="/blog/images/hp-910xl-ink-cartridges-table.png" alt="HP 910XL Ink Cartridges table" title="HP 910XL Ink Cartridges table" alignment="center" >}}
+* **Page yield:** Up to 825 pages per cartridge
 
 #### **Compatible Printers**
 
@@ -87,9 +91,9 @@ Another cheap printer cartridge is the [HP 910XL ink cartridges 4-pack](https://
 
 {{< embedImage image="/blog/images/hp-936-ink-cartridges.png" alt="HP 936 Ink Cartridges" title="HP 936 Ink Cartridges" alignment="center" >}}
 
-Stay on top of your printing needs with discount ink cartridges, [HP 936 combo pack of 4](https://www.compandsave.com/hp/936-ink-cartridges/936-4-combo?queryID=undefined&objectID=24536&indexName=magento2_cas_en_products). This set includes black, cyan, magenta, and yellow cartridges designed to deliver professional-quality text and images at a lower cost than original cartridges. With page yields that keep up with your workload, a shelf life of up to 24 months, and a 1-year satisfaction guarantee, you get dependable performance and real savings every time you print.
+Stay on top of your printing needs with discount ink cartridges, [HP 936 combo pack of 4](https://www.compandsave.com/hp/936-ink-cartridges/936-4-combo). This set includes black, cyan, magenta, and yellow cartridges designed to deliver professional-quality text and images at a lower cost than original cartridges. With page yields that keep up with your workload, a shelf life of up to 24 months, and a 1-year satisfaction guarantee, you get dependable performance and real savings every time you print.
 
-{{< embedImage image="/blog/images/hp-936-ink-cartridges-table.png" alt="HP 936 Ink Cartridges table" title="HP 936 Ink Cartridges table" alignment="center" >}}
+* **Page yield:** Black up to 1,250 pages | Cyan, magenta and yellow up to 800 pages each
 
 #### **Compatible Printers**
 
@@ -99,9 +103,9 @@ Stay on top of your printing needs with discount ink cartridges, [HP 936 combo p
 
 {{< embedImage image="/blog/images/hp-64xl-ink-cartridges.png" alt="HP 64XL Ink Cartridges" title="HP 64XL Ink Cartridges" alignment="center" >}}
 
-Our last pick for cheap ink cartridges for HP printers is the [HP 64XL ink combo pack of 2](https://www.compandsave.com/hp/64xl-ink-cartridges/n9j92an-n9j91an-2-combo?queryID=undefined&objectID=11021&indexName=magento2_cas_en_products). Each set comes with one black and one tri-color high-yield cartridge, designed to produce sharp text and rich, vibrant colors while lasting longer than standard HP 64 ink. With a shelf life of up to 24 months, it’s an easy, affordable way to keep your printer running smoothly.
+Our last pick for cheap ink cartridges for HP printers is the [HP 64XL ink combo pack of 2](https://www.compandsave.com/hp/64xl-ink-cartridges/n9j92an-n9j91an-2-combo). Each set comes with one black and one tri-color high-yield cartridge, designed to produce sharp text and rich, vibrant colors while lasting longer than standard HP 64 ink. With a shelf life of up to 24 months, it’s an easy, affordable way to keep your printer running smoothly.
 
-{{< embedImage image="/blog/images/hp-64xl-ink-cartridges-table.png" alt="HP 64XL Ink Cartridges table" title="HP 64XL Ink Cartridges table" alignment="center" >}}
+* **Page yield:** Black up to 600 pages | Tri-color up to 415 pages
 
 #### **Compatible Printers**
 
