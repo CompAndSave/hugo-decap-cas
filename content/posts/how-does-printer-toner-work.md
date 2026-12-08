@@ -116,7 +116,7 @@ To understand how does a laser printer work, you need to grasp the core process 
 
 Whether you’re printing text or graphics, knowing how does laser printing work helps you appreciate its speed and accuracy, making it a standout choice for many printing needs.
 
-Need help? Call [CompAndSave](https://www.compandsave.com/) at 833-465-6888, Monday through Friday, 6 am to 6 pm PT. We're here to help!
+Need help? Call [CompAndSave](https://www.compandsave.com/) at 833-465-6888, Monday through Friday, 6:30 am to 3:30 pm PT. We're here to help!
 
 ## Frequently Asked Questions
 

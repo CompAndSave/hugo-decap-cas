@@ -249,7 +249,7 @@ Dye-based inks also provide vibrant colors for glossy and luster papers on 24-in
 
 ## **Related Articles**
 
-[Best 11x17 Printer: Wide Format Printing Solutions in 2025](https://www.compandsave.com/blog/posts/best-11x17-printer-wide-format-printing-solutions-in-2025.html)
+[Best 11x17 Printer: Wide Format Printing Solutions](https://www.compandsave.com/blog/posts/best-11x17-printer-wide-format-printing-solutions-in-2025.html)
 
 [Top Printer for Graphics: A Complete Buying Guide for Designers](https://www.compandsave.com/blog/posts/top-printer-for-graphics-a-complete-buying-guide-for-designers.html)
 

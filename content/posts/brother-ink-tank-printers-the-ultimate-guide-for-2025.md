@@ -1,10 +1,10 @@
 ---
-title: "Brother Ink Tank Printers: The Ultimate Guide for 2025"
+title: "Brother Ink Tank Printers: The Ultimate Guide"
 date: 2025-05-18T08:37:00.000+08:00
 authors: Trisha Olivar
 featured_image: /blog/images/brother-ink-tank-printers.png
 description: Looking for reliable printing? Discover the top Brother ink tank
-  printers of 2025 that offer high yield, fast speeds, and lasting ink.
+  printers that offer high yield, fast speeds, and lasting ink.
 tags:
   - Brother INKvestment ink printer
   - Brother INKvestment printer
@@ -13,6 +13,8 @@ tags:
   - Brother ink tank printer
 ---
 ![Brother Ink Tank Printers](/blog/images/brother-ink-tank-printers.png "Brother Ink Tank Printers")
+
+*Updated December 2026: Brother has discontinued all four printers on our earlier list, so we replaced them with current models, corrected the refill steps, and removed prices that had gone out of date.*
 
 **Big prints, low costs—meet the future of everyday printing.**
 
@@ -24,13 +26,15 @@ Backed by decades of printing innovation, Brother’s INKvestment line stands ou
 
 * What Makes a Brother Ink Tank Printer Different?
 * Who Should Use a Brother Tank Printer?
-* Top Brother Models to Consider in 2025
+* Top Brother Models to Consider
 
 ## **What Is a Brother Ink Tank Printer?**
 
 An ink tank printer uses refillable ink tanks instead of disposable cartridges. These tanks hold more ink and last much longer, making them perfect for frequent users. They print thousands of pages before needing a refill and are known for low running costs.
 
-A Brother INKvestment ink printer comes preloaded with enough ink for up to a year of printing (based on average monthly use). This means fewer interruptions, less waste, and steady, high-quality results. It’s designed to be simple to manage—no leaks, no mess.
+Brother’s INKvestment Tank printers come with enough ink in the box for up to three years of printing, based on Brother’s estimate of average monthly use. The ink comes in spill-free bottles that are keyed, so each color only fits its own tank. This means fewer interruptions, less waste, and steady, high-quality results. It’s designed to be simple to manage—no leaks, no mess.
+
+Brother also sells INKvestment printers without “Tank” in the name, such as the MFC-J4555DW. Those use high-yield cartridges that feed an ink reservoir inside the printer, so you swap cartridges instead of pouring ink from bottles. We include one in our picks for readers who prefer cartridges.
 
 ## **Brother Tank Printer vs Traditional Inkjet and Laser Printers**
 
@@ -88,81 +92,71 @@ Small businesses and creative professionals benefit from the ink tank printers d
 
 Brother INKvestment ink printer offers superior cost-efficiency compared to traditional ink cartridge printers. Their refillable ink tanks significantly reduce ink costs and waste. Here's how they compare in key areas:
 
-* **Page Yield and Ink Cost Comparison:** Brother INKvestment tank printers deliver up to 1,500 black and 5,000 color pages per refill, offering a much lower cost per page than cartridge printers.
-* **Real-World Cost Per Page:** The Brother ink tank printer can print black-and-white pages for as low as 0.01 and color pages for 0.04, making it highly affordable for high-volume printing.
+* **Page Yield:** Each Brother BTD180 ink bottle prints up to 7,500 pages in black or 5,000 pages in color, far more than a typical ink cartridge.
 * **Total Cost of Ownership vs Cartridge Printers:** While initial costs are slightly higher, Brother tank printers have much lower ink replacement costs over time, leading to substantial savings compared to ink cartridge printers.
 * **Long-Term Savings and Reduced Waste:**  The Brother ink tank printer offers long-lasting ink use and reduced waste, making it both a cost-effective and eco-friendly choice.
 
-## **Best Brother Ink Tank Printers in 2025**
+## **Best Brother Ink Tank Printers**
 
-Brother’s INKvestment Tank printers in 2025 provide efficient, high-volume printing with minimal ink replacement. Designed for performance and ease of use, these models suit home offices, students, and small businesses seeking reliable wireless and mobile printing solutions.  Here are the top models:
+Brother’s INKvestment Tank printers provide efficient, high-volume printing with minimal ink replacement. Designed for performance and ease of use, these models suit home offices, students, and small businesses seeking reliable wireless and mobile printing solutions.  Here are the top models:
 
-### 1. **[Brother MFC-J995DW](https://www.compandsave.com/brother/mfc/mfc-j995dw-ink-cartridges) INKvestmentTank**
+### 1. **[Brother MFC-T580DW](https://www.compandsave.com/brother/btd180-ink-bottles) INKvestment Tank**
 
-{{< embedImage image="/blog/images/brother-mfc-j995dw.jpg" alt="Brother MFC-J995DW" title="Brother MFC-J995DW" alignment="center" >}}
+* **Up to 3 Years of Ink In-Box** – Brother includes enough BTD180 ink bottles for up to three years of printing, based on its estimate of average use.
+* **Refillable Ink Tanks** – Spill-free bottles are keyed so each color only fits its own tank.
+* **Print Speeds** – Up to 16 ppm in black and 9 ppm in color, with automatic 2-sided printing.
+* **Paper Handling** – A 150-sheet paper tray plus a 1-sheet manual feed slot.
+* **Mobile + Wireless Printing** – Wi-Fi and the Brother Mobile Connect app for printing from your phone.
+* **Warranty** – 3-year limited warranty.
+* **Ink:** [Brother BTD180 ink bottles](https://www.compandsave.com/brother/btd180-ink-bottles)
+* **Best for** home users who want low-cost color printing and don’t need a document feeder.
 
-* **1-Year of Ink In-Box** – Includes high-capacity cartridges designed to last up to one year without replacement.
-* **INKvestment Tank System** – Combines large cartridges with internal storage tanks for continuous, low-maintenance printing.
-* **Smart Ink Monitoring** – Features Brother’s Page Gauge to track ink usage and remaining levels accurately.
-* **Mobile + Wireless Printing** – Supports AirPrint, Google Cloud Print, Wi-Fi Direct, and the Brother mobile app for wireless access.
-* **Multi-Function Features** – Includes auto-duplex, ADF, touch screen, colour printing, and compatibility with Alexa for voice commands.
-* **Price:** Approx. $798.00 
-* **Ink Cartridges:** [Brother LC3033 Ink Cartridge 4-Pack](https://www.compandsave.com/brother/mfc/mfc-j995dw-g-7157/lc3033-ink-cartridges-s-7342/lc3033-4-combo-p-11027)
-* **Best for** home offices needing high-volume, low-maintenance colour printing with smart monitoring features.
+### 2. **[Brother MFC-T780DW](https://www.compandsave.com/brother/btd180-ink-bottles) INKvestment Tank**
 
-### 2. **[Brother MFC-J1205W](https://www.compandsave.com/brother/mfc/mfc-j1205w-ink-cartridges) INKvestment Tank**
+* **Up to 3 Years of Ink In-Box** – Ships with enough BTD180 ink for up to three years of printing.
+* **Document Feeder** – A 20-page automatic document feeder for copying and scanning multi-page documents.
+* **Print Speeds** – Up to 16 ppm in black and 15.5 ppm in color, with automatic 2-sided printing.
+* **Paper Handling** – A 150-sheet paper tray plus a 1-sheet manual feed slot.
+* **Mobile + Wireless Printing** – Wi-Fi and the Brother Mobile Connect app.
+* **Warranty** – 3-year limited warranty.
+* **Ink:** [Brother BTD180 ink bottles](https://www.compandsave.com/brother/btd180-ink-bottles)
+* **Ideal for** home offices that copy and scan as well as print.
 
-{{< embedImage image="/blog/images/brother-mfc-j1205w.jpeg" alt="Brother MFC-J1205W" title="Brother MFC-J1205W" alignment="center" >}}
+### 3. **[Brother MFC-T980DW](https://www.compandsave.com/brother/btd180-ink-bottles) INKvestment Tank**
 
+* **Up to 3 Years of Ink In-Box** – Includes enough BTD180 ink to print for up to three years.
+* **Print Speeds** – Up to 17 ppm in black and 16.5 ppm in color, with automatic 2-sided printing.
+* **Flexible Paper Handling** – A 150-sheet paper tray plus an 80-sheet multipurpose tray for other paper sizes and types.
+* **Document Feeder** – A 20-page automatic document feeder for copying, scanning and faxing.
+* **Connectivity** – Ethernet or Wi-Fi, plus the Brother Mobile Connect app.
+* **Ink:** [Brother BTD180 ink bottles](https://www.compandsave.com/brother/btd180-ink-bottles)
+* **Best for** small offices that print a lot of color and need more paper options.
 
+### 4. **[Brother MFC-J4555DW](https://www.compandsave.com/brother/mfc/mfc-j4555dw-ink-cartridges) INKvestment (Cartridge Model)**
 
-* **1-Year of Ink In-Box** – Prints up to one year using just the 4 cartridges provided, reducing frequent replacements.
-* **Compact Design** – Space-saving build fits well in small home offices or workspaces without sacrificing performance.
-* **INKvestment Tank System** – Internal tank and high-capacity cartridges deliver more pages with fewer refills and less mess.
-* **Mobile + Wireless Printing** – Supports Brother Mobile Connect, AirPrint, Mopria, Wireless Direct, and USB connectivity.
-* **Smart Ink Tracking** – Page Gauge shows ink usage and levels through the Brother Mobile Connect app for easy monitoring.
-* **Price:** Approximately $129.99
-* **Ink Cartridges:** [Brother LC404 Ink Cartridges 4-Pack](https://www.compandsave.com/brother/lc404-ink-cartridges/lc404-4-combo)
-* **Ideal for** budget-conscious users needing reliable, compact colour printing for occasional to moderate home use.
+* **High-Yield Cartridges** – Uses LC506 cartridges that feed an ink reservoir inside the printer, for readers who prefer cartridges to bottles.
+* **Fast Print Speeds** – Up to 20 ppm in black and 19 ppm in color.
+* **Paper Handling** – 400 sheets between two paper trays, plus a 1-sheet manual feed slot.
+* **Multi-Function Features** – A 20-sheet document feeder, automatic 2-sided printing and a 2.7-inch color touchscreen.
+* **Ink Cartridges:** [Brother LC506 ink cartridges](https://www.compandsave.com/brother/mfc/mfc-j4555dw-ink-cartridges)
+* **Ideal for** home offices that want faster printing and two paper trays.
 
-### 3. **[Brother MFC-J4335DW](https://www.compandsave.com/brother/mfc/mfc-j4335dw-ink-cartridges)**
-
-{{< embedImage image="/blog/images/brother-mfc-j4335dw.jpeg" alt="Brother MFC-J4335DW" title="Brother MFC-J4335DW" alignment="center" >}}
-
-* **Up to 1-Year of Ink In-Box** – Comes with 4 high-yield cartridges that support uninterrupted printing for up to one year.
-* **INKvestment Tank Technology** – Internal tank and reengineered front-loading cartridges offer hassle-free, mess-free ink replacement.
-* **Mobile Printing Support** – The Brother Mobile Connect app allows printing, scanning, and managing directly from your smartphone.
-* **Fast Print Speeds** – Delivers up to 16 ppm (colour) and 20 ppm (black), ideal for home or small office use.
-* **Auto-Duplex + Voice Control** – Supports double-sided printing and Alexa voice commands for hands-free operation.
-* **Price:** Approximately $179.99
-* **Ink Cartridges:** [Brother LC406XL Ink Cartridges 4-Pack](https://www.compandsave.com/brother/lc406xl-ink-cartridges/lc406xl-4-combo)
-* **Best for** home offices or small businesses needing fast, efficient, and low-maintenance colour printing with mobile and voice control.
-
-### 4. **[Brother MFC-J5855DW](https://www.compandsave.com/brother/mfc/mfc-j5855dw-ink-cartridges)**
-
-{{< embedImage image="/blog/images/brother-mfc-j5855dw.jpeg" alt="Brother MFC-J5855DW" title="Brother MFC-J5855DW" alignment="center" >}}
-
-* **Up to 1-Year of Ink In-Box** – High-capacity cartridges allow uninterrupted printing for up to one year.
-* **MaxiDrive Inkjet Technology** – Brother’s fastest and most durable inkjet technology for reliable performance.
-* **Ledger-Size Printing (11” x 17”)** – Supports wide-format printing with multiple paper tray options.
-* **Triple Layer Security** – Protects documents and network connections with built-in security features.
-* **Flexible Connectivity** – Offers Wi-Fi (2.4GHz/5GHz), Wi-Fi Direct, Ethernet, USB, and mobile app support.
-* **Price:** Approximately $300.00
-* **Ink Cartridges:** [Brother LC406XL Ink Cartridges 4-Pack](https://www.compandsave.com/brother/lc406xl-ink-cartridges/lc406xl-4-combo)
-* **Ideal for** offices or professionals needing high-volume, wide-format printing with advanced security and versatile connectivity options.
+**Tip:** Brother recommends its own ink, and its firmware updates can affect non-Brother ink. If you plan to use compatible ink, read [How Brother Printer Firmware Update Affects Non-OEM Cartridges](https://www.compandsave.com/blog/posts/how-brother-printer-firmware-update-affects-non-oem-cartridges.html) before you update.
 
 ## **How to Refill a Brother Tank Printer?**
 
-Refilling a Brother ink tank printer is a simple process, offering a convenient way to maintain your printer and save money. This step-by-step guide will help you get the most out of your Brother tank printer while avoiding common mistakes.
+Refilling a Brother ink tank printer is a simple process, offering a convenient way to maintain your printer and save money. The tanks stay inside the printer; you pour ink in from a bottle. This step-by-step guide will help you get the most out of your Brother tank printer while avoiding common mistakes.
 
 ### **Step-by-Step Refill Guide**
 
-1. Turn off your Brother ink printer and open the ink tank compartment.
-2. Remove the ink tank by carefully pulling it out of the printer.
-3. Open the ink bottle that matches the color you need to refill.
-4. Fill the tank slowly, making sure not to overfill.
-5. Replace the tank in the printer and close the compartment.
+1. Check which color is low on the printer’s display or in the Brother Mobile Connect app.
+2. Open the ink tank cover and remove the cap from the tank for that color.
+3. Open the ink bottle that matches the color you need to refill. The bottles are keyed, so each one only fits its own tank.
+4. Insert the bottle nozzle firmly into the tank opening and let the ink fill the tank, without going past the upper fill line.
+5. Remove the bottle, replace the tank cap, and close the ink tank cover.
 6. Run a test print to ensure the ink is properly flowing.
+
+If you have a cartridge model such as the MFC-J4555DW, there is nothing to pour: open the ink cartridge cover, release and remove the empty cartridge, take the protective cap off the new one, and push it in until it locks.
 
 ## **Conclusion**
 
@@ -174,11 +168,11 @@ A Brother ink tank printer offers a cost-efficient solution for those looking to
 
 **1. Are INKvestment Tank Printers Expensive?**
 
-While the initial cost may be slightly higher, Brother INKvestment Tank printers offer long-term savings due to their high-yield ink cartridges and up to a year’s worth of ink included in the box.
+While the initial cost may be slightly higher, Brother INKvestment Tank printers offer long-term savings due to their high-yield ink bottles and up to three years’ worth of ink included in the box.
 
-**2. Is Refilling Ink Cartridges Difficult with INKvestment Tank Printers?**
+**2. Is Refilling Ink Difficult with INKvestment Tank Printers?**
 
-Not at all. Brother’s INKvestment Tank system uses easy-to-install high-capacity cartridges that reduce the need for frequent refills, making the process quick and hassle-free.
+Not at all. Brother’s INKvestment Tank bottles are keyed so each color only fits its own tank, and they are designed to refill without spills, making the process quick and hassle-free.
 
 **3. Do Ink Tank Printers Support Wireless or Mobile Printing?**
 
@@ -186,7 +180,7 @@ Yes, most Brother INKvestment Tank models support wireless connectivity options,
 
 **4. Are Ink Tank Printers Slow for High-Volume Printing?**
 
-No, these printers offer fast print speeds, with some models reaching up to 20 pages per minute (ppm), making them suitable for high-volume printing requirements.
+Not for most home and small office use. The INKvestment Tank models print up to 16 or 17 pages per minute (ppm) in black, and the MFC-T780DW and MFC-T980DW add a 20-page document feeder. If speed matters most, the cartridge-based MFC-J4555DW prints up to 20 ppm in black.
 
 
 
