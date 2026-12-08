@@ -1,5 +1,5 @@
 ---
-title: Best Student Printer Without Subscription | Top Picks in 2025
+title: "Best Student Printer Without Subscription: Top Picks"
 date: 2025-09-10T07:03:00.000+08:00
 authors: Trisha Olivar
 featured_image: /blog/images/best-student-printer-without-subscription.png
@@ -15,7 +15,9 @@ tags:
   - Printer without subscription
   - Best student printer
 ---
-{{< embedImage image="/blog/images/best-student-printer-without-subscription.png" alt="Best Student Printer Without Subscription | Top Picks in 2025" title="Best Student Printer Without Subscription | Top Picks in 2025" alignment="center" >}}
+{{< embedImage image="/blog/images/best-student-printer-without-subscription.png" alt="Best Student Printer Without Subscription: Top Picks" title="Best Student Printer Without Subscription: Top Picks" alignment="center" >}}
+
+*Updated December 2026: we replaced two printers that are now hard to find new, fixed the ink listed for the Canon G3270, and removed prices that had gone out of date.*
 
 Picture this: it’s 11:45 p.m., your paper is due in the morning, and you hit print, only to find your printer is out of ink or locked because of a subscription you forgot to renew. Stressful, right? As a student, you deserve tools that make your life easier, not more complicated.
 
@@ -25,7 +27,7 @@ That’s where choosing the best student [printer without subscription](https://
 
 * Why subscription-free printers are better for students and how they save you money.
 * Key features to look for so you don’t end up with the wrong printer in your dorm.
-* The top student printers without subscription in 2025, with pros and cons.
+* Our top student printers without subscription, with pros and cons.
 * Smart tips to save on printing costs while keeping up with your assignments.
 
 By the end, you’ll know exactly which is the best printer without ink subscription that fits your budget, your space, and your student lifestyle. Let’s get started!
@@ -74,59 +76,52 @@ When you’re rushing to class, waiting 10 minutes for a three-page essay isn’
 
 Think of these features as your “student checklist” when shopping for the best printer without ink subscription. If a printer checks all these boxes, you’ll save money, space, and plenty of frustration.
 
-## **Best Student Printers Without Subscription in 2025**
+## **Best Student Printers Without Subscription**
 
 Choosing a printer can feel overwhelming with so many options available, but don’t worry — we’ve narrowed it down to the ones that truly make sense for student life. These printers are compact, affordable, and reliable, so whether you need something for daily essays, group projects, or occasional color prints, there’s a model here that fits your needs and your budget.
 
-### **1. Epson EcoTank ET-2850 Wireless Color All-in-One**
+### **1. Epson EcoTank ET-2980 Wireless Color All-in-One**
 
-{{< embedImage image="/blog/images/epson-ecotank-et-2850-wireless.png" alt="Epson EcoTank ET-2850 Wireless Color All-in-One" title="Epson EcoTank ET-2850 Wireless Color All-in-One" alignment="center" >}}
+If you’re tired of running out of ink right before a deadline, the Epson EcoTank ET-2980 could be your new go-to. It replaces the ET-2850 from our earlier list, which is now hard to find new, and uses the same Epson 502 ink bottles. Instead of costly ink subscription cartridges, this student printer features refillable ink tanks that last for months—meaning fewer emergency trips to the store and much more savings over time.
 
-If you’re tired of running out of ink right before a deadline, the Epson EcoTank ET-2850 could be your new go-to. Instead of costly ink subscription cartridges, this student printer features refillable ink tanks that last for months—meaning fewer emergency trips to the store and much more savings over time. 
+It’s wireless and compact enough for a dorm desk, and it handles double-sided printing automatically to save paper. Plus, with its scan and copy features, it’s essentially an all-in-one study partner for essays, forms, and last-minute projects.
 
-It’s wireless and compact enough for a dorm desk, and it even handles double-sided printing automatically to save paper. Plus, with its scan and copy features, it’s essentially an all-in-one study partner for essays, forms, and last-minute projects.
-
-**Printer Price:** $219.99 ([Amazon](https://www.amazon.com/dp/B096N85ZHW?tag=azonsite02-20&th=1))
-**OEM Ink Price:** Epson 502, Black and Color Ink Bottles, C/M/Y/K 4-Pack - $75.95
-**CompAndSave Ink Price:** [Epson 502, Black and Color Ink Bottles, C/M/Y/K 4-Pack - $25.96](https://www.compandsave.com/epson/ecotank/et-2850-wireless-color-all-in-one-g-11624/502-ink-cartridges-s-7415/t502-4-combo-p-10148)
+**Ink:** [Epson 502 ink bottles, black and color](https://www.compandsave.com/epson/ecotank/et-2980-ink-bottles)
 
 **Pros**
 
-* Cartridge-free design with refillable ink tanks
+* Cartridge-free design with refillable ink tanks.
 * Wireless printing from your phone or laptop.
 * Auto 2-sided printing saves time and paper.
-* Sharp print quality for both text and images (up to 5760 x 1440 dpi).
+* Rated at 15 pages per minute for black and 8 for color (ISO).
 
 **Cons**
 
 * Higher upfront cost compared to basic inkjet printers.
-* Slower color print speed (around 5 pages per minute).
-* Ink refills can be messy.
+* Slow for photos, and the first page takes a while.
+* 100-sheet paper tray.
 
-### **2. Canon PIXMA TS3520 Compact Wireless All-in-One**
+### **2. Canon PIXMA TS3720 Compact Wireless All-in-One**
 
-{{< embedImage image="/blog/images/canon-pixma-ts3520-compact-wireless.png" alt="Canon PIXMA TS3520 Compact Wireless All-in-One" title="Canon PIXMA TS3520 Compact Wireless All-in-One" alignment="center" >}}
-
-If you’re looking for a non-subscription student printer that won’t take up much space, the Canon PIXMA TS3520 is a solid pick. It’s lightweight, easy to set up, and works wirelessly with your laptop or phone—perfect for late-night essay printing or quick project copies. 
+If you’re looking for a non-subscription student printer that won’t take up much space, the Canon PIXMA TS3720 is a solid pick. It replaces the TS3520 from our earlier list, which is now hard to find new, and uses the same PG-275 and CL-276 cartridges. It’s lightweight, easy to set up, and works wirelessly with your laptop or phone—perfect for late-night essay printing or quick project copies.
 
 The compact design means it won’t crowd your desk, making it one of the best printers for dorm life, and while it’s not the fastest printer out there, it gets the job done without breaking your budget. Plus, it handles both documents and photos pretty well, which is great if you like printing study materials.
 
-**Printer Price:** $99.95 ([Amazon](https://www.amazon.com/dp/B08XZP6L3M?tag=azonsite02-20&th=1))
-**OEM Ink Price:** Canon PG-275 & CL-276 XL Ink Cartridges 2-Pack - $74.99
-**CompAndSave Ink Price:** [Canon PG-275 & CL-276 XL Ink Cartridges 2-Pack - $46.88](https://www.compandsave.com/canon/pixma/canon-pixma-ts3520-g-22133/275xl-276xl-ink-pg-275xl-cl-276xl-2-combo-p-22128)
+**Ink:** [Canon PG-275 and CL-276 ink cartridges, including XL sizes](https://www.compandsave.com/canon/pixma/ts3720-ink-cartridges)
 
-**Pros** 
+**Pros**
 
 * Affordable price—great for tight student budgets.
 * Compact and lightweight, ideal for dorm rooms or small desks.
 * Wireless printing from smartphones, laptops, or PCs.
 * Decent print quality for both text and photos.
 
-**Cons** 
+**Cons**
 
 * Slower print speeds (about 4 ppm color, 7.7 ppm black).
 * Uses standard cartridges, which can get pricey over time.
 * Smaller paper capacity (60 sheets max).
+* No automatic double-sided printing.
 
 ### **3. Canon MegaTank G3270 All-in-One Wireless Inkjet Printer**
 
@@ -136,9 +131,7 @@ Another best student printer without subscription that significantly reduces ink
 
 It’s wireless, easy to operate, and includes scanning and copying functions, making it a reliable all-in-one choice for both classwork and personal use. Although it doesn’t feature automatic double-sided printing, the savings on ink alone make it a smart investment for students.
 
-**Printer Price:** $182.00 ([Amazon](https://www.amazon.com/dp/B0BSMSYM9N?tag=azonsite02-20&th=1))
-**OEM Ink Price:** Canon PG-275 & CL-276 XL Ink Cartridges 2-Pack - $74.99
-**CompAndSave Ink Price:** 
+**Ink:** [Canon GI-21 ink bottles](https://www.compandsave.com/canon/pixma/g3270-ink-bottles)
 
 **Pros** 
 
