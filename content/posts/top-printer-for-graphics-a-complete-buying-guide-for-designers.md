@@ -184,4 +184,4 @@ Running costs, refill systems, and maintenance can significantly impact total ex
 
 [Best 11x17 Printer: Wide Format Printing Solutions in 2025](https://www.compandsave.com/blog/posts/best-11x17-printer-wide-format-printing-solutions-in-2025.html)
 
-[Color Laser Printer Card Stock Guide: Our Top Picks in 2025](https://www.compandsave.com/blog/posts/color-laser-printer-card-stock-guide-our-top-picks-in-2025.html)
+[Color Laser Printer Card Stock Guide: Our Top Picks](https://www.compandsave.com/blog/posts/color-laser-printer-card-stock-guide-our-top-picks-in-2025.html)

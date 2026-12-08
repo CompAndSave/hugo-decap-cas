@@ -1,9 +1,9 @@
 ---
-title: "Color Laser Printer Card Stock Guide: Our Top Picks in 2025"
+title: "Color Laser Printer Card Stock Guide: Our Top Picks"
 date: 2025-12-30T07:49:00.000+08:00
 authors: Trisha Olivar
 featured_image: /blog/images/color-laser-printer-card-stock.png
-description: Looking for the best color laser printer card stock? Our 2025 guide
+description: Looking for the best color laser printer card stock? Our guide
   reviews top picks, paper weights, and tips for flawless laser printing.
 tags:
   - color laser printer card stock
@@ -13,7 +13,9 @@ tags:
   - Card Stock
   - Laser Printer
 ---
-![Color Laser Printer Card Stock](/blog/images/color-laser-printer-card-stock.png "Color Laser Printer Card Stock Guide: Our Top Picks in 2025")
+![Color Laser Printer Card Stock](/blog/images/color-laser-printer-card-stock.png "Color Laser Printer Card Stock Guide: Our Top Picks")
+
+*Updated December 2026: we replaced the Xerox Phaser 6510, which Xerox no longer sells new, corrected a print speed, and changed our paper-weight advice to match what these printers are rated for.*
 
 Printing on thick cardstock can feel like a battle with jams, curling edges, smeared toner, and printers that simply refuse to cooperate. Not all color laser printers are built to handle the heat, pressure, and rigidity that cardstock demands, especially heavier cover weights. Choosing the wrong printer can lead to wasted paper, costly repairs, and endless frustration. The good news? With the [best printer for cardstock](https://www.compandsave.com/blog/posts/best-printer-for-cardstock-in-2025-expert-recommendations.html) and settings, color laser printing on cardstock can be smooth, professional, and reliable. Whether you’re printing business cards, invitations, tags, or marketing materials, understanding printer compatibility is the key to success. 
 
@@ -41,13 +43,13 @@ Most color laser printers handle standard paper, not thick stock. Printing color
 
 ### **1. Maximum Card Stock Weight** 
 
-Paper weight support is the first thing to check. For consistent color laser printer card stock printing, the printer must support at least 220 gsm (80 lb cover).
+Paper weight support is the first thing to check. Many home and small-office color laser printers top out at about 163 to 200 gsm (roughly 60 to 74 lb cover), which covers lighter cardstock. For heavier cover stock, such as 80 lb cover (about 216 gsm) and up, check the maker’s rating for the manual or multipurpose tray before you buy.
 
 **Key points to check:**
 
-* Look for weight ratings listed in gsm or cover weight, not bond weight
-* Avoid printers that only list “up to 43 lb bond” (≈160 gsm)
-* Confirm support for an 80 lb cover or higher
+* Compare weights in gsm, because bond and cover pounds use different scales
+* A rating of “up to 43 lb bond” (about 163 gsm) means light cardstock only
+* Confirm the rating before printing 80 lb cover or heavier
 
 ### **2. Paper Path Design**
 
@@ -96,6 +98,7 @@ Here are the top color laser printer cardstock options for every budget. Ideal f
 * **Fast Performance:** 31 ppm print speed; 29/22 ipm scan speed (B/W & color).
 * **Flexible Connectivity:** Dual-band Wi-Fi, Ethernet, USB, Wi-Fi Direct; works with Alexa.
 * **Reliable Toner & Subscription:** Supports TN229 series; 2-month Refresh EZ Print trial included.
+* **Paper Weight:** Brother rates the paper tray and multipurpose tray for up to 43 lb bond (about 163 gsm), so it suits lighter cardstock.
 * **Toner Cartridge:** [Brother TN229XXL Toner Cartridges Combo Pack of 4 - Super High Yield: 1 Black, 1 Cyan, Magenta, 1 Yellow](https://www.compandsave.com/brother/tn229xxl-toner-cartridges/tn229xxl-4-combo)
 
 **Best For:** Small businesses needing reliable color printing, copy, scan, and fax.
@@ -108,28 +111,27 @@ Here are the top color laser printer cardstock options for every budget. Ideal f
 * **Fast Print Speeds:** Up to 35 ppm in color and monochrome; first print ~7 sec.
 * **Wireless & Mobile Printing:** Wi-Fi setup; supports Canon PRINT app, AirPrint, Mopria.
 * **5-inch Color Touchscreen:** Customizable Application Library for easy access.
-* **High-Capacity Toner & Expandable Paper:** Canon Genuine Toner 069/069; 250-sheet cassette + 50-sheet multipurpose tray; optional 550-sheet expansion.
+* **High-Capacity Toner & Expandable Paper:** Canon 069/069H toner; 250-sheet cassette + 50-sheet multipurpose tray; optional 550-sheet expansion.
 * **Toner Cartridge:** [Canon 069H Toner Cartridges Combo Pack of 4 - High Yield: 1 Black, 1 Cyan, 1 Magenta, 1 Yellow](https://www.compandsave.com/canon/069h-toner-cartridges/069h-4-combo)
 
 **Best For:** Offices or small businesses needing fast, reliable color printing with all-in-one functions.
 
-### **3. Xerox Phaser 6510dn A4 Colour LED / Laser Printer**
+### **3. Xerox C310 Color Laser Printer**
 
-{{< embedImage image="/blog/images/6510dn.png" alt="6510dn" title="6510dn" alignment="center" >}}
+* **Current Model:** Xerox names the C310 as the successor to the Phaser 6510 from our earlier list, which Xerox no longer sells new.
+* **Colour Performance:** Prints up to 35 ppm (letter) in color and monochrome.
+* **Printing Features:** Automatic two-sided printing, a 250-sheet tray, and a single-sheet bypass for heavier paper.
+* **High-Quality Prints:** Crisp text and graphics at 1200 x 1200 dpi.
+* **Connectivity Options:** Wi-Fi, Ethernet, and USB.
+* **Toner Cartridge:** [Xerox C310 toner cartridges](https://www.compandsave.com/xerox/c310-toner-cartridges)
 
-* **Compact & Quiet Design:** Space-saving, Pantone-approved LED/laser printer.
-* **Colour Performance:** Xerox colour correction technology; prints up to 28 ppm in color and monochrome.
-* **Printing Features:** Automatic duplex, scaling, booklet printing, secure printing.
-* **High-Quality Prints:** Crisp text and graphics with 1200 x 2400 dpi resolution.
-* **Connectivity Options:** High-speed USB 3.0, 10/100/1000Base-T Ethernet.
-
-**Best For:** Small work teams (up to 7 users) needing compact, reliable color printing.
+**Best For:** Small work teams needing compact, reliable color printing.
 
 ### **4. HP Color LaserJet Pro MFP 3301fdw Wireless All-in-One Printer**
 
 {{< embedImage image="/blog/images/3301fdw.jpeg" alt="3301fdw" title="HP Color LaserJet Pro MFP 3301fdw" alignment="center" >}}
 
-* **Professional Productivity:** Prints up to 30 ppm in color and monochrome; delivers vivid colors with next-generation TerraJet toner.
+* **Professional Productivity:** Prints up to 26 ppm (letter) in color and monochrome; delivers vivid colors with next-generation TerraJet toner.
 * **All-in-One Functionality:** Print, scan, copy with automatic duplex printing and 250-sheet input tray.
 * **Original HP Toner:** Supports HP 218A standard and 218X high-yield cartridges for consistent output.
 * **Award-Winning Reliability:** High performance for daily office use with dependable results.
@@ -209,7 +211,7 @@ Yes. Incorrect settings can cause jams, curling, or toner issues. The best color
 
 ## **Related Articles**
 
-[Best Printer for Cardstock in 2025: Expert Recommendations](https://www.compandsave.com/blog/posts/best-printer-for-cardstock-in-2025-expert-recommendations.html)
+[Best Printer for Cardstock: Expert Recommendations](https://www.compandsave.com/blog/posts/best-printer-for-cardstock-in-2025-expert-recommendations.html)
 
 [How To Print Business Cards At Home: Ultimate Guide In 2024](https://www.compandsave.com/blog/posts/how-to-print-business-cards-at-home-the-ultimate-guide.html)
 

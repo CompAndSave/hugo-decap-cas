@@ -140,6 +140,6 @@ Different printing tasks need different GSM values. Standard text documents use 
 
 ## **Related Articles**
 
-[Best Printer for Cardstock in 2025: Expert Recommendations](https://www.compandsave.com/blog/posts/best-printer-for-cardstock-in-2025-expert-recommendations.html)
+[Best Printer for Cardstock: Expert Recommendations](https://www.compandsave.com/blog/posts/best-printer-for-cardstock-in-2025-expert-recommendations.html)
 
 [Best Photo Paper for Inkjet Printer: Different Types](https://www.compandsave.com/blog/posts/best-photo-paper-for-inkjet-printer-different-types-guide.html)

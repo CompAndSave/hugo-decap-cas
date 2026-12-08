@@ -1,5 +1,5 @@
 ---
-title: "Best Printer for Cardstock in 2025: Expert Recommendations"
+title: "Best Printer for Cardstock: Expert Recommendations"
 date: 2024-12-16T09:29:00.000+08:00
 authors: Trisha Olivar
 featured_image: /blog/images/cas-article-banners.png
@@ -13,7 +13,9 @@ tags:
   - best printer for cardstock
   - printer for cardstock
 ---
-[![best printer for cardstock](/blog/images/cas-article-banners.png "Best Printer for Cardstock in 2025: Expert Recommendations")](/blog/images/cas-article-banners.png)
+[![best printer for cardstock](/blog/images/cas-article-banners.png "Best Printer for Cardstock: Expert Recommendations")](/blog/images/cas-article-banners.png)
+
+*Updated December 2026: three of our picks are no longer sold new in the US, so we replaced them with current models. We also removed paper-weight claims we could not confirm and prices that had gone out of date.*
 
 Tired of your printer giving up on cardstock? Selecting the best printer for cardstock is essential for achieving vibrant colours, sharp details, and durable prints. Whether you’re creating greeting cards, designing professional business materials, or producing elegant certificates, the right printer ensures the smooth handling of thick paper while delivering exceptional results. Understanding [how to choose a printer](https://www.compandsave.com/blog/posts/how-to-choose-a-printer-tips-on-selecting-the-best-one-for-you.html) that suits your needs can help you avoid issues like smudging or paper jams, ensuring your projects look polished and professional every time.
 
@@ -44,32 +46,31 @@ Cardstock's versatility makes it perfect for creative and professional projects,
 
 
 
-## Best Printer for Printing on Cardstock in 2025
+## Best Printer for Printing on Cardstock
 
 Probably you are already wondering what printers can print on cardstock. For one, you have to choose a printer that handles thick paper without compromising quality. Below are the best printers for light to heavy cardstock.
 
-### Best Overall Printers for 300gsm Cardstock
+### Best Overall Printer for Cardstock
 
-For most cardstock printing, a printer that can handle 300gsm cardstock is essential for a crisp and clean output.
+For most cardstock printing, look for a printer with a rear paper feed, which keeps thick paper from bending and gives a crisp, clean output.
 
-**Canon PIXMA iX6850:**
+**Canon PIXMA iX6820:**
 
-When selecting a printer for cardstock, it's essential to prioritize quality, flexibility, and functionality. The Canon IX6850 is the best printer for heavy cardstock, offering high-resolution printing and versatile connectivity options, making it ideal for both personal and professional use.
+When selecting a printer for cardstock, it's essential to prioritize quality, flexibility, and functionality. The Canon PIXMA iX6820 is the US version of the iX6850 from our earlier list (Canon doesn’t sell the iX6850 in the US). It is a great printer for cardstock, offering high-resolution printing and versatile connectivity options, making it ideal for both personal and professional use.
 
 * **Print Quality:** With a resolution of 9600 x 2400 dpi, this printer delivers sharp, vibrant prints, perfect for cardstock projects such as business materials, posters, or certificates.
 * **Print Speed:** Offers a print speed of 14.5 IPM for monochrome and 10.4 IPM for color, helping you print efficiently.
-* **Cartridges:** Uses PGI-250XL (Black) and CLI-251XL (Color) cartridges, ensuring high-quality prints and cost-effectiveness.
-
-**Price:** Priced at $499.00, this printer is a solid investment for those seeking high-quality, versatile printing capabilities.
-
-
-[![Canon PIXMA iX6850](/blog/images/screenshot-2024-12-16-at-9.02.46 am.png "Canon PIXMA iX6850")](/blog/images/screenshot-2024-12-16-at-9.02.46 am.png)
+* **Paper Size:** Prints on paper up to 13" x 19".
+* **Cartridges:** Uses [Canon PGI-250 and CLI-251 ink cartridges](https://www.compandsave.com/canon/pixma/ix6820-ink-cartridges), in standard and XL sizes.
 
 
+[![Canon PIXMA iX6820 pros and cons](/blog/images/screenshot-2024-12-16-at-9.02.46 am.png "Canon PIXMA iX6820 pros and cons")](/blog/images/screenshot-2024-12-16-at-9.02.46 am.png)
 
-### Printers for Heavy Cardstock (Up to 800gsm)
 
-If you need to print on heavier cardstock, it's crucial to choose a printer that supports 800gsm cardstock. Here are two top choices for handling thicker media:
+
+### Printers for Heavy Cardstock
+
+If you need to print on heavier cardstock, choose a printer with a dedicated feed for thick media and check the maximum thickness it supports. Here are two top choices for handling thicker media:
 
 **A) Epson ET-8500 Printer:**
 
@@ -77,9 +78,8 @@ The Epson ET-8500 is an excellent choice for high-quality cardstock printing, co
 
 * **Print Quality:** Offers vibrant colors and sharp text with Epson's high-accuracy printhead and Claria ET Premium 6-color inks. It produces lab-quality photos and graphics, ideal for cardstock.
 * **Borderless Printing:** Supports borderless printing on cardstock up to 8.5" x 11", providing professional-looking results for your projects.
+* **Thick Media Feed:** A rear feed takes cardstock and other media up to 1.3 mm thick, one sheet at a time.
 * **Cartridges:** Uses Claria ET Premium 6-color inks in individual ink bottles, offering a cartridge-free, cost-effective printing solution with high-quality results.
-
-**Price:** The Epson ET-8500 is priced at $899, making it a great value for a high-quality, feature-rich printer capable of printing on thick media.
 
 [![Epson ET-8500](/blog/images/screenshot-2024-12-16-at-9.04.16 am.png "Epson ET-8500")](/blog/images/screenshot-2024-12-16-at-9.04.16 am.png)
 
@@ -88,61 +88,55 @@ The Epson ET-8500 is an excellent choice for high-quality cardstock printing, co
 The Epson P700 is a premium inkjet printer designed for professional photographers and creative projects. With top-tier image quality and a wide color gamut, it’s perfect for those looking to print high-quality projects on cardstock.
 
 * **Print Quality:** Features UltraChrome PRO10 Ink with Violet for a rich color range and exceptional image clarity, making it ideal for printing vibrant projects on cardstock.
-* **Professional Media Handling:** Handles sheet and roll media up to 1.5 mm thick, including various cardstock types and other specialty papers.
+* **Professional Media Handling:** Handles sheet media up to 1.5 mm thick, including various cardstock types and other specialty papers, plus roll paper.
 * **Cartridges:** Uses UltraChrome PRO10 Ink cartridges, with individual ink cartridges for each colour, providing a high level of colour accuracy and exceptional print quality.
-
-**Price:** The Epson P700 is priced at $829, a higher investment but perfect for those requiring professional-grade prints.
 
 | Pros | Cons |
 |------|------|
-| <ul><li>Outstanding color accuracy with UltraChrome PRO10 ink</li><li>Dedicated nozzles for blank ink types</li></ul>| <ul><li>High upfront cost</li><li>Slow print speed at 1ppm</li><li>Larger footprint may not fit in compact spaces</li></ul> |
+| <ul><li>Outstanding color accuracy with UltraChrome PRO10 ink</li><li>Dedicated nozzles for both black ink types</li></ul>| <ul><li>High upfront cost</li><li>Slow print speed at 1ppm</li><li>Larger footprint may not fit in compact spaces</li></ul> |
 
 ### Laser Printers for Cardstock
 
 For those who need speed and high-volume output, laser printers for cardstock are a great option. They are among the best printers for card stock, offering reliable performance and cost-effectiveness for large-scale printing tasks.
 
-**Xerox Phaser 4500 4500DT Laser Printer:**
+**Brother HL-L2460DW Laser Printer:**
 
-The Xerox Phaser 4500 4500DT is a reliable monochrome laser printer, perfect for small offices or teams needing fast, efficient, and consistent high-volume printing with advanced networking capabilities.
+The [Brother HL-L2460DW](https://www.compandsave.com/brother/hl/hl-l2460dw-toner-cartridges) is a fast monochrome laser printer that handles heavier paper through its manual feed slot. It takes the place of the Xerox Phaser 4500 from our earlier list, which has been out of production for years and was only available used.
 
-* **Print Speed:** Boasts a fast print speed of up to 35 pages per minute, enabling you to quickly produce large print jobs.
-* **Duplex Printing:** Features automatic duplex printing, reducing paper usage and enhancing overall efficiency when printing double-sided documents.
-* **Cartridge:** Uses Xerox 113R00657 black toner cartridges, providing high-yield prints and ensuring consistent quality throughout the printer's life.
-
-**Price:** Priced at $329, this Xerox Phaser 4500 4500DT offers great value for those needing a reliable and good printer for cardstock at an affordable price.
+* **Print Speed:** Up to 36 pages per minute, enabling you to quickly produce large print jobs.
+* **Cardstock Support:** Brother rates the manual feed slot for paper up to 61 lb bond (about 230 gsm), one sheet at a time.
+* **Duplex Printing:** Automatic two-sided printing on plain paper.
+* **Toner:** [Brother TN830 and TN830XL toner](https://www.compandsave.com/brother/hl/hl-l2460dw-toner-cartridges)
 
 | Pros | Cons |
 |------|------|
-| <ul><li>Excellent print quality with up to 1200 x 1200 dpi resolution</li><li>Minimal usage with only 6,792 pages printed</li></ul>| <ul><li>Monochrome</li><li>Used unit, though professionally serviced</li></ul> |
+| <ul><li>Fast, sharp black-and-white printing</li><li>Manual feed slot for heavier paper</li></ul>| <ul><li>Monochrome</li><li>Cardstock feeds one sheet at a time</li></ul> |
 
 ### Wide-Format Printers for Creative Projects
 
 For graphic designers or anyone working with creative projects that require wide-format cardstock prints, this printer offers the best options:
 
-**Canon IMAGEPROGRAF PRO-300 Printer:**
+**Canon imagePROGRAF PRO-310 Printer:**
 
-The Canon IMAGEPROGRAF PRO-300 is the best printer for printing on cardstock, featuring a professional 9-color plus Chroma Optimizer ink system that delivers vibrant, accurate color for fine art and photo prints.
+The Canon imagePROGRAF PRO-310 is a 13-inch professional photo printer for fine art and photo prints on heavier media. It replaces the PRO-300 from our earlier list, which Canon no longer sells.
 
-* **Print Quality:** The PRO-300 features a 9-color plus Chroma Optimizer ink system, delivering exceptional color accuracy and detail. Perfect for printing fine art and professional photos with a wide color gamut.
-* **Print Speed:** Capable of producing high-quality prints with outstanding color accuracy and consistency.
-* **Cartridge:** Uses PFI-300 ink cartridges, designed for superior color reproduction and longevity, ideal for professional photographers and graphic artists.
-
-**Price:** The Canon IMAGEPROGRAF PRO-300 is priced at $699.00, a 22% discount off its original list price of $899.99.
+* **Print Quality:** Uses Canon's Lucia PRO II pigment inks for accurate color, deep blacks, and scratch-resistant prints. Perfect for fine art and professional photos.
+* **Print Size:** Prints on sheets up to 13 inches wide.
+* **Cartridge:** Uses PFI-5100 ink cartridges. The PRO-300's PFI-300 cartridges do not fit the PRO-310.
 
 | Pros | Cons |
 |------|------|
-| <ul><li>Compact design suitable for limited workspace</li><li>Wi-Fi and USB connectivity for versatile printing options</li></ul>| <ul><li>Premium price compared to consumer-grade printers</li><li>Only suitable for photo and fine art printing</li></ul> |
+| <ul><li>Compact for a 13-inch printer</li><li>Wi-Fi and USB connectivity for versatile printing options</li></ul>| <ul><li>Premium price compared to consumer-grade printers</li><li>Best suited to photo and fine art printing</li></ul> |
 
 ## What Makes the Best Printer for Cardstock?
 
 When choosing the best printer for cardstock, focus on features that ensure compatibility with thicker paper. Not all printers handle cardstock, so understanding these features is crucial.
 
-* **GSM Compatibility:** Ensure the printer supports 175-350 GSM cardstock, up to 800 GSM.
+* **Paper Weight or Thickness:** Check the heaviest paper the maker lists (in gsm, pounds, or millimeters), especially for the rear or manual feed.
 * **Paper Path/Feed Tray:** A straight or rear feed prevents jams with thick cardstock.
 * **Inkjet vs. Laser:** Inkjet offers better color for detailed prints; laser is faster and cost-effective for black-and-white, high-volume prints.
 * **Print Size:** Choose a good printer for cardstock that supports 8.5x11 and larger sizes (A3, A3+).
 * **Speed & Volume:** Opt for a high-PPM printer with capacity for large-scale printing.
-* Higher Upfront Costs: Printers for thicker paper typically cost more due to the advanced capabilities needed for handling heavy cardstock.
 
 ## Drawbacks of Cardstock Printers
 
@@ -161,7 +155,7 @@ For high-quality cardstock prints, adjust printer settings for thicker media, us
 
 Setting up your printer for cardstock is key to avoiding jams and achieving high-quality prints.
 
-* **Adjust Paper Settings:** Match your printer’s settings to the cardstock’s GSM (200-800gsm) for smooth handling.
+* **Adjust Paper Settings:** Match your printer’s paper type setting (such as Cardstock or Heavy) to the paper you load for smooth handling.
 * **Use Rear Feed:** Rear feed or straight paper paths prevent bending and jamming, ensuring sharp prints on heavy cardstock.
 
 ### 2. Choosing the Right Ink or Toner

@@ -1,5 +1,5 @@
 ---
-title: 6 Best Color Laser Printer of 2025 for Home and Office Use
+title: 6 Best Color Laser Printers for Home and Office Use
 date: 2025-01-26T07:56:00.000+08:00
 authors: Trisha Olivar
 featured_image: /blog/images/best-color-laser-printer.png
@@ -14,6 +14,8 @@ tags:
 ---
 
 [![Best Color Laser Printer](/blog/images/best-color-laser-printer.png "Best Color Laser Printer")](/blog/images/best-color-laser-printer.png)
+
+*Updated December 2026: we replaced three printers that are no longer sold, fixed a toner link that pointed to the wrong printer, and removed prices that had gone out of date.*
 
 Are you still confused between [inkjet vs. laser printer](https://www.compandsave.com/blog/posts/inkjet-vs-laser-printer.html) options? Tired of dealing with ink smudges and faded prints? Many printer users face ongoing costs and inefficiencies with their printer choices. In contrast, color laser printers provide a faster, more reliable, and cost-effective alternative, especially for those who print frequently.
 
@@ -59,7 +61,7 @@ With fewer moving parts, laser printers are generally easier to maintain than in
 
 Color laser printers can handle a wide range of media types, such as envelopes, labels, and card stock, making them versatile for various print needs.
 
-## Leading Color Laser Printers of 2025
+## Leading Color Laser Printers
 
 When choosing the best color laser printer, consider your needs—whether it's a compact model, an all-in-one, or a budget-friendly option. Color laser printers deliver fast print speeds, sharp text, and professional-quality color output for both home and office use. Here’s a breakdown of top color laser printers in different categories to guide your decision.
 
@@ -71,34 +73,45 @@ The **Brother HL-L3290CDW** is an excellent choice for home use, offering reliab
 
 
 
-* **Price:** Around $450
-* **Toners:** By purchasing [Brother HL-L3290CDW toner cartridges](https://www.compandsave.com/brother/hl/hl-l3290cdw-toner-cartridges) from CompAndSave, you save up to $228.50 (63% off retail) for 23.95$ while enjoying the same high-quality prints and toner formula.
+* **Toner:** [Brother TN223 and TN227 toner](https://www.compandsave.com/brother/hl/hl-l3290cdw-toner-cartridges)
 
 [![Brother HL-L3290CDW](/blog/images/brother-hl-l3290cdw.png "Brother HL-L3290CDW")](/blog/images/brother-hl-l3290cdw.png)
 
 ### Best Color Laser Printer All-in-One
 
-The **Brother MFC-L3770CDW** is the best color laser printer all-in-one, ideal for homes or small offices. It offers print, copy, scan, and fax capabilities with print speeds up to 25 ppm and efficient scanning. Wireless printing and cloud app integration add convenience.
+The **Brother MFC-L3780CDW** is our pick for an all-in-one color laser printer for homes or small offices. It replaces the MFC-L3770CDW from our earlier list, which Brother has discontinued. It prints, copies, scans, and faxes, with print speeds up to 31 ppm, a document feeder that scans both sides in one pass, and Wi-Fi, Ethernet, and USB connections.
 
-[![Brother MFC-L3770CDW](/blog/images/brother-mfc-l3770cdw.jpg "Brother MFC-L3770CDW")](/blog/images/brother-mfc-l3770cdw.jpg)
+{{< embedImage image="/blog/images/brother-mfc-l3780cdw.png" alt="Brother MFC-L3780CDW" title="Brother MFC-L3780CDW" alignment="center" >}}
 
-* **Price:** Around $459
-* **Toners:** Purchasing [Brother MFC-L3770CDW toner cartridges](https://www.compandsave.com/brother/mfc/mfc-l3770cdw-toner-cartridges) from CompAndSave saves you up to $228.50 (63% off retail) for 23.95$ while ensuring the same toner formula.
+* **Toner:** [Brother TN229 and TN229XL toner](https://www.compandsave.com/brother/mfc/mfc-l3780cdw-toner-cartridges)
 
-[![Brother MFC-L3770CDW](/blog/images/brother-mfc-l3770cdw.png "Brother MFC-L3770CDW")](/blog/images/brother-mfc-l3770cdw.png)
+**Pros:**
+
+* Prints, copies, scans, and faxes
+* Fast printing and two-sided scanning
+* Wi-Fi, Ethernet, and USB
+
+**Cons:**
+
+* Large and heavy for a small desk
+* Turn off automatic firmware updates if you use compatible toner ([here's why](https://www.compandsave.com/blog/posts/brother-printer-issue-is-ink-lockdown-making-them-the-next-hp.html))
 
 ### Best Compact Laser Color Printer
 
-The **HP LaserJet Pro M255dw** is a reliable best compact laser color printer for businesses. It offers a print speed of up to 22 ppm, automatic duplex printing, and a 2.7" color touchscreen. With built-in security features, strong wireless connectivity, and remote printing via the HP Smart app, it ensures efficient and secure printing.
+The **HP Color LaserJet Pro 3201dw** is a compact color laser printer for small businesses and home offices. It replaces the Color LaserJet Pro M255dw from our earlier list, which HP has discontinued. It prints up to 26 pages per minute (letter) in color and black, prints on both sides automatically, and supports wireless and mobile printing through the HP Smart app.
 
-[![HP LaserJet Pro M255dw](/blog/images/printer-for-hp-color-laserjet-pro-m255dw-toner-cartridges.jpeg "HP LaserJet Pro M255dw")](/blog/images/printer-for-hp-color-laserjet-pro-m255dw-toner-cartridges.jpeg)
+* **Toner:** [HP 218A and 218X toner](https://www.compandsave.com/hp/color-laserjet/pro-3201dw-toner-cartridges)
 
-* **Price**: Around $399
-* **Toners**: The [HP LaserJet Pro M255dw toner cartridges](https://www.compandsave.com/brother/mfc/mfc-l3770cdw-toner-cartridges) at CompAndSave is priced at approximately $183.80 for a pack of four cartridges.
+**Pros:**
 
-[![HP LasrJet Pro M255dw](/blog/images/hp-laserjet-pro-m255dw.png "HP LaserJet Pro M255dw")](/blog/images/hp-laserjet-pro-m255dw.png)
+* Compact, print-only design
+* Automatic two-sided printing
+* Wireless and mobile printing
 
+**Cons:**
 
+* No scanner or copier
+* HP firmware updates can reject some non-HP toner chips, so consider turning off automatic updates if you use compatible toner
 
 ### Best Cheap Color Laser Printer
 
@@ -106,23 +119,26 @@ The **Brother HL-L3300CDW** is a reliable wireless color printer with 3-in-1 fun
 
 [![Brother HL-L3300CDW](/blog/images/brother-hl-l3300cdw.jpeg "Brother HL-L3300CDW")](/blog/images/brother-hl-l3300cdw.jpeg)
 
-* **Price**: Around $369.99
-* **Toners**: [Brother HL-L3300CDW toner cartridges](https://www.compandsave.com/brother/hl/hl-l3300cdw-toner-cartridges) available from $29.99 at CompAndSave
+* **Toner:** [Brother TN229 and TN229XL toner](https://www.compandsave.com/brother/hl/hl-l3300cdw-toner-cartridges)
 
 [![Brother HL-L3300CDW](/blog/images/brother-hl-l3300cdw-2.png "Brother HL-L3300CDW")](/blog/images/brother-hl-l3300cdw-2.png)
 
 ### Best Color Laser Printer for Office Use
 
-The **HP Color LaserJet Pro MFP M479fdw** is a high-performance multifunction best color laser printer for office use. It offers printing, scanning, copying, and faxing with speeds of up to 28 ppm. Its advanced security features and energy-efficient design make it ideal for growing businesses.
+The **HP Color LaserJet Pro MFP 4301fdw** is a multifunction color laser printer for busy offices. It replaces the Color LaserJet Pro MFP M479fdw from our earlier list, which HP has discontinued. It prints, scans, copies, and faxes at up to 35 pages per minute (letter), with automatic two-sided printing and wireless connectivity.
 
-[![HP Color LaserJet Pro MFP M479fdw](/blog/images/printer-for-hp-color-laserjet-pro-mfp-mf79fdw-toner-cartridges.jpeg "HP Color LaserJet Pro MFP M479fdw")](/blog/images/printer-for-hp-color-laserjet-pro-mfp-mf79fdw-toner-cartridges.jpeg)
+* **Toner:** [HP 210A and 210X toner](https://www.compandsave.com/hp/color-laserjet/pro-mfp-4301fdw-toner-cartridges)
 
-* **Price**: Around $695.00
-* **Toners**: [HP Color LaserJet Pro MFP M479fdw toner cartridges](https://www.compandsave.com/hp/color-laserjet/pro-mfp-m479fdw-toner-cartridges) available from $64.99 at CompAndSave
+**Pros:**
 
-[![HP Color LaserJet Pro MFP M479fdw](/blog/images/hp-color-laserjet-pro-mfp-m479fdw-2.png "HP Color LaserJet Pro MFP M479fdw")](/blog/images/hp-color-laserjet-pro-mfp-m479fdw-2.png)
+* Fast 35 ppm printing in color and black
+* Prints, scans, copies, and faxes
+* Built for small teams
 
+**Cons:**
 
+* Large footprint
+* HP firmware updates can reject some non-HP toner chips, so consider turning off automatic updates if you use compatible toner
 
 ### Best Home Office Colour Laser Printer
 
@@ -130,8 +146,7 @@ The **Brother HL-L8360CDW** is a high-performance color laser printer with print
 
 [![Brother HL-L8360CDW](/blog/images/printer-for-brother-hl-l8360cdw-toner-cartridges.jpeg "Brother HL-L8360CDW")](/blog/images/printer-for-brother-hl-l8360cdw-toner-cartridges.jpeg)
 
-* **Price**: Around $449.98
-* **Toners**: Purchasing [Brother HL-L8360CDW toner cartridges](https://www.compandsave.com/brother/hl/hl-l8360cdw-toner-cartridges) from CompAndSave saves you up to $544.50 (88% off retail price) for $18.49.
+* **Toner:** [Brother TN433 and TN436 toner](https://www.compandsave.com/brother/hl/hl-l8360cdw-toner-cartridges)
 
 [![Brother HL-L8360CDW](/blog/images/brother-hl-l8360cdw-2.png "Brother HL-L8360CDW")](/blog/images/brother-hl-l8360cdw-2.png)
 
