@@ -14,6 +14,8 @@ tags:
   - inkjet MFP
   - laser MFP
   - multifunction printers
+aliases:
+  - /posts/updated-best-home-office-printers-for-2021.html
 ---
 ![Best Multifunction Printer](/blog/images/best-mfp.png "Best Multifunction Printer (MFP) for Home & Office")
 

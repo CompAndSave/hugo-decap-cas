@@ -10,6 +10,8 @@ tags:
   - inkjet printers
   - best home printers
   - top rated home printers
+aliases:
+  - /posts/top-5-best-home-printers-2019.html
 ---
 ![Top Rated Home Printers](/blog/images/top-rated-home-printers.png "Top Rated Home Printers")
 

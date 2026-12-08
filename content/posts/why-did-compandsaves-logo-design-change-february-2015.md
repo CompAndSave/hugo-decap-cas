@@ -6,6 +6,9 @@ description: "Why Did CompAndSave's Logo Design Change – February 2015?"
 featured_image: /blog/images/archive/2015/02/ZADIE2BSMITH2B3.png
 authors: Denise Resendez
 tags: [American Heart Association,company logo,Heart Disease,logo design,CompAndSave.com,company logo design,American Heart Month]
+noindex: true
+sitemap:
+  disable: true
 ---
 
 [![CompAndSave Logo Design](/blog/images/ZADIE-SMITH-3-.png "CompAndSave's February 2015 Logo Design Update")](/blog/images/ZADIE-SMITH-3-.png)
