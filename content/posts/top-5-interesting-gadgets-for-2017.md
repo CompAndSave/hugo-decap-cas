@@ -6,6 +6,9 @@ description: "Top 5 Interesting Gadgets for 2017"
 featured_image: /blog/images/archive/2017/01/Wair-anti-pollution-scarf.jpg
 authors: Katy S
 tags: [games,technology trends,New Year]
+noindex: true
+sitemap:
+  disable: true
 ---
 
 [![new gadget for 2017](/blog/images/Wair-anti-pollution-scarf.jpg "Wair Anti-Pollution Scarf")](/blog/images/Wair-anti-pollution-scarf.jpg)

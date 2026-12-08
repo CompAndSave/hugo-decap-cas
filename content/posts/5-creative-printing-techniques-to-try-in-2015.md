@@ -13,6 +13,9 @@ tags:
   - printing
   - engraving
   - Inkjet printers
+noindex: true
+sitemap:
+  disable: true
 ---
 
 So you thought printing was just about shoving a sheet into the printer, clicking print, and getting your printout all in a few seconds? Well, inkjet printers are usually that simple to use, but there is much more to printing than printout out letters, bills, photos, etc. There are several different printing techniques that can give you impressive results, like these for example.

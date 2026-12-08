@@ -8,6 +8,8 @@ description: Looking for the best all-in-one printer under $500? Discover
   and copying.
 tags:
   - All-in-One Printers
+aliases:
+  - /posts/best-inkjet-all-in-one-printers-for-2014-holidays.html
 ---
 {{< embedImage image="/blog/images/best-all-in-one-printers-under-500.png" alt="Best All-in-One Printers Under $500 | CompAndSave" title="Best All-in-One Printers Under $500 | CompAndSave" alignment="center" >}}
 

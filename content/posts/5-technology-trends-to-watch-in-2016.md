@@ -6,6 +6,9 @@ description: "5 Technology Trends to Watch in 2016"
 featured_image: /blog/images/archive/2016/01/mobile-payment.jpg
 authors: Andrew Yeung
 tags: [technology,New Year,future technology]
+noindex: true
+sitemap:
+  disable: true
 ---
 
 
