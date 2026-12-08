@@ -149,8 +149,8 @@ Paper quality, size, loading, and environmental factors like humidity or tempera
 
 [Canon Printhead Cleaning: Restore Sharp, Vibrant Prints Fast](https://www.compandsave.com/blog/posts/canon-printhead-cleaning-restore-sharp-vibrant-prints-fast.html)
 
-[What Is a Printhead? Troubleshooting Clogs and More! | 2025](https://www.compandsave.com/blog/posts/what-is-a-printhead-troubleshooting-clogs-and-more-2025.html)
+[What Is a Printhead? Troubleshooting Clogs and More!](https://www.compandsave.com/blog/posts/what-is-a-printhead-troubleshooting-clogs-and-more-2025.html)
 
-[Printer Maintenance Tips to Extend Lifespan | Guide 2025](https://www.compandsave.com/blog/posts/printer-maintenance-tips-to-extend-lifespan-guide-2025.html)
+[Printer Maintenance Tips to Extend Lifespan | Guide](https://www.compandsave.com/blog/posts/printer-maintenance-tips-to-extend-lifespan-guide-2025.html)
 
 [How To Calibrate HP Printer For Perfect Color & Alignment](https://www.compandsave.com/blog/posts/how-to-calibrate-hp-printer-for-perfect-color-alignment.html)

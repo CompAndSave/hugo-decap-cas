@@ -1,5 +1,5 @@
 ---
-title: "Eco-Friendly Ink Cartridges: Print With A Purpose | 2024"
+title: "Eco-Friendly Ink Cartridges: Print With A Purpose"
 date: 2024-07-03T11:38:00.000+08:00
 authors: Trisha Olivar
 featured_image: /blog/images/eco-friendly-ink-cartridges.png

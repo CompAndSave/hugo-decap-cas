@@ -1,5 +1,5 @@
 ---
-title: "How to Refill Ink Cartridge: Easy Steps | CompAndSave 2024 "
+title: "How to Refill Ink Cartridge: Easy Steps | CompAndSave"
 date: 2024-07-04T03:30:00.000+08:00
 authors: Trisha Olivar
 featured_image: /blog/images/how-to-refill-ink-cartridge.png

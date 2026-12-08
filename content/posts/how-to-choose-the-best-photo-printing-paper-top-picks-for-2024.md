@@ -40,9 +40,9 @@ There are several types of best photo print quality papers, each offering a uniq
 * **Luster and Satin Photo Paper:** Luster is between glossy and matte and offers a soft sheen. Satin has a subtle finish, perfect for high-contrast prints and professional-quality results.
 * **Metallic Photo Paper:** Its reflective, high-gloss texture enhances colors, making it ideal for striking, artistic prints with vibrant highlights. Metallic is a top choice for the highest quality photo paper.
 
-## Best Photo Printing Paper Options for 2025 | Glossy vs Matte 
+## Best Photo Printing Paper Options | Glossy vs Matte 
 
-Choosing the right photo paper enhances print quality. Whether printing high-quality photos or preserving memories, the right paper is crucial. Here are the best photo printing paper options for 2025:
+Choosing the right photo paper enhances print quality. Whether printing high-quality photos or preserving memories, the right paper is crucial. Here are the best photo printing paper options:
 
 ### 4 Best Glossy Photo Paper
 

@@ -1,5 +1,5 @@
 ---
-title: "How To Fix Printer Offline Problem: Guide 2024 | CompAndSave"
+title: "How To Fix Printer Offline Problem | CompAndSave"
 date: 2024-07-02T11:52:00.000+08:00
 authors: Trisha Olivar
 featured_image: /blog/images/how-to-fix-printer-offline-problem.png

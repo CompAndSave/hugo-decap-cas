@@ -140,7 +140,7 @@ OEM ink refers to cartridges made directly by printer brands, such as HP, Canon,
 
 ## **Related Articles:**
 
-[Printer Ink Cartridge: How You Can Save Up to 80% in 2025](https://www.compandsave.com/blog/posts/printer-ink-cartridge-how-you-can-save-up-to-80-in-2025.html)
+[Printer Ink Cartridge: How You Can Save Up to 80%](https://www.compandsave.com/blog/posts/printer-ink-cartridge-how-you-can-save-up-to-80-in-2025.html)
 
 [Are Remanufactured Ink Cartridges Good?](https://www.compandsave.com/blog/posts/are-remanufactured-ink-cartridges-good.html)
 

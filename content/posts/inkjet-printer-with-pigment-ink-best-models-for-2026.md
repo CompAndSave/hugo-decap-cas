@@ -232,7 +232,7 @@ Pigment-based printers are ideal for small businesses, home offices, photographe
 
 ## **Related Articles**
 
-[Printer Ink Cartridge: How You Can Save Up to 80% in 2025](https://www.compandsave.com/blog/posts/printer-ink-cartridge-how-you-can-save-up-to-80-in-2025.html)
+[Printer Ink Cartridge: How You Can Save Up to 80%](https://www.compandsave.com/blog/posts/printer-ink-cartridge-how-you-can-save-up-to-80-in-2025.html)
 
 [Pigment Ink vs Dye Ink: Which is Best for Photo Printing?](https://www.compandsave.com/blog/posts/pigment-ink-vs-dye-ink-which-is-best-for-photo-printing.html)
 

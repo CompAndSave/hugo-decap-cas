@@ -146,8 +146,8 @@ WPS is one of several options. You can also use the Control Panel, Wireless Setu
 
 [How To Connect Printer To WiFi: Wireless Printing Guide](https://www.compandsave.com/blog/posts/how-to-connect-printer-to-wi-fi-wireless-printing-guide.html)
 
-[How To Fix Printer Offline Problem: Guide 2024 | CompAndSave](https://www.compandsave.com/blog/posts/how-to-fix-printer-offline-problem-guide-2024-compandsave.html)
+[How To Fix Printer Offline Problem | CompAndSave](https://www.compandsave.com/blog/posts/how-to-fix-printer-offline-problem-guide-2024-compandsave.html)
 
-[Printer Won't Print: Top 15 FAQs & Fixes (2025 Guide)](https://www.compandsave.com/blog/posts/printer-wont-print-top-15-faqs-fixes-2025-guide.html)
+[Printer Won't Print: Top 15 FAQs & Fixes](https://www.compandsave.com/blog/posts/printer-wont-print-top-15-faqs-fixes-2025-guide.html)
 
-[Common Printer Problems And Solutions | CompAndSave 2024](https://www.compandsave.com/blog/posts/common-printer-problems-and-solutions-compandsave-2024.html)
+[Common Printer Problems And Solutions | CompAndSave](https://www.compandsave.com/blog/posts/common-printer-problems-and-solutions-compandsave-2024.html)

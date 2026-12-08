@@ -190,4 +190,4 @@ Not usually. Most cases of printing black can be fixed at home using simple trou
 
 [Canon Printer Not Accepting Ink Cartridge: How to Solve It Fast](https://www.compandsave.com/blog/posts/canon-printer-not-accepting-ink-cartridge-how-to-solve-it-fast.html)
 
-[Printer Maintenance Tips to Extend Lifespan | Guide 2025](https://www.compandsave.com/blog/posts/printer-maintenance-tips-to-extend-lifespan-guide-2025.html)
+[Printer Maintenance Tips to Extend Lifespan | Guide](https://www.compandsave.com/blog/posts/printer-maintenance-tips-to-extend-lifespan-guide-2025.html)
