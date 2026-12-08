@@ -225,6 +225,6 @@ Maintenance for EcoTanks is minimal; occasional nozzle cleaning and proper handl
 
 [Inkjet vs Laser: Difference Between Inkjet and Laser Printers Guide](https://www.compandsave.com/blog/posts/inkjet-vs-laser-printer-which-is-better.html)
 
-[Best Ink Tank Printer For Home & Office in 2025](https://www.compandsave.com/blog/posts/best-ink-tank-printer-for-home-office-in-2025-compandsave.html)
+[Best Ink Tank Printer For Home & Office](https://www.compandsave.com/blog/posts/best-ink-tank-printer-for-home-office-in-2025-compandsave.html)
 
 [Top Laser Printers for Home: Fast, Reliable & Budget-Friendly](https://www.compandsave.com/blog/posts/top-laser-printers-for-home-fast-reliable-budget-friendly.html)

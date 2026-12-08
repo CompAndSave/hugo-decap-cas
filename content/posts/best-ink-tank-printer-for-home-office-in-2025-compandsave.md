@@ -1,11 +1,11 @@
 ---
-title: Best Ink Tank Printer For Home & Office in 2025 | CompAndSave
+title: Best Ink Tank Printer for Home & Office | CompAndSave
 date: 2025-07-30T05:02:00.000+08:00
 authors: Trisha Olivar
 featured_image: /blog/images/best-ink-tank-printer-for-home-office-in-2025.png
-description: Looking for the best ink tank printer in 2025? Explore our top
-  picks for cost-effective models perfect for home and office use. Save more on
-  every print!
+description: Looking for the best ink tank printer? Explore our top picks for
+  cost-effective models perfect for home and office use. Save more on every
+  print!
 tags:
   - canon megatank printer
   - epson ecotank
@@ -15,11 +15,13 @@ tags:
   - refillable ink tank printer
   - inkjet printer
 ---
-{{< embedImage image="/blog/images/best-ink-tank-printer-for-home-office-in-2025.png" alt="Best Ink Tank Printer For Home & Office in 2025" title="Best Ink Tank Printer For Home & Office in 2025" alignment="center" >}}
+{{< embedImage image="/blog/images/best-ink-tank-printer-for-home-office-in-2025.png" alt="Best Ink Tank Printer for Home & Office" title="Best Ink Tank Printer for Home & Office" alignment="center" >}}
+
+*Updated December 2026: all three printers on our earlier list are no longer sold new, so we replaced them with current models and removed prices that had gone out of date.*
 
 More people are making the switch from traditional cartridge printers to ink tank printers for one simple reason—cost savings without compromising quality. Whether you're printing schoolwork, business documents, or photos, these [printers with refillable ink tanks](https://www.compandsave.com/blog/posts/best-refillable-inkjet-printer-our-top-4-picks.html) offer long-term value and convenience.
 
-In this guide, we’ll explain what ink tank printers are, how to choose the right one, why they’re a wise investment for budget-conscious users, and our top picks for the best ink tank printer ink 2025. Let’s begin!
+In this guide, we’ll explain what ink tank printers are, how to choose the right one, why they’re a wise investment for budget-conscious users, and our top picks for the best ink tank printers. Let’s begin!
 
 ## **What Is an Ink Tank Printer?**
 
@@ -39,7 +41,7 @@ Start by asking yourself how often you print. If you print dozens of pages a wee
 
 ### **2. Check for wireless and mobile printing**
 
-In 2025, printing from your phone or laptop without a cord should be the norm. Look for ink tank printers that support Wi-Fi, Bluetooth, and mobile apps like AirPrint (Apple) or Mopria (Android). For example, if you often print photos directly from your iPhone, an AirPrint-enabled printer will make that super easy. This kind of flexibility is especially helpful for households with multiple devices or shared workspaces.
+Today, printing from your phone or laptop without a cord should be the norm. Look for ink tank printers that support Wi-Fi, Bluetooth, and mobile apps like AirPrint (Apple) or Mopria (Android). For example, if you often print photos directly from your iPhone, an AirPrint-enabled printer will make that super easy. This kind of flexibility is especially helpful for households with multiple devices or shared workspaces.
 
 ### **3. Compare print speed and quality**
 
@@ -49,56 +51,49 @@ Not all printers are fast, and not all fast printers produce high-quality prints
 
 Many **refillable ink tank printers** come as all-in-one machines that can also scan, copy, and sometimes fax. This is perfect for home offices or anyone who needs to digitize documents or make quick copies. For instance, a student can scan homework pages for submission, while a business owner might need to copy receipts or contracts. Multifunction printers save space and money by combining several tools into one.
 
-## **Best Printers with Refillable Ink Tanks in 2025: Our Top Picks!**
+## **Best Printers with Refillable Ink Tanks: Our Top Picks!**
 
-Now, are you ready to upgrade your printing setup? We've rounded up the best printers with refillable ink tanks in 2025 to help you save money, print more, and deal with fewer ink refills. Whether you need a reliable printer for work, school, or home use, these models offer excellent performance and long-term value. From budget-friendly basics to feature-packed all-in-ones, there's a refillable ink tank printer here to match your needs and budget.
+Now, are you ready to upgrade your printing setup? We've rounded up the best printers with refillable ink tanks to help you save money, print more, and deal with fewer ink refills. Whether you need a reliable printer for work, school, or home use, these models offer excellent performance and long-term value. From budget-friendly basics to feature-packed all-in-ones, there's a refillable ink tank printer here to match your needs and budget.
 
-### **1. Canon G7020 All-in-One Supertank Printer**
+### **1. Canon MAXIFY GX4020 MegaTank All-in-One**
 
-{{< embedImage image="/blog/images/canon-g7020-all-in-one-supertank-printer.png" alt="Canon G7020 All-in-One Supertank Printer" title="Canon G7020 All-in-One Supertank Printer" alignment="center" >}}
+The Canon MAXIFY GX4020 takes the place of the Canon G7020 from our earlier list, which Canon has discontinued. It's a refillable MegaTank all-in-one for home offices that print a lot: it uses GI-26 pigment ink bottles, and Canon says the ink in the box lasts up to two years at about 200 pages a month. It prints, scans, copies and faxes, has a 35-sheet automatic document feeder, prints on both sides automatically, and connects by Wi-Fi or wired Ethernet.
 
-The Canon G7020 is a powerful all-in-one refillable ink tank printer designed for home offices that need high-volume printing without constant cartridge replacements. With Canon’s MegaTank system, you can print up to 6,000 black-and-white or 7,700 color pages from a single set of ink bottles—perfect for everyday documents, color flyers, and more. It also includes wireless printing, mobile support, auto duplexing, and even voice control with Alexa. Plus, it offers scanning, copying, and faxing—all in a compact, professional-looking unit.
-
-* **Printer Price:** $249.00 ([Amazon](https://www.amazon.com/Canon-Wireless-Supertank-Megatank-Printing/dp/B081TZ38X2))
-* **OEM Ink Price:** GI-20 Pigment Black - $21.99 | GI-20 Colored - $13.99
-* **CompAndSave Ink:** [GI-20 Pigment Black - $8.99](https://www.compandsave.com/canon/pixma/g6020-g-10828/gi-20-ink-cartridges-s-10901/gi-20bk-black-p-10936) | [GI-20 Colored - $5.99](https://www.compandsave.com/canon/gi-20-ink-cartridges/gi-20c-cyan)
-* **CompAndSave Ink Cost Per Page**: Black -  0.15 cents | Colored  - 0.08 cents
+* **Ink:** [Canon GI-26 ink bottles](https://www.compandsave.com/canon/maxify/gx4020-ink-bottles)
 
 | PROS | CONS |
 | --- | --- |
-| Great for multi-user households or small teams | Slower color print speeds (6.8 ppm) |
-| Supports wireless, mobile, and Alexa-enabled printing | No touchscreen interface for easier navigation |
-| Includes auto 2-sided printing and ADF for added convenience | Heavier than average for a home printer (17.8 lbs) |
+| Great for multi-user households or small teams | Costs more up front than a cartridge printer |
+| Prints, scans, copies and faxes, with a 35-sheet ADF | The ADF doesn't scan both sides of a page automatically |
+| Auto 2-sided printing, plus Wi-Fi and wired Ethernet | Larger than a basic home printer |
 
 
-### **2. Epson ET-4800 Compact Wireless Refillable Ink Printer**
+### **2. Epson EcoTank ET-4950 Wireless All-in-One Supertank Printer**
 
-{{< embedImage image="/blog/images/epson-et-4800-compact-wireless-refillable-ink-printer.png" alt="Epson ET-4800 Compact Wireless Refillable Ink Printer" title="Epson ET-4800 Compact Wireless Refillable Ink Printer" alignment="center" >}}
+The Epson EcoTank ET-4950 replaces the ET-4800 from our earlier list, which Epson no longer sells. Designed for busy home offices, it fills from Epson 502 ink bottles instead of cartridges. Epson rates it at 18 pages per minute for black and 9 for color (ISO). It prints on both sides automatically, holds 250 sheets of paper, scans, copies and faxes with an automatic document feeder, and connects by Wi-Fi or Ethernet.
 
-Designed for busy home offices, this compact Epson model offers a cartridge-free printing experience that’s both eco-friendly and cost-effective. With Epson’s EcoFit bottle system, refilling ink is quick, clean, and cartridge-free—each bottle set replaces up to 80 cartridges. It prints up to 4,500 black and 7,500 color pages, making it ideal for regular document printing, schoolwork, and light photo use. This printer with refillable ink also offers wireless and Ethernet connectivity, voice control with Alexa, and a built-in scanner, copier, fax, and ADF for daily productivity.
-
-* **Printer Price:** $259.00 ([Amazon](https://www.amazon.com/Epson-Wireless-Cartridge-Free-Supertank-Ethernet/dp/B09P45LR5T/ref=sr_1_2?crid=1FZOFU8THT6Y1&dib=eyJ2IjoiMSJ9.i4i4QnnBnejBdyvQM7CXwiL5uIXyvteN98Hi9DhI50zcNHcOw_2A9MWpfbWO_TJLuFNbMTR2wW2wI7z-POf79Y1WqVvNcsuDjH6Lt1o56cV8sy0tkMC5NrTBGmI_WR7f_yR2bBn3FglNB81UEL7NUVS32eNIZWIAkmgs99o-gDnp3pybz7XScSsQm-PkPjX-DYpi6gyZIA1z8iMdIKnvAvjB0cq4GuWlroFazzesY3Q8cmr8Bt08Luf6V3NuDTWEhHLrpchWOMKuXNaf_hbAnifD2g5JBgVV9AXHvKrj9kg.l6Z5HNTOSHCT9zWIddyzTdj5OtbUprmeM1zSuCqiAOY&dib_tag=se&keywords=Epson%2B4850&qid=1753864487&s=electronics&sprefix=epson%2B4850%2Celectronics%2C729&sr=1-2&th=1))
-* **OEM Ink Price:** 522 Black and Color Ink Bottles, 4-Pack - $63.95
-* **CompAndSave Ink:** [522 Black and Color Ink Bottles, 4-Pack - $23.80](https://www.compandsave.com/epson/ecotank/et-2400-wireless-color-all-in-one-g-22466/522-ink-cartridges-s-10906/t522-4-combo-p-11894)
-* **CompAndSave Ink Cost Per Page**: 0.09 cents
+* **Ink:** [Epson 502 ink bottles](https://www.compandsave.com/epson/ecotank/et-4950-ink-bottles)
 
 |  PROS | CONS |
 | --- | --- |
-|  Cartridge-free printing with easy-to-fill EcoFit bottles | Slower print speeds (5 ppm color, 10 ppm black) |
-|  Supports mobile and voice-activated printing |  No automatic 2-sided printing |
-|  Compact and lightweight—great for small desks |  Smaller display screen can be hard to navigate |
+|  Cartridge-free printing with Epson 502 ink bottles | Costs more up front than most home printers |
+|  Auto 2-sided printing and a 250-sheet paper tray | Larger than a compact home printer |
+|  Fax, ADF, Wi-Fi and Ethernet for office work | Color printing is slower than black (9 ppm vs 18 ppm) |
 
 
-### **3. Brother MFC-J1215W All-in-One Affordable INKvestment Printer**
+### **3. Canon PIXMA G3270 MegaTank All-in-One**
 
-{{< embedImage image="/blog/images/brother-mfc-j1215w-all-in-one-affordable-inkvestment-printer.png" alt="Brother MFC-J1215W All-in-One Affordable INKvestment Printer" title="Brother MFC-J1215W All-in-One Affordable INKvestment Printer" alignment="center" >}}
+{{< embedImage image="/blog/images/canon-megatank-g3270-all-in-one-wireless-inkjet-printer.png" alt="Canon PIXMA G3270 MegaTank All-in-One" title="Canon PIXMA G3270 MegaTank All-in-One" alignment="center" >}}
 
-Perfect for everyday printing needs, this Brother all-in-one printer uses the INKvestment Tank system, which features upgraded cartridges designed to hold more ink and deliver continuous printing for up to a year. It supports wireless, USB, and mobile printing via the Brother Mobile Connect App, making it easy to print, scan, and manage from your phone or tablet. With a compact footprint and user-friendly interface, it’s ideal for home offices and families who want reliable performance without frequent ink replacements. 
+The Canon PIXMA G3270 replaces the Brother MFC-J1215W from our earlier list, which Brother has discontinued. Unlike the Brother, which used high-capacity cartridges, the G3270 is a true ink tank printer: one set of GI-21 ink bottles prints up to 6,000 black-and-white or 7,700 color pages, according to Canon. It prints, scans and copies, connects over Wi-Fi, and is a budget-friendly choice for families and students.
 
-* **Printer Price:** $133.90 ([Amazon](https://www.amazon.com/Brother-MFC-J1215W-INKvestment-Wireless-Printer/dp/B096S4BMFS))
-* **OEM Ink Price:** LC404 Black - $30.99 | LC404 Color  - $18.79
-* **CompAndSave Ink:** [LC404 Black - $10.99](https://www.compandsave.com/brother/mfc/mfc-j1215w-g-22712/lc404-ink-cartridges-s-22703/lc404bk-black-p-22704) | [LC404 Color  - $10.99](https://www.compandsave.com/brother/lc404-ink-cartridges/lc404c-cyan)
-* **CompAndSave Ink Cost Per Page**: 1.47 cents
+* **Ink:** [Canon GI-21 ink bottles](https://www.compandsave.com/canon/pixma/g3270-ink-bottles)
+
+| PROS | CONS |
+| --- | --- |
+| Very low cost per page with refillable tanks | No automatic 2-sided printing |
+| Wireless printing from phones, laptops and PCs | No document feeder or fax |
+| Affordable entry into ink tank printing | Slower than office models (about 11 ppm black, 6 ppm color) |
 
 ## **So, Which is the Best Ink Tank Printer?**
 

@@ -1,9 +1,9 @@
 ---
-title: "Best Printer for Mac in 2025: Home & Office Picks"
+title: "Best Printer for Mac: Home & Office Picks"
 date: 2025-07-03T01:12:00.000+08:00
 authors: Trisha Olivar
 featured_image: /blog/images/best-printer-for-mac-in-2025.png
-description: Looking for the best printer for Mac in 2025? Explore our top picks
+description: Looking for the best printer for Mac? Explore our top picks
   featuring seamless AirPrint, fast wireless printing, and affordable ink and
   toner options!
 tags:
@@ -15,17 +15,19 @@ tags:
   - AirPrint-Enabled Printer
   - Best Printer for Mac
 ---
-![Best Printer for Mac in 2025](/blog/images/best-printer-for-mac-in-2025.png "Best Printer for Mac in 2025: Home & Office Picks")
+![Best Printer for Mac](/blog/images/best-printer-for-mac-in-2025.png "Best Printer for Mac: Home & Office Picks")
+
+*Updated December 2026: we replaced both inkjet picks, which are no longer sold, and removed prices that had gone out of date.*
 
 Got a new Mac and wondering which printer won’t give you setup issues? Not all models work smoothly with macOS, and the last thing you need is a driver error when you’re on a deadline.
 
-This guide lists the best printer for Mac in 2025—reliable, easy-to-connect options for home or office use. These printers compatible with Mac support AirPrint, wireless printing, and affordable ink or toner to keep your printer running efficiently. Once you've chosen the right one, you can easily check out our guide on “[How to Add Printer to Mac](https://www.compandsave.com/blog/posts/how-to-add-printer-to-mac-steps-and-troubleshooting-tips.html)”. Let’s get you printing—hassle-free!
+This guide lists the best printers for Mac—reliable, easy-to-connect options for home or office use. These printers compatible with Mac support AirPrint, wireless printing, and affordable ink or toner to keep your printer running efficiently. Once you've chosen the right one, you can easily check out our guide on “[How to Add Printer to Mac](https://www.compandsave.com/blog/posts/how-to-add-printer-to-mac-steps-and-troubleshooting-tips.html)”. Let’s get you printing—hassle-free!
 
 **In this guide, we will discuss:**
 
 * Printers Compatible with Mac: Why Does It Matter?
 * Tips for Choosing the Right Printer for Your Mac
-* Best Printer for Mac in 2025: Inkjet and Laser Top Picks
+* Best Printer for Mac: Inkjet and Laser Top Picks
 
 ## **Printers Compatible with Mac: Why Does It Matter?**
 
@@ -71,22 +73,17 @@ If you print or scan often, extra features can save you time and effort. These f
 * Scanning and copying features are useful for school, work, or documents.
 * An automatic document feeder (ADF) is ideal if you frequently scan multi-page documents.
 
-## **Best Printer for Mac in 2025: Inkjet and Laser Top Picks**
+## **Best Printer for Mac: Inkjet and Laser Top Picks**
 
 Finding printers compatible with Mac doesn’t have to be hard. We’ve listed the top models for both inkjet and laser printers that are simple to set up, support wireless printing, and help you save on ink or toner. Whether you're printing documents or photos, these options are ideal for both home and office use.
 
 ### **Inkjet Printers for Mac**
 
-#### **1. Epson EcoTank ET-3850**
+#### **1. Epson EcoTank ET-3950**
 
-{{< embedImage image="/blog/images/et-3850.png" alt="Epson EcoTank ET-3850" title="Epson EcoTank ET-3850" alignment="center" >}}
+The [Epson EcoTank ET-3950](https://www.compandsave.com/epson/ecotank/et-3950-ink-bottles) is a wireless all-in-one color printer that works well with Mac computers, including MacBook and iMac models. Epson lists it as the replacement for the ET-3850 from our earlier list, and it uses the same Epson 502 ink bottles. It uses refillable ink tanks instead of cartridges, helping you save money in the long run. With print speeds of 18 ppm black and 9 ppm color (ISO), two-sided printing, a 250-sheet paper tray and an auto document feeder, it's a solid pick for home or office use. It also supports AirPrint, making it easy to print from your Apple devices.
 
-The [Epson EcoTank ET-3850](https://www.compandsave.com/epson/ecotank/et-3850-wireless-color-all-in-one-ink-bottles) is a wireless all-in-one color printer that works well with Mac computers, including MacBook and iMac models. It uses refillable ink tanks instead of cartridges, helping you save money in the long run. With fast printing speeds (15.5 ppm black, 8.5 ppm color), two-sided printing, and an auto document feeder, it's a solid pick for home or office use. It also supports AirPrint, making it easy to print from your Apple devices.
-
-* **Printer Price:** $321.99 ([Amazon](https://www.amazon.com/Epson-Wireless-Cartridge-Free-Supertank-Ethernet/dp/B096N7TXR1))
-* **OEM Ink Price:** 502 Black and Color Ink Bottles, 4-Pack - $66.95
-* **CompAndSave Ink:** [502 Black and Color Ink Bottles, 4-Pack - $25.96](https://www.compandsave.com/epson/ecotank/et-3850-wireless-color-all-in-one-g-11627/502-ink-cartridges-s-7415/t502-4-combo-p-10148)
-* **CompAndSave Ink Cost Per Page**: 0.1 cents
+* **Ink:** [Epson 502 ink bottles](https://www.compandsave.com/epson/ecotank/et-3950-ink-bottles)
 
 **Pros**
 
@@ -98,26 +95,21 @@ The [Epson EcoTank ET-3850](https://www.compandsave.com/epson/ecotank/et-3850-wi
 * Higher upfront cost
 * Bulkier than regular home printers
 
-#### **2. Canon PIXMA G6020**
+#### **2. Canon MAXIFY GX4020**
 
-{{< embedImage image="/blog/images/canon-pixma-g6020.png" alt="Canon PIXMA G6020" title="Canon PIXMA G6020" alignment="center" >}}
+If you're looking for a high-volume printer for your Apple setup, the [Canon MAXIFY GX4020](https://www.compandsave.com/canon/maxify/gx4020-ink-bottles) is a great choice. It takes the place of the Canon PIXMA G6020 from our earlier list, which is no longer sold new. This wireless all-in-one MegaTank printer supports Apple AirPrint for easy printing from a Mac, iPhone or iPad. It's built for heavy use: Canon says the ink in the box lasts up to two years at about 200 pages a month. It prints, scans, copies and faxes, with a 35-sheet document feeder and automatic 2-sided printing, so it's a solid all-rounder for home or office use.
 
-If you're looking for a budget-friendly, high-volume printer for your Apple setup, the [Canon PIXMA G6020](https://www.compandsave.com/canon/pixma/g6020-ink-cartridges) is a great choice. This wireless all-in-one Megatank printer works well with Mac computers and supports Apple’s AirPrint for easy mobile printing. It’s built for heavy use, with refillable ink tanks that can last up to two years and print thousands of pages before needing a refill. With speeds of up to 13 black-and-white and 6.8 color pages per minute, plus scanning, copying, and auto 2-sided printing, it’s a solid all-rounder for home or office use.
-
-* **Printer Price:** $229.00 ([Amazon](https://www.amazon.com/dp/B07SQZNSQY?tag=azonsite02-20))
-* **OEM Ink Price:** GI-20 Pigment Black - $21.99 | GI-20 Colored - $13.99
-* **CompAndSave Ink:** [GI-20 Pigment Black - $8.99](https://www.compandsave.com/canon/pixma/g6020-g-10828/gi-20-ink-cartridges-s-10901/gi-20bk-black-p-10936) | [GI-20 Colored - $5.99](https://www.compandsave.com/canon/gi-20-ink-cartridges/gi-20c-cyan)
-* **CompAndSave Ink Cost Per Page**: Black -  0.15 cents | Colored  - 0.08 cents
+* **Ink:** [Canon GI-26 ink bottles](https://www.compandsave.com/canon/maxify/gx4020-ink-bottles)
 
 **Pros**
 
 * High ink yield for long-term savings
-* Compact design with scan, copy, and duplex features
+* Document feeder, fax and duplex printing
 
 **Cons**
 
-* Slower color printing
-* No touchscreen
+* Costs more up front than a cartridge printer
+* The document feeder doesn't scan both sides automatically
 
 ### **Laser Printers for Mac**
 
@@ -127,10 +119,7 @@ If you're looking for a budget-friendly, high-volume printer for your Apple setu
 
 One of the best laser printers for Mac is the [Brother HL-L3220CDW](https://www.compandsave.com/brother/hl/hl-l3220cdw-toner-cartridges). It is a fast and reliable color laser printer built for busy home offices. It works smoothly with Mac devices and supports wireless printing through AirPrint and other mobile platforms. With print speeds up to 19 pages per minute and automatic two-sided printing, it’s a great choice for professionals who need high-quality documents. It also features a 250-sheet paper tray and built-in security, making it efficient and secure for daily use.
 
-* **Printer Price:** $249.99 ([Amazon](https://www.amazon.com/dp/B0CFCYYZLM?tag=azonsite02-20&th=1))
-* **OEM Toner Price:** TN229 Standard-Yield Toner, 4 Pack (CMYK) - $286.99
-* **CompAndSave Toner:** [TN2294PK Standard-Yield Toner, 4 Pack (CMYK) - $159.96](https://www.compandsave.com/brother/hl/hl-l3220cdw-g-23662/tn229-toner-cartridges-s-23650/tn229-4-combo-p-23655)
-* **CompAndSave Toner Cost Per Page**: 3.14 cents
+* **Toner:** [Brother TN229 toner cartridges](https://www.compandsave.com/brother/hl/hl-l3220cdw-toner-cartridges)
 
 **Pros**
 
@@ -148,10 +137,7 @@ One of the best laser printers for Mac is the [Brother HL-L3220CDW](https://www.
 
 If you only print black and white, the [Brother DCP-L2640DW](https://www.compandsave.com/brother/dcp/dcp-l2640dw-toner-cartridges) is a great all-in-one laser printer that works well with Mac computers. It prints at a super-fast rate—up to 36 pages per minute—and also allows you to scan and copy. With wireless and Ethernet connection options, it’s easy to set up in any home or small office. It even has a 50-page auto document feeder to save time when scanning or copying multiple pages.
 
-* **Printer Price:** $199.99 ([Amazon](https://www.amazon.com/dp/B0CPLFTPCV?tag=azonsite02-20&th=1))
-* **OEM Toner Price:** TN830XL Black High Yield - $93.49
-* **CompAndSave Toner:** [TN830XL Black High Yield - $49.99](https://www.compandsave.com/brother/dcp/dcp-l2640dw-g-23774/tn830xl-toner-cartridge-black-p-23761)
-* **CompAndSave Toner Cost Per Page**: 1.67 cents
+* **Toner:** [Brother TN830 and TN830XL toner](https://www.compandsave.com/brother/dcp/dcp-l2640dw-toner-cartridges)
 
 **Pros**
 

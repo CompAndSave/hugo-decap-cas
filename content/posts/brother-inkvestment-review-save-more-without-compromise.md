@@ -170,4 +170,4 @@ Brother printer INKvestment tank systems reduce waste by using refillable tanks 
 
 [Ink Tank Printer: How to Refill It Safely](https://www.compandsave.com/blog/posts/ink-tank-printer-how-to-refill-safely-guide-2025.html)
 
-[Best Ink Tank Printer For Home & Office in 2025 | CompAndSave](https://www.compandsave.com/blog/posts/best-ink-tank-printer-for-home-office-in-2025-compandsave.html)
+[Best Ink Tank Printer for Home & Office | CompAndSave](https://www.compandsave.com/blog/posts/best-ink-tank-printer-for-home-office-in-2025-compandsave.html)
