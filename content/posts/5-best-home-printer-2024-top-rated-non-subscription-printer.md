@@ -17,6 +17,8 @@ tags:
 ---
 [![Printers Without Subscriptions](/blog/images/printers-without-subscriptions.png "Top Printers Without Subscriptions for Affordable Printing")](/blog/images/printers-without-subscriptions.png)
 
+*Updated December 2026: we replaced three printers that are no longer sold or that need an HP account and original HP ink, corrected the Canon laser printer's details, and removed prices that had gone out of date.*
+
 Ready to break free from the constraints of recurring ink subscriptions? Printers without subscriptions, whether [inkjet or laser printer](https://www.compandsave.com/blog/posts/inkjet-vs-laser-printer-which-is-better.html), are gaining popularity among users seeking flexibility and cost control. These printers that don't require subscription offer straightforward operation, allowing you to manage printing expenses without the pressure of automatic shipments. If you're pondering the best printer, exploring non-subscription options can lead you to outstanding performance and value.
 
 In this blog, we’ll discuss:
@@ -50,23 +52,23 @@ While there are many benefits to non-subscription printer, potential disadvantag
 
 Discover top inkjet printers without a subscription that cater to the diverse needs of families, students, and home office users. These printers offer flexibility and cost savings while delivering high-quality prints for every occasion.
 
-### Model 1: HP OfficeJet Pro 9025e
+### Model 1: Canon MAXIFY GX4020
 
-The HP OfficeJet Pro 9025e is an all-in-one printer tailored for small businesses and home offices. It provides fast colour printing, advanced scanning capabilities, and efficient performance, making it ideal for various printing tasks. Its key features include automatic 2-sided scanning and high-quality output.
+The Canon MAXIFY GX4020 takes the place of the HP OfficeJet Pro 9025e from our earlier list. HP sells the 9025e and its successor, the 9125e, as HP+ printers: with HP+ turned on, they need an HP account and work only with original HP ink, which defeats the point of a printer without a subscription. The GX4020 is a refillable MegaTank all-in-one for home offices and small businesses, and Canon says the ink in the box lasts up to two years at about 200 pages a month.
 
 **Pros:**
 
-* Fast colour printing at 20 ppm; monochrome at 24 ppm.
-* Mobile app for wireless printing and scanning.
-* Auto-document feeder for convenience.
-* Enhanced security features.
+* Refillable ink tanks: no cartridges and no ink plan to sign up for.
+* Prints, copies, scans and faxes, with a 35-sheet automatic document feeder.
+* Automatic 2-sided printing.
+* Wi-Fi and wired Ethernet.
 
 **Cons:**
 
-* Requires an HP account and Original HP Ink for the HP+ system.
-* It weighs 25.7 pounds, limiting portability.
+* Costs more up front than a cartridge printer.
+* The document feeder doesn't scan both sides of a page automatically.
 
-**Price:** The HP OfficeJet Pro 9025e is priced around $400, making it a solid investment for small businesses and known as one of the [best household printers](https://www.compandsave.com/blog/posts/7-best-household-printers-you-can-buy-in-2024.html). By purchasing ink for the HP9025e from CompAndSave, you can save up to $240.00 (59% off the retail price) while enjoying the identical high-quality prints and ink formula.
+**Ink:** The GX4020 uses [Canon GI-26 ink bottles](https://www.compandsave.com/canon/maxify/gx4020-ink-bottles).
 
 ### Model 2: Canon Pixma TR8620a
 
@@ -84,25 +86,25 @@ The Canon Pixma TR8620a is a versatile wireless printer for families and student
 * Slower print speeds compared to some competitors.
 * Lacks some advanced security features
 
-**Price:** The Canon Pixma TR8620a is around $200, making it affordable for families and students. Replacement ink cartridges from [CompAndSave](https://www.compandsave.com) start at just $7.95, allowing you to maintain quality prints at a lower cost.
+**Ink:** The TR8620a uses [Canon PGI-280 and CLI-281 ink cartridges](https://www.compandsave.com/canon/pixma/tr8620a-ink-cartridges).
 
-### Model 3: Epson EcoTank ET-2760
+### Model 3: Epson EcoTank ET-2980
 
-The Epson EcoTank ET-2760 is an innovative cartridge-free printer designed for families seeking an affordable, easy-to-use solution. High-capacity, refillable ink tanks eliminate the hassle of frequent cartridge replacements while delivering outstanding print quality and convenience.
+The Epson EcoTank ET-2980 replaces the ET-2760 from our earlier list, which Epson has discontinued, and it uses the same Epson 502 ink bottles. It fills from bottles instead of cartridges, so you refill the tanks only when they run low. It's a compact all-in-one for families that prints, scans and copies, with a small colour display.
 
 **Pros:**
 
-* High-capacity ink tanks reduce the need for frequent replacements.
-* Significant savings on replacement ink—up to 90%.
-* Impressive print quality with PrecisionCore technology.
-* Auto 2-sided printing and built-in scanner.
+* High-capacity ink tanks reduce the need for frequent refills.
+* Automatic 2-sided printing.
+* Rated at 15 ppm for black and 8 ppm for colour (ISO).
+* Built-in flatbed scanner and copier.
 
 **Cons:**
 
-* Slower print speeds of 5 ppm for colour and 10.5 ppm for monochrome.
-* Slightly bulkier design compared to traditional printers.
+* Reviewers find it slow in everyday use, especially for photos.
+* 100-sheet paper tray, and no document feeder or fax.
 
-**Price:** The Epson EcoTank ET-2760 is priced around $350, providing great value for families. By purchasing EcoTank ink bottles from CompAndSave, you can save up to $97.96 (62% off retail price) while still enjoying high-quality prints.
+**Ink:** The ET-2980 uses [Epson 502 ink bottles](https://www.compandsave.com/epson/ecotank/et-2980-ink-bottles).
 
 
 
@@ -110,23 +112,23 @@ The Epson EcoTank ET-2760 is an innovative cartridge-free printer designed for f
 
 Discover the advantages of a laser printer without subscription for your family, educational needs, and home office setups. Explore some of the best options to find the perfect fit for your printing requirements.
 
-### Model 1: Brother HL-L2350DW
+### Model 1: Brother MFC-L2820DW
 
-The Brother HL-L2350DW is a compact laser printer ideal for busy homes or small offices. It boasts impressive print speeds of up to 32 pages per minute and features automatic duplex printing for enhanced efficiency. With versatile connectivity options, including built-in wireless and USB, this printer supports mobile printing for added convenience.
+The Brother MFC-L2820DW replaces the HL-L2350DW from our earlier list, which Brother has discontinued. It's a compact black-and-white laser all-in-one for busy homes and small offices: it prints and copies at up to 34 pages per minute, scans and faxes, and has an automatic document feeder for multi-page jobs.
 
 **Pros:**
 
-* Fast print speeds up to 32 ppm.
+* Fast print and copy speeds, up to 34 ppm.
 * Automatic duplex printing for cost-saving efficiency.
-* 250-sheet paper capacity reduces refill frequency.
-* Wireless connectivity for mobile printing.
+* 250-sheet paper tray reduces refill frequency.
+* Prints, copies, scans and faxes.
 
 **Cons:**
 
 * Limited to monochrome printing only.
-* It may require frequent toner replacement with high-volume use.
+* Brother firmware updates have changed how some printers work with third-party toner, so turn off automatic firmware updates if you use compatible toner. [Here's why](https://www.compandsave.com/blog/posts/brother-printer-issue-is-ink-lockdown-making-them-the-next-hp.html).
 
-**Price:** The Brother HL-L2350DW is priced around $160, making it a cost-effective choice for those seeking reliable laser printing. Purchasing toner from CompAndSave can save you up to $500.05 (65% off retail price), ensuring you get identical quality prints at a lower cost.
+**Toner:** The MFC-L2820DW uses [Brother TN830 and TN830XL toner](https://www.compandsave.com/brother/mfc/mfc-l2820dw-toner-cartridges).
 
 ### Model 2: Brother HL-L2460DW
 
@@ -142,26 +144,27 @@ The Brother HL-L2460DW is a compact monochrome laser printer designed for high-v
 **Cons:**
 
 * Limited to black and white printing.
-* Requires Brother Genuine Supplies for optimal performance.
+* Prints only: no scanner or copier.
 
-**Price:** The Brother HL-L2460DW is priced around $160, making it an affordable option for those needing efficient laser printing. Compatible toner cartridges start at $39.99, allowing you to maintain quality prints at a reasonable cost.
+**Toner:** The HL-L2460DW uses the same [Brother TN830 and TN830XL toner](https://www.compandsave.com/brother/hl/hl-l2460dw-toner-cartridges) as the MFC-L2820DW.
 
 ### **Model 3: Canon imageCLASS MF264dw II**
 
-The Canon imageCLASS MF262dw II is a reliable monochrome laser printer designed for efficiency in home and small office settings. Its wireless connectivity enables easy printing from multiple devices, making it a convenient choice for busy environments.
+The Canon imageCLASS MF264dw II is a reliable black-and-white laser all-in-one for home and small office settings. It prints, copies and scans, prints on both sides automatically, and connects over Wi-Fi so several devices can share it.
 
 **Pros:**
 
-* Fast monochrome printing at 30 ppm
-* Wireless connectivity for versatile printing options
-* Compact design suitable for small spaces
+* Fast monochrome printing at up to 30 ppm (letter).
+* Automatic duplex printing.
+* Wireless connectivity for versatile printing options.
+* Prints, copies and scans.
 
 **Cons:**
 
-* Lacks advanced features like automatic duplex printing.
-* Heavier at 27.3 pounds, which may affect portability.
+* Monochrome only.
+* The standard 051 toner lasts about 1,700 pages; choose the high-yield 051H (about 4,100 pages) if you print a lot.
 
-**Price:** The Canon imageCLASS MF262dw II is priced at around $200, providing an affordable solution for those needing efficient laser printing. Compatible toner cartridges from CompAndSave start at $75.05, allowing for significant savings while maintaining print quality.
+**Toner:** The MF264dw II uses [Canon 051 and 051H toner](https://www.compandsave.com/canon/imageclass/mf264dw-toner-cartridges).
 
 
 

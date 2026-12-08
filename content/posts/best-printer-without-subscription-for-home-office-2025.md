@@ -1,11 +1,11 @@
 ---
-title: Best Printer Without Subscription For Home & Office | 2025
+title: Best Printer Without Subscription for Home & Office
 date: 2025-06-18T07:33:00.000+08:00
 authors: Trisha Olivar
 featured_image: /blog/images/best-printer-without-subscription-for-home-office.png
-description: Looking for the best printer without subscription fees? Check out
-  our 2025 top picks for reliable, low-cost printers—no monthly ink plans
-  required forever!
+description: Looking for the best printer without subscription fees? See our
+  top picks for reliable, low-cost home and office printers that need no
+  monthly ink plan.
 tags:
   - non-subscription printer
   - inkjet printer
@@ -15,19 +15,21 @@ tags:
   - home and office printer
   - Best Printer Without Subscription
 ---
-![Best Printer Without Subscription For Home & Office](/blog/images/best-printer-without-subscription-for-home-office.png "Best Printer Without Subscription For Home & Office | 2025")
+![Best Printer Without Subscription For Home & Office](/blog/images/best-printer-without-subscription-for-home-office.png "Best Printer Without Subscription for Home & Office")
 
-***Looking for the best printer without subscription in 2025? You’re in the right place!***
+*Updated December 2026: we replaced two printers that are no longer sold, removed prices that had gone out of date, and updated the mobile printing apps.*
+
+***Looking for the best printer without a subscription? You’re in the right place!***
 
 Many home users and small office owners are choosing printers that don’t require subscription to avoid monthly fees and stay in control of their printing costs. These printers offer flexibility, allowing you to print on your terms and purchase ink only when needed.
 
-If you found our 2024 guide, [Top Printers Without Subscriptions for Affordable Printing](https://www.compandsave.com/blog/posts/5-best-home-printer-2024-top-rated-non-subscription-printer.html), helpful, this updated 2025 list brings you newer models with even more flexibility. Whether you print occasionally at home or run a small business, these non-subscription printers let you buy ink only when you need it—no contracts, no commitments!
+If you found our earlier guide, [Top Printers Without Subscriptions for Affordable Printing](https://www.compandsave.com/blog/posts/5-best-home-printer-2024-top-rated-non-subscription-printer.html), helpful, this list adds more models to consider. Whether you print occasionally at home or run a small business, these non-subscription printers let you buy ink only when you need it—no contracts, no commitments!
 
 **In this guide, we will discuss:**
 
 * Why Choose Printers Without Subscriptions?
 * What to Look for in a Non-Subscription Printer?
-* Best Printer Without Subscription: Top Picks in 2025!
+* Best Printer Without Subscription: Our Top Picks
 
 ## **Why Choose Printers Without Subscriptions?**
 
@@ -66,11 +68,11 @@ Consider the cost of replacing ink or toner and whether the printer accepts thir
 
 ### **4. Connectivity**
 
-A good non-subscription printer should fit seamlessly into your workflow. Look for features like wireless printing via Wi-Fi, USB connectivity, and mobile printing support through apps like Apple AirPrint, Google Cloud Print, or proprietary apps. These options make it easier to print from your phone, tablet, or laptop—no matter where you are, whether at home or in the office.
+A good non-subscription printer should fit seamlessly into your workflow. Look for features like wireless printing via Wi-Fi, USB connectivity, and mobile printing support through apps like Apple AirPrint, Mopria on Android, or the printer maker’s own app. These options make it easier to print from your phone, tablet, or laptop—no matter where you are, whether at home or in the office.
 
-## **Best Printer Without Subscription: Top Picks in 2025!**
+## **Best Printer Without Subscription: Our Top Picks**
 
-Now that you know what to look for, let’s check out the best printer without subscription plan for 2025. Whether you print at home or in a small office, these models help you avoid monthly ink fees. From refillable ink tanks to budget-friendly laser printers, here are our top picks for the year.
+Now that you know what to look for, let’s check out the best printers without a subscription plan. Whether you print at home or in a small office, these models help you avoid monthly ink fees. From refillable ink tanks to budget-friendly laser printers, here are our top picks.
 
 ### **Best Inkjet Printers Without Subscription**
 
@@ -82,23 +84,15 @@ The all-in-one [Epson EcoTank ET-2400](https://www.compandsave.com/epson/ecotank
 
 Built-in Wi-Fi, mobile printing, and a flatbed scanner make it a great everyday solution for families, students, or remote workers who want control over their printing, without the commitment of a subscription.
 
-* **Printer Price:** $179.00 ([Amazon](https://www.amazon.com/dp/B0BM9BFLMX?tag=azonsite02-20&th=1))
-* **OEM Ink Price:** 522 Black and Color Ink Bottles, 4-Pack - $63.95
-* **CompAndSave Ink:** [522 Black and Color Ink Bottles, 4-Pack - $23.80](https://www.compandsave.com/epson/ecotank/et-2400-wireless-color-all-in-one-g-22466/522-ink-cartridges-s-10906/t522-4-combo-p-11894)
-* **CompAndSave Ink Cost Per Page**: 0.09 cents
+* **Ink:** [Epson 522 ink bottles, black and color 4-pack](https://www.compandsave.com/epson/ecotank/et-2400-wireless-color-all-in-one-g-22466/522-ink-cartridges-s-10906/t522-4-combo-p-11894)
 
-#### **2. Canon PIXMA G7020 - High-Volume, Low-Cost Printing**
+#### **2. Canon MAXIFY GX4020 - High-Volume, Low-Cost Printing**
 
-{{< embedImage image="/blog/images/canon-pixma-g7020.png" alt="Canon PIXMA G7020" title="Canon PIXMA G7020" alignment="center" >}}
+If you want a printer that doesn’t require a subscription and is built for a busy home office, the [Canon MAXIFY GX4020](https://www.compandsave.com/canon/maxify/gx4020-ink-bottles) is a great choice. It takes the place of the Canon PIXMA G7020 from our earlier list, which Canon has discontinued. Its refillable MegaTank system uses GI-26 pigment ink bottles, and Canon says the ink in the box lasts up to two years at about 200 pages a month—without signing up for any ink plan.
 
-If you want printers that don’t require subscription and are built for busy home offices with high-volume, low-cost printing needs, the [Canon PIXMA G7020](https://www.compandsave.com/canon/pixma/g7020-ink-cartridges) is a great choice. With its refillable MegaTank ink system, you can print up to 6,000 black-and-white or 7,700 color pages using just one set of inks—without signing up for any ink plan. 
+This all-in-one prints, scans, copies and faxes, has a 35-sheet automatic document feeder (ADF) for multi-page jobs, prints on both sides automatically, and connects by Wi-Fi or wired Ethernet.
 
-This all-in-one printer also features wireless printing, scanning, copying, faxing, and an automatic document feeder (ADF) for multitasking. Compatible with Alexa and packed with productivity features, the G7020 offers long-term savings and full control over your printing.
-
-* **Printer Price:** $249.00 ([Amazon](https://www.amazon.com/Canon-Wireless-Supertank-Megatank-Printing/dp/B081TZ38X2))
-* **OEM Ink Price:** GI-20 Pigment Black - $21.99 | GI-20 Colored - $13.99
-* **CompAndSave Ink:** [GI-20 Pigment Black - $8.99](https://www.compandsave.com/canon/pixma/g7020-g-10829/gi-20-ink-cartridges-s-10901/gi-20bk-black-p-10936) | [GI-20 Colored - $5.99](https://www.compandsave.com/canon/gi-20-ink-cartridges/gi-20c-cyan)
-* **CompAndSave Ink Cost Per Page**: Black - 0.15 cents | Colored - 0.08 cents
+* **Ink:** [Canon GI-26 ink bottles](https://www.compandsave.com/canon/maxify/gx4020-ink-bottles)
 
 ### **Best Laser Printers Without Subscription**
 
@@ -110,25 +104,19 @@ Now, if you're looking for a reliable non-subscription laser printer, the [Canon
 
 This single-function laser printer delivers up to 22 pages per minute in both color and black and white, supports auto duplex printing, and is ready for wireless or Ethernet connectivity. Compact, efficient, and built to last, it’s perfect for anyone who wants crisp prints without being locked into a contract.
 
-* **Printer Price:** $246.37 ([Amazon](https://www.amazon.com/Canon-Color-imageCLASS-LBP632Cdw-Wireless/dp/B0BSMJM9W1))
-* **OEM Toner Price:** 067 Black - $79.99 | 067 Colored - $95.99
-* **CompAndSave Ink:** [067 Black - $28.99](https://www.compandsave.com/canon/imageclass/lbp632cdw-g-23253/067-toner-cartridges-s-23240/067bk-5102c001-black-p-23242) | [067 Colored - $28.99](https://www.compandsave.com/canon/067-toner-cartridges/067c-5101c001-cyan)
-* **CompAndSave Ink Cost Per Page**: Black - 2.15 cents | Colored - 2.32 cents
+* **Toner:** [Canon 067 toner cartridges, black and color](https://www.compandsave.com/canon/imageclass/lbp632cdw-toner-cartridges)
 
-#### **2. Brother MFC-L2710DW - Best Monochrome Printing**
+#### **2. Brother MFC-L2820DW - Best Monochrome Printing**
 
-{{< embedImage image="/blog/images/brother-mfc-l2710dw.png" alt="Brother MFC-L2710DW" title="Brother MFC-L2710DW" alignment="center" >}}
+{{< embedImage image="/blog/images/brother-mfc-l2820dw.jpeg" alt="Brother MFC-L2820DW" title="Brother MFC-L2820DW" alignment="center" >}}
 
-If you only print black and white, the [Brother MFC-L2710DW](https://www.compandsave.com/brother/mfc/mfc-l2710dw-toner-cartridges) is the best laser printer without subscription that’s perfect for home offices or small businesses. It prints up to 34 pages per minute and includes scanning, copying, and faxing—plus a 50-sheet automatic document feeder for multi-page jobs. 
+If you only print black and white, the [Brother MFC-L2820DW](https://www.compandsave.com/brother/mfc/mfc-l2820dw-toner-cartridges) is a great laser printer without a subscription for home offices and small businesses. It replaces the MFC-L2710DW from our earlier list, which Brother has discontinued. It prints and copies at up to 34 pages per minute, prints on both sides automatically, and includes scanning, copying and faxing, plus an automatic document feeder for multi-page jobs.
 
-With a large 250-sheet paper tray and flexible paper handling, it helps save time and keeps up with busy workflows. Best of all, you’re not tied to any ink or toner plan—you buy supplies only when you need them.
+With a 250-sheet paper tray, it keeps up with busy workflows. Best of all, you’re not tied to any toner plan—you buy supplies only when you need them. One tip: Brother firmware updates have changed how some printers work with third-party toner, so if you use compatible toner, [turn off automatic firmware updates](https://www.compandsave.com/blog/posts/brother-printer-issue-is-ink-lockdown-making-them-the-next-hp.html).
 
-* **Printer Price:** $299.99 ([Amazon](https://www.amazon.com/dp/B09XQM9PB3?tag=azonsite02-20&th=1))
-* **OEM Toner Price:** TN760 Black High Yield - $84.99
-* **CompAndSave Ink:**  [TN760 Black High Yield - $28.95](https://www.compandsave.com/brother/mfc/mfc-l2710dw-g-7054/tn760-toner-cartridge-black-p-9165)
-* **CompAndSave Ink Cost Per Page**: 0.97 cents
+* **Toner:** [Brother TN830 and TN830XL toner](https://www.compandsave.com/brother/mfc/mfc-l2820dw-toner-cartridges)
 
-## **Final Thoughts: Why Printers That Don’t Require Subscription Are the Smart Choice in 2025**
+## **Final Thoughts: Why Printers That Don’t Require Subscription Are the Smart Choice**
 
 Choosing the right printer without subscription gives you the freedom to print what you want, when you want, without monthly fees or usage limits. Whether you're printing schoolwork, photos, invoices, or tax papers, these printers let you stay in control of your budget and avoid extra costs.
 
