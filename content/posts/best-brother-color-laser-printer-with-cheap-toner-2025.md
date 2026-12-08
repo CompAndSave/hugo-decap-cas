@@ -1,10 +1,10 @@
 ---
-title: Best Brother Color Laser Printer with Cheap Toner | 2025
+title: Best Brother Color Laser Printer with Cheap Toner
 date: 2025-07-16T04:50:00.000+08:00
 authors: Trisha Olivar
 featured_image: /blog/images/best-brother-color-laser-printer-with-cheap-toner-2025.png
 description: Discover reliable and vibrant printing with Brother color laser
-  printers—fast, wireless, and perfect for home or office use in 2025!
+  printers—fast, wireless, and perfect for home or office use!
 tags:
   - laser printer in 2025
   - Affordable printing
@@ -14,6 +14,8 @@ tags:
   - Laser Printer
 ---
 {{< embedImage image="/blog/images/best-brother-color-laser-printer-with-cheap-toner-2025.png" alt="Best Brother Color Laser Printer with Cheap Toner" title="Best Brother Color Laser Printer with Cheap Toner" alignment="center" >}}
+
+*Updated December 2026: we replaced the HL-L8260CDW, which Brother has discontinued, and removed prices that had gone out of date.*
 
 Brother printers have long been trusted for their reliability, solid performance, and crisp print quality. Their color laser models are especially popular among home users and small businesses that need fast, professional-looking prints. But while the printers themselves are built to last, toner costs can get expensive over time, especially if you print often. That’s why choosing the best Brother color laser printer is so important.
 
@@ -57,27 +59,25 @@ Picking the right Brother laserjet color printer isn’t just about print speed 
 
   A color touchscreen makes the printer easier to use. You can check toner levels, change settings, and set up scan or copy shortcuts—all without needing to read a manual.
 
-## **Best Brother Color Laser Printer With Cheap Toner in 2025: Our Top Picks!**
+## **Best Brother Color Laser Printer With Cheap Toner: Our Top Picks!**
 
-Now that we know how to choose the right one, we simplify things by listing the best Brother color laser printers with cheap toner in 2025—models that offer excellent print quality, fast performance, and lower running costs. Whether you need one for home, school, or a busy office, these printers provide a smart balance of features and affordability.
+Now that we know how to choose the right one, we simplify things by listing the best Brother color laser printers with cheap toner—models that offer excellent print quality, fast performance, and lower running costs. Whether you need one for home, school, or a busy office, these printers provide a smart balance of features and affordability.
 
-### **1. Brother HL-L8260CDW - Print Only Color Laser Printer**
+### **1. Brother HL-L8360CDW - Print Only Color Laser Printer**
 
-{{< embedImage image="/blog/images/brother-hl-l8260cdw.png" alt="Brother HL-L8260CDW" title="Brother HL-L8260CDW" alignment="center" >}}
+{{< embedImage image="/blog/images/printer-for-brother-hl-l8360cdw-toner-cartridges.jpeg" alt="Brother HL-L8360CDW" title="Brother HL-L8360CDW" alignment="center" >}}
 
-The [Brother HL-L8260CDW](https://www.compandsave.com/brother/hl/hl-l8260cdw-toner-cartridges) is a fast and reliable color laser printer, ideal for home offices or small businesses. It prints up to 33 pages per minute and can print on both sides automatically, saving paper. You can connect it with Wi-Fi, USB, or Ethernet, and even print from your phone. 
+The [Brother HL-L8360CDW](https://www.compandsave.com/brother/hl/hl-l8360cdw-toner-cartridges) is a fast and reliable color laser printer, ideal for home offices or small businesses. It replaces the HL-L8260CDW from our earlier list, which Brother has discontinued, and uses the same TN433 high-yield toner. It prints up to 33 pages per minute, prints on both sides automatically, and connects by Wi-Fi, USB, or Ethernet.
 
-It also utilizes high-yield toner cartridges, enabling you to print more pages while spending less on toner. If you want sharp color prints and cheap toner costs, this printer is a solid choice.
+It also takes super high-yield TN436 toner, so you can print more pages between changes. If you want sharp color prints and low toner costs, this printer is a solid choice.
 
-* **Printer Price:** $439.99 ([Amazon](https://www.amazon.com/Brother-HL-L8260CDW-Business-Printing-Networking/dp/B06XDS1XW7?th=1))
-* **OEM Toner Price:** TN433 Black High Yield - $98.49 | Color High Yield - $158.49
-* **CompAndSave Toner:** [TN433 Black High Yield - $18.49](https://www.compandsave.com/brother/tn433-toner-cartridges/tn433bk-black) | [Color High Yield - $22.49](https://www.compandsave.com/brother/tn433-toner-cartridges/tn433c-cyan)
-* **CompAndSave Toner Cost Per Page**: black - 0.41 cents | color - 0.56 cents
+* **Toner:** [Brother TN433 and TN436 toner](https://www.compandsave.com/brother/hl/hl-l8360cdw-toner-cartridges)
 
 **Pros**
 
 * Fast printing speed (up to 33 ppm)
 * Prints in color and double-sided automatically
+* Takes high-yield and super high-yield toner
 
 **Cons**
 
@@ -92,16 +92,13 @@ If you're looking for a wireless Brother all-in-one color laser printer, the [Br
 
 You can connect it using Wi-Fi, USB, Ethernet, or even from your phone using Wi-Fi Direct. It also works with Alexa for voice control. It's a smart choice if you want professional results and an easy setup in one device.
 
-* **Printer Price:** $499.99 ([Amazon](https://www.amazon.com/Brother-MFC-L3780CDW-Wireless-Subscription-Replenishment/dp/B0CFCW8PGV?th=1))
-* **OEM Toner Price:** TN229XL Black High Yield - $91.49 | Color High Yield - $117.49
-* **CompAndSave Toner:** [TN229XL Black High Yield - $49.99](https://www.compandsave.com/brother/mfc/mfc-l3780cdw-g-23669/tn229xl-toner-cartridges-s-23656/tn229xlbk-black-p-23657) | [Color High Yield - $49.99](https://www.compandsave.com/brother/tn229xl-toner-cartridges/tn229xlc-cyan)
-* **CompAndSave Toner Cost Per Page**: black - 1.67 cents | color - 2.17 cents
+* **Toner:** [Brother TN229 and TN229XL toner](https://www.compandsave.com/brother/mfc/mfc-l3780cdw-toner-cartridges)
 
 **Pros:**
 
 * All-in-one features: print, scan, copy, and fax
 * Fast printing and double-sided scanning
-* Easy connections: Wi-Fi, USB, Ethernet, and NFC
+* Easy connections: Wi-Fi, USB, and Ethernet, plus an NFC badge reader
 
 **Cons:**
 
@@ -114,10 +111,7 @@ You can connect it using Wi-Fi, USB, Ethernet, or even from your phone using Wi-
 
 The [Brother HL-L3280CDW](https://www.compandsave.com/brother/hl/hl-l3280cdw-toner-cartridges) is a compact color laser printer perfect for small offices or home users who need fast and reliable printing. It prints up to 27 pages per minute and includes automatic double-sided printing to help save paper. The built-in 2.7” color touchscreen makes it easy to print from cloud apps like Google Drive and Dropbox, while Wi-Fi, Ethernet, and USB options give you flexible ways to connect. 
 
-* **Printer Price:** $297.00 ([Amazon](https://www.amazon.com/Brother-HL-L3280CDW-Wireless-Subscription-Replenishment/dp/B0CFD1G1VT?th=1))
-* **OEM Toner Price:** TN229XL Black High Yield - $91.49 | Color High Yield - $117.49
-* **CompAndSave Toner:** [TN229XL Black High Yield - $49.99](https://www.compandsave.com/brother/mfc/mfc-l3780cdw-g-23669/tn229xl-toner-cartridges-s-23656/tn229xlbk-black-p-23657) | [Color High Yield - $49.99](https://www.compandsave.com/brother/tn229xl-toner-cartridges/tn229xlc-cyan)
-* **CompAndSave Toner Cost Per Page**: black - 1.67 cents | color - 2.17 cents
+* **Toner:** [Brother TN229 and TN229XL toner](https://www.compandsave.com/brother/hl/hl-l3280cdw-toner-cartridges)
 
 **Pros:**
 
@@ -135,6 +129,8 @@ The [Brother HL-L3280CDW](https://www.compandsave.com/brother/hl/hl-l3280cdw-ton
 Choosing the right printer depends on your printing habits—how often you print, what kind of documents you need, and whether it’s for personal use, school, or a shared office. Whether you need a basic printer or a full-featured all-in-one, there's a Brother laserjet color printer here to match your needs and budget.
 
 To save even more on printing using your best Brother color laser printer, check out [CompAndSave.com](http://compandsave.com) for budget-friendly, high-quality compatible toner cartridges. You’ll get the same great results without paying full price. Shop now and start saving!
+
+One tip: if you use compatible toner, turn off automatic firmware updates on your Brother printer ([here's why](https://www.compandsave.com/blog/posts/brother-printer-issue-is-ink-lockdown-making-them-the-next-hp.html)).
 
 ## **Frequently Asked Questions**
 

@@ -253,6 +253,6 @@ Dye-based inks also provide vibrant colors for glossy and luster papers on 24-in
 
 [Top Printer for Graphics: A Complete Buying Guide for Designers](https://www.compandsave.com/blog/posts/top-printer-for-graphics-a-complete-buying-guide-for-designers.html)
 
-[Best Printer for Cardstock in 2025: Expert Recommendations](https://www.compandsave.com/blog/posts/best-printer-for-cardstock-in-2025-expert-recommendations.html)
+[Best Printer for Cardstock: Expert Recommendations](https://www.compandsave.com/blog/posts/best-printer-for-cardstock-in-2025-expert-recommendations.html)
 
 [Canon Printers for Photographers: Perfect Prints at Your Fingertips](https://www.compandsave.com/blog/posts/canon-printers-for-photographers-perfect-prints-at-your-fingertips.html)

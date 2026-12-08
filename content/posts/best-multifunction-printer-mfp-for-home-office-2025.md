@@ -282,7 +282,7 @@ Yes, most modern multifunction printers support mobile printing. You can print u
 
 [Best Printer with Scanner: Top Picks for Every Need](https://www.compandsave.com/blog/posts/best-printer-with-scanner-for-2025-top-picks-for-every-need.html)
 
-[Brother Monochrome Laser Printer: Our Top Picks in 2025!](https://www.compandsave.com/blog/posts/brother-monochrome-laser-printer-our-top-picks-in-2025.html)
+[Brother Monochrome Laser Printer: Our Top Picks](https://www.compandsave.com/blog/posts/brother-monochrome-laser-printer-our-top-picks-in-2025.html)
 
 [Top Laser Printers for Home: Fast, Reliable & Budget-Friendly](https://www.compandsave.com/blog/posts/top-laser-printers-for-home-fast-reliable-budget-friendly.html)
 

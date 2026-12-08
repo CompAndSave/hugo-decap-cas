@@ -243,10 +243,10 @@ Yes! Most modern printers with scanners support mobile printing and scanning thr
 
 ## **Related Articles:**
 
-[Brother Monochrome Laser Printer: Our Top Picks in 2025!](https://www.compandsave.com/blog/posts/brother-monochrome-laser-printer-our-top-picks-in-2025.html)
+[Brother Monochrome Laser Printer: Our Top Picks](https://www.compandsave.com/blog/posts/brother-monochrome-laser-printer-our-top-picks-in-2025.html)
 
 [Printers With Refillable Ink Tanks: Our Top 4 Picks](https://www.compandsave.com/blog/posts/best-refillable-inkjet-printer-our-top-4-picks.html)
 
 [Top Printers Without Subscriptions for Affordable Printing](https://www.compandsave.com/blog/posts/5-best-home-printer-2024-top-rated-non-subscription-printer.html)
 
-[Best Printer for Cardstock in 2025](https://www.compandsave.com/blog/posts/best-printer-for-cardstock-in-2025-expert-recommendations.html)
+[Best Printer for Cardstock](https://www.compandsave.com/blog/posts/best-printer-for-cardstock-in-2025-expert-recommendations.html)
