@@ -1,6 +1,6 @@
 ---
 title: How to Print Wrapping Paper at Home
-date: 2026-12-12T12:49:00.000+08:00
+date: 2026-12-12T07:31:00.000+08:00
 authors: Trisha Olivar
 featured_image: /blog/images/print-wrapping-paper.png
 description: Want to print your own wrapping paper? Follow these simple steps to
@@ -65,13 +65,12 @@ The type of paper you use can make a big difference in the final result. Since w
 
 Here are some options:
 
-| Paper Type | Best For |
-| --- | --- |
-| Standard printer paper | Small gifts and lightweight wrapping |
-| Lightweight matte paper | Everyday gift wrapping and colorful designs |
-| Slightly thicker paper | Small boxes and gifts that need extra support |
-| Kraft paper | Rustic, natural-looking gift wrap |
-
+| Paper Type              | Best For                                      |
+| ----------------------- | --------------------------------------------- |
+| Standard printer paper  | Small gifts and lightweight wrapping          |
+| Lightweight matte paper | Everyday gift wrapping and colorful designs   |
+| Slightly thicker paper  | Small boxes and gifts that need extra support |
+| Kraft paper             | Rustic, natural-looking gift wrap             |
 
 For most home printing projects, lightweight matte paper is a good starting point. It absorbs ink well and provides a smooth surface for colorful patterns.
 
