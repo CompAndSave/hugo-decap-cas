@@ -6,6 +6,13 @@ on:
     branches:
       - master
 
+  # Publishes posts dated in the future: Hugo skips them until a build runs after their date.
+  # Posts are scheduled for Tue and Thu 7:00 AM PT. 15:17 UTC is 7:17 AM PST (8:17 AM PDT);
+  # 17:47 UTC is a second run in case GitHub delays or drops the first. A run with no changes copies nothing.
+  schedule:
+    - cron: '17 15 * * 2,4'
+    - cron: '47 17 * * 2,4'
+
   # Allows you to run this workflow manually from the Actions tab
   workflow_dispatch:
 
