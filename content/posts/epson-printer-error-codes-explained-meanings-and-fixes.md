@@ -1,5 +1,5 @@
 ---
-title: Epson Printer Error Codes Explained: Meanings and Fixes
+title: "Epson Printer Error Codes Explained: Meanings and Fixes"
 date: 2026-12-24T23:00:00.000+08:00
 authors: Andrew Yeung
 featured_image: /blog/images/epson-printer-error-codes.png
