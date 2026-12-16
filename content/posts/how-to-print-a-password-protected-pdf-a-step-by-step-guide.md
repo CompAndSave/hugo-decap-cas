@@ -1,6 +1,6 @@
 ---
 title: "How to Print a Password-Protected PDF: A Step-by-Step Guide"
-date: 2026-12-15T05:08:00.000+08:00
+date: 2026-12-14T05:08:00.000+08:00
 authors: Trisha Olivar
 featured_image: /blog/images/how-to-print-a-password-protected-pdf.png
 description: Learn how to print a password-protected PDF with permission, check
