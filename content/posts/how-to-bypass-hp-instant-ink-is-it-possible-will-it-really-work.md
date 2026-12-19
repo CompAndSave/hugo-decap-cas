@@ -219,7 +219,7 @@ High-yield cartridges last longer and may reduce overall printing costs without 
 
 ### **Consider Compatible Cartridges Carefully**
 
-Many third-party cartridge brands, such as from [CompAndSave](https://compansdave.com), work well and offer lower costs, but research compatibility before purchasing.
+Many third-party cartridge brands, such as from [CompAndSave](https://www.compandsave.com), work well and offer lower costs, but research compatibility before purchasing.
 
 Look for products specifically tested for your printer model and firmware version.
 

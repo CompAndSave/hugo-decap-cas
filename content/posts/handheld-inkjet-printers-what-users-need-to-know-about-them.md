@@ -159,7 +159,7 @@ These printers offer a compact, portable solution for printing text, barcodes, Q
 * **User-Friendly Interface:** 300 DPI resolution, multi-language support (25 languages), and adjustable layouts make printing easy and customisable.
 * **Price:** $329.00 + Shipping Charges
 
-**Best For:** Industrial or personal printing on nearly any surface. [Buy now on Amazon](https://www.amazon.com/BENTSAI-Handheld-Printer-Printing-Production/dp/B09FKZ5BXS?th=1) and enjoy high-speed, custom printing from your pocket.
+**Best For:** Industrial or personal printing on nearly any surface.
 
 ### **3. BENTSAI BT-HH6105B2 Inkjet Printer – Black**
 

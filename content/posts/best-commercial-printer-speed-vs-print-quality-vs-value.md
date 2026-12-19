@@ -106,7 +106,7 @@ The [Brother MFC-L8905CDW](https://www.compandsave.com/brother/mfc/l8905cdw-tone
 
 This all-in-one color laser printer is built for small to medium-sized teams that need fast, high-volume printing. It prints up to 28 pages per minute in both color and black & white and supports automatic two-sided printing. With a monthly duty cycle of up to 50,000 pages, it's great for busy offices. It features wireless and Ethernet connectivity and works with Alexa for hands-free control.
 
-* **Printer Price:** $899.89 ([Amazon](https://www.amazon.com/Canon-Color-imageCLASS-MF731Cdw-Multifunction/dp/B06XY6XHGB/ref=pd_ci_mcx_pspc_dp_2_t_3?pd_rd_w=wWQy8&content-id=amzn1.sym.cd152278-debd-42b9-91b9-6f271389fda7&pf_rd_p=cd152278-debd-42b9-91b9-6f271389fda7&pf_rd_r=J25TD5RRXJAJD7WTEAYQ&pd_rd_wg=js454&pd_rd_r=9a9eae34-4d3e-4519-8d22-8641ae4b293d&pd_rd_i=B06XY6XHGB))
+* **Printer Price:** Varies by seller
 * **Speed:** 28ppm
 * **Monthly duty cycle:** 50,000 pages
 * **Best for:** Small to mid-sized businesses

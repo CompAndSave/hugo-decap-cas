@@ -1,5 +1,5 @@
 ---
-title: "Mini Photo Printer Showdown 2025: Which One’s Worth It?"
+title: "Mini Photo Printer Showdown: Which One’s Worth It?"
 date: 2025-05-18T07:15:00.000+08:00
 authors: Trisha Olivar
 slug: pocket-size-printers-reality-or-a-figment-of-the-imagination
@@ -15,7 +15,7 @@ tags:
   - mobile printing
   - instant photo printer
 ---
-![mini photo printer](/blog/images/mini-photo-printer.png "Mini Photo Printer Showdown 2025")
+![mini photo printer](/blog/images/mini-photo-printer.png "Mini Photo Printer Showdown")
 
 **Create fun, tangible photos from digital shots in seconds.**
 

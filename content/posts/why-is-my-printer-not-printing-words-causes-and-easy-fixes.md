@@ -10,6 +10,8 @@ tags:
   - printer not printing text
   - Printer Not Printing Words
   - Printer Not Printing
+aliases:
+  - /posts/why-is-my-printer-not-printing-text-only-pictures-guide.html
 ---
 ![why is my printer not printing words](/blog/images/why-is-my-printer-not-printing-words.png "Why Is My Printer Not Printing Words? Causes and Easy Fixes")
 
@@ -85,6 +87,18 @@ Before printing:
 * Confirm text is enabled
 
 Small setting changes often solve the problem quickly.
+
+### **Printer Prints Pictures but Not Text (Windows)**
+
+If pictures print but words don't, a Windows print setting may be the cause. Turning it off makes Windows send the page to the printer in a simpler way.
+
+**How to Fix It**
+
+1. In Windows, open **Settings**, then **Bluetooth & devices**, then **Printers & scanners**.
+2. Select your printer and click **Printer properties**.
+3. Open the **Advanced** tab.
+4. Uncheck **Enable advanced printing features**.
+5. Click **Apply**, then **OK**, and print again.
 
 ### **Outdated or Corrupted Printer Drivers**
 

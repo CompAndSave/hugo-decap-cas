@@ -1,9 +1,9 @@
 ---
-title: "Best Printer For Students In 2024: Our Top Picks!"
+title: "Best Printer For Students: Our Top Picks"
 date: 2024-10-03T10:27:00.000+08:00
 authors: Trisha Olivar
 featured_image: /blog/images/ingoude.-presentation-45-.png
-description: What is the best printer for students in 2024? If you are looking
+description: What is the best printer for students? If you are looking
   for tips on the best student printer for homework and projects, here's a guide
   to help you!
 tags:

@@ -14,6 +14,8 @@ tags:
   - cheap ink cartridges
   - inkjet printer
   - Best Home Printer
+aliases:
+  - /posts/top-printers-without-subscriptions-for-affordable-printing.html
 ---
 [![Printers Without Subscriptions](/blog/images/printers-without-subscriptions.png "Top Printers Without Subscriptions for Affordable Printing")](/blog/images/printers-without-subscriptions.png)
 
