@@ -1,11 +1,11 @@
 ---
 title: "Top Fixes for Canon Printer Errors: Easy Guide to Clear Code"
 date: 2025-06-09T08:27:00.000+08:00
+lastmod: 2026-12-18T17:00:00.000-08:00
 authors: Trisha Olivar
 featured_image: /blog/images/canon-printer-errors.png
-description: Struggling with Canon printer errors and unknown codes? Discover
-  clear, step-by-step solutions to the most common problems—save time and ink
-  now!
+description: Look up your Canon printer error code, from E02 to E16 and 1000 to 6800,
+  see what it means according to Canon, and follow the steps to fix it.
 tags:
   - Canon fault codes
   - Canon printer codes
@@ -14,170 +14,136 @@ tags:
 ---
 ![Canon Printer Errors](/blog/images/canon-printer-errors.png "Top Fixes for Canon Printer Errors: Easy Guide to Clear Code")
 
-One moment, your Canon printer is working fine—the next, an error code pops up. Every day, thousands of users run into confusing Canon printer errors that bring printing to a halt, often without warning or explanation.
+Canon PIXMA printers report a problem in two ways. The printer's small display shows a short code such as **E03** or **E05**, and your computer shows a four-digit **support code** such as 1300 or 5100. Both point to the same problem, and most are easy to clear: load paper, remove a jam, or reseat a cartridge.
 
-Whether it’s a mysterious Canon support code, a loud beep, or a screen full of numbers like 5100 or B200, these alerts can be frustrating. Canon printers are known for reliability, but like any machine, they can show fault codes when something goes wrong.
-
-The biggest issue is that most users don’t know what these Canon printer codes mean or how to fix them without calling tech support.
+The meanings below come from Canon's online manuals for PIXMA TS3100 and TS3300 series printers. Many other PIXMA models use the same codes, but some differ, so check the manual for your model if the steps don't match your printer.
 
 **In this guide, we’ll cover:**
 
-* What do Canon Printer Error Codes Mean
-* The Most Common Canon Printer Problems and Solutions
-* Step-by-Step Fixes for Canon Fault Codes
+* What Canon's E codes and support codes mean
+* How to fix the most common Canon errors
+* Which errors need a service center
 
-## **What Are Canon Printer Error Codes?**
+## **Canon Error Codes at a Glance**
 
-Canon printers often stop working due to brief error messages called Canon printer codes. These codes point to specific problems—mechanical, ink, software, or connectivity issues. Although short, understanding these codes helps quickly solve [Canon printer problems and solutions](https://www.compandsave.com/blog/posts/canon-printer-problems-and-solutions-guide-compandsave.html). If your Canon printer is not printing color or is unresponsive, these codes are likely the cause. 
+| Code on printer | Support code | What it means | What to do first |
+| --- | --- | --- | --- |
+| E02 | 1000 | Out of paper | Load paper and align the guides |
+| E03 | 1203 | A cover is open | Close the cover |
+| E03 | 1300 | Paper jam | Remove the jammed paper |
+| E04 | 168A | A cartridge isn't installed properly | Reseat the cartridge |
+| E05 | 1401, 1403, 1430, 1485 | A cartridge can't be recognized | Reseat it, and check that it fits your model |
+| E08 | 1700, 1712, 1714 | The ink absorber is almost full | Press OK to keep printing, and plan for service |
+| E13 | 1686 | Ink may have run out | Check the cartridge named in the message |
+| E14, E15 | 1684, 1682 | A cartridge can't be recognized | Reseat or replace the cartridge |
+| E16 | 1688 | Ink has run out | Replace the empty cartridge |
 
-These codes often point to:
+These more serious codes appear with the message "Printer error has occurred":
 
-* **Mechanical errors** (e.g., paper jam, carriage issue)
-* **Ink system faults** (e.g., empty cartridge, clog)
-* **Software issues** (e.g., firmware glitch)
-* **Connection errors** (Wi-Fi or USB problems)
-
-## **Top Canon Printer Errors Users Encounter (With Fixes)**
-
-If you’re facing Canon printer problems, knowing common Canon printer errors is essential. These Canon printer codes diagnose issues quickly for faster fixes. Whether it’s a jam or ink problem, understanding these faults saves time. Below are key Canon fault codes, their causes, and simple solutions.
-
-### **1. Canon Error 5100 – Carriage Jam or Internal Obstruction**
-
-* **What it means:** The printer’s carriage is stuck or blocked.
-* **Common causes:** Paper scraps, foreign objects, or a misaligned print head.
-* **How to fix:** Turn off the printer and carefully remove any jammed paper or debris inside. Check the carriage for smooth movement. Clear any blockages and restart the printer. This resolves one of the most common Canon printer errors fast.
-
-### **2. Canon Error B200 – Print Head Failure or Overheating**
-
-* **What it means:** The print head is malfunctioning or overheating.
-* **Common causes:** Dirty or faulty print head, electrical issues.
-* **How to fix:** Turn off the printer for 30 minutes to cool down. Clean the print head gently with a lint-free cloth. If the error persists, the print head may need replacement. This Canon support code is a frequent cause of common printing errors.
-
-### **3. Canon Error 6000 – Paper Feed or Tray Obstruction**
-
-* **What it means:** The paper is stuck in the feed or tray.
-* **Common causes:** Incorrect paper loading, torn paper pieces, or tray misalignment.
-* **How to fix:** Open the printer and remove any jammed paper. Ensure the tray is properly aligned and loaded with the right paper size. Reset the printer to clear the error.
-
-### **4. Canon Error 5B00 – Waste Ink Absorber Full**
-
-* **What it means:** The waste ink absorber is full and needs servicing.
-* **Common causes:** Heavy printer use causes ink buildup in the absorber.
-* **How to fix:** Resetting this Canon fault code requires service tools or professional help. Temporarily, you can reset the printer with software reset methods found on Canon support sites, but replacing the absorber is recommended.
-
-### **5. Canon Error 1403 – Unrecognized Print Head**
-
-* **What it means:** The printer doesn’t recognize the installed print head.
-* **Common causes:** Faulty or incompatible print head, improper installation.
-* **How to fix:** Turn off the printer, remove the print head, then reinstall it carefully. If the error continues, replace the print head with a genuine Canon part.
-
-### **6. Error Code 1403 – Wrong or Faulty Print Head**
-
-* **What it means:** Similar to above, this error highlights an issue with the print head’s compatibility or function. 
-* **How to fix:** The fix involves reinstalling or replacing the print head as needed.
-
-### **7. Quick-Fix List: Common Canon Error Codes at a Glance**
-
-| Error Code | Meaning | Quick Fix |
+| Support code | What it usually means | What to do first |
 | --- | --- | --- |
-| E03 | Paper jam | Remove jammed paper |
-| E05 | Ink cartridge problem | Reinstall or replace the cartridge |
-| U052 | Cartridge not recognized | Check the cartridge installation |
-| 5200 | Carriage jam | Clear obstruction |
-| E08 | Ink absorber full | Reset or service needed |
+| 5100 | The cartridge carriage can't move freely | Clear anything blocking it |
+| 5200 | A print head or ink problem, often after printing with empty ink | Unplug the printer for a while, then try again |
+| 5B00 | The ink absorber is full | Contact a Canon service center |
+| 6000 | A paper feed problem | Clear any jam, then restart |
+| 6500, 6800 | Internal error | Unplug the printer, then try again |
+| B200 | A hardware fault, usually in the print head | Unplug the printer; it often needs service |
 
+## **How to Fix Common Canon Printer Errors**
 
+### **1. Paper Jam (E03 or 1300)**
 
+1. Turn off the printer and unplug it.
+2. Pull the paper out slowly with both hands, from whichever side is easier.
+3. Open the cover and look for torn pieces inside.
+4. Reload the paper, plug the printer in, and turn it on.
 
-## **Step-by-Step Troubleshooting: Fixing Canon Printer Codes**
+### **2. Cartridge Not Recognized (E04, E05, E14, E15, or 1403)**
 
-Canon printer errors are often easy to fix with the right steps. Most Canon printer problems and solutions involve simple actions like clearing jams or resetting settings. Below are easy methods to get your printer working again.
+1. Open the cover and take out the cartridge named in the message.
+2. Check that all the protective tape is gone.
+3. Put the cartridge back and push until it clicks.
+4. Make sure the cartridge number matches your printer model.
 
-### **1. Power Cycle and Reset Method**
+Error **1403** is a cartridge or print head error. On PIXMA models with the print head built into the cartridge, such as the TS3300 series, Canon says to reinstall the cartridge and replace it if the error stays. On models with a separate print head, the print head itself may be the problem. Our guide to [Canon printers not recognizing an ink cartridge](https://www.compandsave.com/blog/posts/canon-printer-not-recognizing-ink-cartridge-how-to-fix-it-fast.html) has more steps.
 
-Restarting your printer is the easiest way to clear many Canon printer errors. A simple power cycle refreshes the system and can clear minor glitches behind many Canon printer codes.
+### **3. Low or Empty Ink (E13, E16, 1686, or 1688)**
 
-* **Basic Restart:** Turn off the printer, unplug it from the power source, wait 30 seconds, then plug it back in and power it on.
-* **Soft Reset:** Some Canon models allow a reset via the menu—this clears certain errors without fully shutting down.
-* **Hard Reset:** For persistent errors, press and hold specific buttons (check your manual) during startup to reset the printer’s internal memory.
+You have two choices, and both come from Canon's manual:
 
-### **2. Clearing Paper Jams Properly**
+* **Replace the cartridge** named in the message. This is the right choice if your pages look faded or blank.
+* **Turn off ink level detection** for that cartridge. Press and hold the printer's **Stop** button for at least five seconds, then let go. If there's still ink in the cartridge, you can keep printing until it runs out.
 
-Paper jams cause many common printer problems and display several Canon printer codes. Removing jammed paper carefully avoids damage and ensures the problem doesn’t return.
+The second option helps when a refilled or compatible cartridge is reported as empty. Our [Canon override guide](https://www.compandsave.com/override-canon-printer-not-recognizing-ink-guide) covers it in more detail.
 
-* **Where to Look:** Check the input tray, output area, and inside the printer where the carriage moves.
-* **How to Avoid Damage:** Pull paper slowly and evenly to avoid tearing. Don’t force any parts or reach inside the printer too deeply. Use a flashlight if needed to spot hidden scraps.
+### **4. Error 5100: Carriage Blocked**
 
-### **3. Solving Ink Cartridge and Print Head Errors**
+1. Cancel the print job, turn off the printer, and unplug it.
+2. Open the cover and look along the carriage path for jammed paper, tape, or a small object.
+3. Remove what you find, and check that each cartridge is seated firmly.
+4. Plug the printer in and turn it on.
 
-Ink cartridge and print head issues are a common cause of Canon printer errors, including messages about cartridge recognition or print quality.
+Don't touch the clear plastic strip behind the carriage. Canon warns that dirt or scratches on it can damage the printer.
 
-* **Reinstalling Cartridges Correctly:** Remove cartridges and reinsert them firmly until you hear a click. Make sure they are compatible and clean before reinstalling.
-* **Cleaning Print Head Contacts:** Use a soft, lint-free cloth lightly dampened with distilled water to wipe the metal contacts on the cartridge and inside the printer. Dirty contacts often cause Canon support code errors.
-* **When to Replace vs. Clean:** If cleaning doesn’t help, or you see physical damage, replace the cartridge or print head. Don’t ignore persistent error codes like B200 or 1403, which often indicate hardware failure.
+### **5. Error 5200: Print Head or Ink Problem**
 
-### **4. Wi-Fi Setup and Reconnection Problems**
+This code isn't a carriage jam. It often appears after printing with an empty or nearly empty cartridge, which can overheat the print head. Canon says to turn off the printer, unplug it, wait a while, and turn it back on. Replace any empty cartridge before you print again. If 5200 comes back, the printer needs service.
 
-Wireless connectivity issues are a frequent source of Canon printer problems and solutions. When your printer loses connection to Wi-Fi, it can trigger error messages or fail to print.
+### **6. Error 6000: Paper Feed Problem**
 
-* **Reconnecting to Your Network:** Use your printer’s menu to scan and reconnect to your Wi-Fi network. Double-check the password and network name.
-* **Resetting Network Settings:** If reconnecting doesn’t work, reset your printer’s network settings via the setup menu. This clears old connection data and allows a fresh start. Then, reconnect to Wi-Fi.
+Remove any jammed paper, then turn off the printer and unplug it. Plug it back in and try again. Also check that nothing is blocking the paper output slot.
 
-### **5. Wired (USB) and Driver Issues**
+### **7. Ink Absorber Errors (E08, 1700, or 5B00)**
 
-Wired connections usually avoid wireless glitches but have their challenges. Faulty USB cables or outdated drivers can disrupt the Canon support code, which disrupts printing.
+The ink absorber is a pad that soaks up ink used during cleaning. **E08** or **1700** is an early warning, so you can press **OK** and keep printing for now. **5B00** stops the printer, and Canon's instructions are to contact a service center. They don't include a reset you can do at home, so be careful with downloads that claim to clear the code. Our [Canon ink absorber guide](https://www.compandsave.com/blog/posts/fix-canon-printer-ink-absorber-issues-easy-5b02-error-solutions.html) explains the options.
 
-* **When Drivers Fail and How to Reinstall Them:** Driver issues often cause communication errors. Visit Canon’s official website to download and install the latest drivers compatible with your operating system. This can clear many Canon fault codes.
-* **Checking Ports and Cables:** Make sure the USB cable is securely connected and undamaged. Try different USB ports on your PC. Faulty cables or loose connections often cause printers to appear offline or unresponsive.
+### **8. Error B200: Hardware Fault**
 
-## **Using Canon’s Official Help Resources**
+Turn off the printer, unplug it for at least 10 minutes, and reseat the cartridges or print head. If B200 returns, the print head or main board has likely failed. Compare the repair cost with a new printer before you spend money on it.
 
-To fix Canon printer errors quickly, use Canon’s official help tools. They provide model-specific steps for common printer problems, like a [Canon printer not printing color](https://www.compandsave.com/blog/posts/canon-printer-not-printing-color-heres-how-to-fix-it-fast.html) and other common printing errors. Here’s how to use them.
+### **9. Error U052: Wrong Print Head**
 
-### **1. Canon Online Manual Navigation (OIP)**
+Some older PIXMA models show "U052 The type of print head is incorrect." It's a print head error, not an ink cartridge error. Canon says to remove the print head and install it again. If the message stays, the printer needs service.
 
-The Canon Online Manual (OIP) is a valuable tool to address Canon printer problems and solutions step-by-step.
+## **What If There's No Code?**
 
-* **How to Find Your Printer Model:** Start by entering your printer’s model number on Canon’s official site or in the OIP search bar. This directs you to manuals and specific guides for your device.
-* **Where to Look Up Your Specific Error:** Use the manual’s troubleshooting section to find your exact Canon fault codes. These manuals explain the meaning of each error and how to fix it in simple terms.
+* **The printer is offline:** Restart the printer and router, then check that both the printer and computer are on the same Wi-Fi network.
+* **The job is stuck:** Cancel every job in the print queue and print again.
+* **Colors are missing or faded:** Print a nozzle check, then run a cleaning. See [Canon printer not printing color](https://www.compandsave.com/blog/posts/canon-printer-not-printing-color-heres-how-to-fix-it-fast.html).
+* **Nothing prints at all:** Work through our guide to a [Canon printer that isn't printing](https://www.compandsave.com/blog/posts/canon-printer-not-printing-causes-and-fixes-that-work.html).
 
-### **2. Canon Support Articles and Tools**
+## **How to Look Up Any Canon Support Code**
 
-Canon’s official support website offers extensive resources beyond manuals.
-
-* **Accessing Canon’s Knowledge Base:** The online knowledge base contains articles on [common printing errors,](https://www.compandsave.com/blog/posts/top-10-tips-on-how-to-save-on-printer-ink.html) installation tips, driver updates, and maintenance. It’s searchable by error codes and printer models.
-* **Live Support and Downloads:** Canon offers live chat and phone support if articles don't solve the issue. You can also download the latest drivers, firmware updates, and software tools to fix Canon printer errors quickly.
+1. Go to Canon's online manual site and choose your printer series.
+2. Open **List of Support Code for Error** in the troubleshooting section.
+3. Select your code to see the cause and Canon's steps.
 
 ## **Final Thoughts**
 
-Canon printers are built to perform, but when they don’t, the good news is that most issues aren’t serious. Many Canon printer errors come down to quick fixes like reconnecting Wi-Fi, resetting the device, or cleaning ink cartridges. Understanding Canon printer codes takes the guesswork out of troubleshooting. Whether it’s a Canon support or a fault code, each one points to a clear solution. You don’t need to be a tech expert to solve these [common printer problems](https://www.compandsave.com/blog/posts/common-printer-problems-and-solutions-compandsave-2024.html). And if your Canon printer is not printing color, chances are it’s something you can sort out in minutes.
-
-When in doubt, Canon’s support tools and manuals are just a click away—simple, step-by-step, and built to help.
+Most Canon errors are about paper or cartridges, and you can clear them in a few minutes. Start with the code: E02 and E03 are about paper, E04, E05, E14, and E15 are about cartridges, and E13 and E16 are about ink. For 5100, look for something blocking the carriage. If 5200, 5B00, 6000, or B200 comes back after a restart, contact a Canon service center.
 
 ## **Frequently Asked Questions**
 
-**1. Are Canon printer codes just random numbers?**
+**1. What does E05 mean on a Canon printer?**
 
-No, every Canon printer code represents a specific issue. They’re designed to help you diagnose problems like jams, ink issues, or connection failures quickly, without any guesswork.
+The printer can't recognize an ink cartridge. Take the cartridge out, check that the tape is gone, and push it back in until it clicks. Also make sure it's the right cartridge for your model.
 
-**2. Do I always need a technician to fix Canon printer errors?**
+**2. What does Canon error 5200 mean?**
 
-Not at all. Most [Canon printer problems and solutions](https://www.compandsave.com/blog/posts/canon-printer-problems-and-solutions-guide-compandsave.html) can be handled at home. From power cycling the printer to cleaning the print head, many fixes are simple and require no technical background.
+It points to a print head or ink problem, often after printing with empty ink. Unplug the printer for a while, replace any empty cartridge, and try again. If the code returns, the printer needs service.
 
-**3. If my Canon printer won’t connect, is it broken?**
+**3. Can I reset Canon error 5B00 myself?**
 
-Usually not. Canon printer code related to Wi-Fi or USB is common and typically easy to fix. Resetting network settings or reinstalling drivers often restores the connection.
+Canon's instructions for 5B00 are to contact a service center. The code means the ink absorber is full, so clearing the message alone doesn't fix the cause.
 
-**4. Is Canon’s support too complicated to use?**
+**4. Do I always need a technician to fix Canon printer errors?**
 
-Nope! The Canon support code tools, manuals, and online resources are designed to be user-friendly. Even if you’re not tech-savvy, they offer easy steps to solve common printer problems.
+No. Paper, cartridge, and ink errors are usually easy to fix at home. Codes that come back after you unplug the printer are the ones that need service.
 
 ## **Related Articles**
 
-[Canon Printer Problems And Solutions Guide](https://www.compandsave.com/blog/posts/canon-printer-problems-and-solutions-guide-compandsave.html)
+[Canon Printer Not Printing? Causes and Fixes That Work](https://www.compandsave.com/blog/posts/canon-printer-not-printing-causes-and-fixes-that-work.html)
 
 [Canon Printer Not Printing Color?](https://www.compandsave.com/blog/posts/canon-printer-not-printing-color-heres-how-to-fix-it-fast.html)
 
-[Common Printer Problems](https://www.compandsave.com/blog/posts/common-printer-problems-and-solutions-compandsave-2024.html)
-
-[Common Printing Errors](https://www.compandsave.com/blog/posts/top-10-tips-on-how-to-save-on-printer-ink.html)
+[Canon Printer Problems And Solutions Guide](https://www.compandsave.com/blog/posts/canon-printer-problems-and-solutions-guide-compandsave.html)

@@ -13,6 +13,8 @@ tags:
   - laser printer smudges
   - toner cartridge
   - ink smudging
+aliases:
+  - /posts/stop-printer-ink-smudging--easy-solutions-for-perfect-print.html
 ---
 
 

@@ -238,6 +238,6 @@ Yes. Many users report that an HP printer firmware downgrade fixes issues like â
 
 [HP Printer Firmware Update: A Guide for Smooth & Safe Upgrades](https://www.compandsave.com/blog/posts/hp-printer-firmware-update-a-guide-for-smooth-safe-upgrades.html)
 
-[How to Disable HP Printer Firmware Update | CompAndSave](https://www.compandsave.com/blog/posts/how-to-disable-hp-printer-firmware-update-compandsave)
+[How to Disable HP Printer Firmware Update | CompAndSave](https://www.compandsave.com/blog/posts/how-to-disable-hp-printer-firmware-update-compandsave.html)
 
 [HP Printer Says Cartridge Incompatible? Try These Real Fixes](https://www.compandsave.com/blog/posts/hp-printer-says-cartridge-incompatible-try-these-real-fixes.html)
