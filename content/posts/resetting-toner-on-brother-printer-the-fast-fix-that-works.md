@@ -1,206 +1,156 @@
 ---
-title: "Resetting Toner on Brother Printer: The Fast Fix That Works"
+title: "How to Reset Toner on a Brother Printer: Steps by Model"
 date: 2025-06-29T09:33:00.000+08:00
+lastmod: 2026-12-22T10:00:00.000-08:00
 authors: Trisha Olivar
 featured_image: /blog/images/resetting-toner-on-brother-printer.png
-description: Still getting toner low alerts after cartridge change? This guide
-  to resetting toner on Brother printer ends the error and gets your printer
-  running again
+description: Brother printer still says Replace Toner after a new cartridge? Find the
+  reset steps for your model, from the HL-L2350DW to the MFC-L3770CDW.
 tags:
   - resetting toner on Brother printer
   - Brother toner reset
   - Brother toner cartridge reset
 ---
-![Resetting Toner on Brother Printer](/blog/images/resetting-toner-on-brother-printer.png "Resetting Toner on Brother Printer: The Fast Fix That Works")
+![Resetting Toner on Brother Printer](/blog/images/resetting-toner-on-brother-printer.png "How to Reset Toner on a Brother Printer: Steps by Model")
 
-You swapped in a new toner, but your Brother printer didn’t get the memo? That “low toner” alert is a common and irritating issue.
+To reset the toner on most Brother printers, open the front cover, press two buttons at the same time, and then press one of them again. A hidden menu opens where you pick your cartridge and confirm. The buttons depend on your model, so find yours in the table below.
 
-You follow every step, install the cartridge correctly, and yet that blinking warning just won’t go away. It’s enough to make you question whether you need to [replace toner on Brother printer](https://www.compandsave.com/blog/posts/how-to-replace-toner-on-brother-printer.html). The truth is, Brother printers don’t read toner levels the way you think. They estimate usage based on page counts, and that often triggers false low toner alerts.
+Reset the counter only after you've put in a new cartridge. It clears the "Replace Toner" or "Toner Low" message, but it doesn't add toner.
 
-So what’s the fix? You need a Brother toner reset, a simple process that tells your machine: “Yes, I replaced the cartridge!”
+**In this guide, you’ll find:**
 
-**In this guide, we’ll walk you through:**
+* Reset buttons for popular Brother models
+* Step-by-step instructions for each type of printer
+* What STD, HC, and STR mean in the reset menu
+* What to do if the message doesn't clear
 
-* Why Brother Printer shows Low Toner Warnings?
-* Resetting Toner on Brother printer (step-by-step)
-* How to Perform a Brother Toner Cartridge Reset by Model
+## **Brother Toner Reset Buttons by Model**
 
-## **Why Your Brother Printer Still Shows “Low Toner” After You Replace Toner**
+| Your printer | With the front cover open, press |
+| --- | --- |
+| HL-L2325DW, HL-L2350DW, HL-L2370DW, HL-L2379DW | **Back** and **Go** together, then **Back** |
+| DCP-L2550DW, HL-L2390DW, MFC-L2690DW, MFC-L2710DW, MFC-L2717DW | **Clear** and **Stop** together, then **Clear** |
+| HL-L2395DW, MFC-L2730DW, MFC-L2750DW, MFC-L2759DW | **Back** and **Cancel (X)** together, then **Back** |
+| HL-L3210CW, HL-L3230CDW, HL-L3270CDW, MFC-L3710CW, MFC-L3750CDW, MFC-L3770CDW | **Back** and **Cancel (X)** together, then **Back** |
+| HL-L3290CDW | **Clear** and **Stop/Exit** together, then **Clear** |
+| HL-3140CW, HL-3170CDW | **Secure** and **Cancel** together |
+| MFC-9130CW, MFC-9330CDW, MFC-9340CDW | Hold the hidden **star (\*)** key for 5 seconds |
 
-You’ve just replaced the toner on your Brother printer, but the screen still says “low toner.” This is a common issue caused by how Brother printers track toner through page counts, not actual toner levels. Here are common reasons:
+The steps for the black-and-white models in the first three rows come from Brother's support site. We didn't find a Brother page for the color models, so those steps come from toner suppliers' guides that agree with each other.
 
-### **Brother Tracks Pages, Not Toner Levels**
+**Timing matters.** Brother says to finish the whole button sequence within two seconds. If the menu doesn't open, close the cover, open it, and try again. It often takes a few attempts.
 
-Brother printers estimate toner use based on page output, not by checking the actual toner. This often leads to false warnings, especially if the counter isn’t reset. That’s why resetting toner on Brother printer is required.
+## **What Do STD, HC, and STR Mean?**
 
-### **Compatible Cartridges Don’t Auto-Reset**
+The reset menu lists cartridges by size. Choose the one that matches the cartridge you installed:
 
-Using remanufactured or third-party cartridges? The chip might not trigger an automatic reset, leaving the “low toner” message. A manual Brother toner reset is needed to clear it.
+| Menu code | Cartridge | Example |
+| --- | --- | --- |
+| TNR-STD | Standard yield | TN730, TN223 |
+| TNR-HC | High yield | [TN760](https://www.compandsave.com/brother/tn760-toner-cartridge-black), [TN227](https://www.compandsave.com/brother/tn227-toner-cartridges-combo-pack-set) |
+| TNR-S.HC | Super high yield | TN770 |
+| TNR-STR | Starter cartridge that came with the printer | None sold separately |
 
-### **Why Brother MFC Models See This Often**
+On color printers, a letter in front shows the color: **K** is black, **C** is cyan, **M** is magenta, and **Y** is yellow. For example, **C.TNR-HC** is a high yield cyan cartridge.
 
-This issue is common with MFC models. A Brother MFC toner reset is often required after every new cartridge, even if it’s full.
+## **How to Reset Toner on Black-and-White Brother Printers**
 
-## **Step-by-Step Guide: Resetting Toner on Brother Printer**
+### **HL-L2350DW, HL-L2370DW, and Similar Models**
 
-Still seeing the “low toner” message even after you replace toner on Brother printer? If you're using a touchscreen model, there's a simple fix. Most toner reset processes follow a hidden sequence that lets you manually clear the warning and resume printing. Here is the process:
+1. Turn the printer on and open the front cover.
+2. Press **Back** and **Go** at the same time, release them, and press **Back** again.
+3. Press the up or down arrow until you see **TNR-STD** or **TNR-HC**.
+4. Press **OK**.
+5. Press the **down** arrow to reset. The display shows "Accepted."
+6. Close the front cover.
 
-### **Step 1: Open the Front Cover**
+### **MFC-L2710DW, HL-L2390DW, DCP-L2550DW, and Similar Models**
 
-Lift the front cover of your Brother MFC printer. It’s typically located just above the paper tray. Opening this gives you access to the toner cartridges.
+1. Open the front cover, and take out the drum and toner.
+2. Press **Clear** and **Stop** at the same time, release them, and press **Clear** again.
+3. Press the up or down arrow until you see **TNR-STD** or **TNR-HC**.
+4. Press **OK**.
+5. Press the **up** arrow to reset. The display shows "Accepted."
+6. Put the drum and toner back in, and close the front cover.
 
-**Tip:** If you’re unsure, refer to your printer’s manual or look for a labeled handle near the bottom of the control panel.
+### **MFC-L2750DW, HL-L2395DW, and Other Touchscreen Models**
 
-### **Step 2: Access the Hidden Toner Reset Menu**
+1. Open the front cover.
+2. Press **Back** and **Cancel (X)** at the same time, release them, and press **Back** again.
+3. Tap **TNR-STD**, **TNR-HC**, or **TNR-S.HC**.
+4. Tap **Yes**. The screen shows "Accepted."
+5. Close the front cover.
 
-With the cover open, press and hold the “Back” or “Stop/Exit” button on the touchscreen. On some models, tapping a blank area of the screen (top-left corner) for 5–10 seconds will reveal the secret reset menu.
+## **How to Reset Toner on Brother Color Printers**
 
-### **Step 3: Select the Toner to Reset**
+### **HL-L3210CW, HL-L3270CDW, MFC-L3750CDW, MFC-L3770CDW, and Similar Models**
 
-Once the reset menu appears, choose the toner color:
+1. Turn the printer on and open the cover you use to change the toner.
+2. Press **Back** and **Cancel (X)** together, release them, and press **Back** again.
+3. Scroll to the color and size you installed, such as **Y.TNR-HC**.
+4. Select it, and choose **Yes** or press **OK** to confirm. The display shows "Accepted."
+5. Repeat for each color you replaced, and close the cover.
 
-* BK (Black)
-* C (Cyan)
-* M (Magenta)
-* Y (Yellow)
+Reset only the colors you changed. If the message comes back, read it again. It may now be about a different color.
 
-Next, select the yield type:
+### **MFC-9130CW, MFC-9330CDW, and MFC-9340CDW**
 
-* STD (Standard)
-* STR (Starter or high-yield)
+The star key on these printers isn't always lit, so find it first:
 
-Each toner has its counter. To complete the toner reset, you must do this for each color cartridge you've changed.
+1. If an error message fills the screen, press **Cancel (X)** to return to the main menu.
+2. Tap **Fax** to light up the number keys, and note where the **star (\*)** key is. Then press **Home**.
+3. Open the front cover.
+4. Press and hold the spot where the star key was for five seconds.
+5. Choose the color and size, and confirm.
 
-### **Step 4: Confirm the Reset**
+## **What If Your Printer Has No Reset Menu?**
 
-Tap “OK” or “Reset.” A message like “Accepted” should appear, confirming the reset. This is the critical point on how to fix low toner on Brother printer.
+* **HL-L2300D, HL-L2340DW, MFC-L2700DW, and other TN630 or TN660 models:** Brother says a new cartridge resets these printers by itself. If the message stays, make sure the cartridge is new and pushed fully into the drum unit. You can also turn on [Continue Mode](https://www.compandsave.com/blog/posts/what-is-brother-toner-continue-mode-how-to-turn-it-on-use-it.html) to keep printing.
+* **Newer TN830 and TN229 models, such as the HL-L2460DW and MFC-L3780CDW:** These printers read a chip on each cartridge. We didn't find a Brother reset procedure for them. Reseat the cartridge, wipe the chip with a dry, lint-free cloth, and restart the printer.
 
-### **Step 5: Close the Cover and Test Print**
+## **Why Does "Replace Toner" Stay On After You Change It?**
 
-Close the front cover. Your printer will recalibrate, and the “Toner Low” message should disappear. Now run a test print. If the issue is resolved, then the Brother MFC toner reset works. If not, repeat the steps or try a different cartridge.
+The printer keeps its own count of toner use. A new cartridge normally resets that count, but sometimes the printer misses it. Common reasons are:
 
-## **Brother Toner Reset: Model-Specific Instructions**
+* **The cartridge isn't fully seated.** Take out the drum and toner, push the toner into the drum until it clicks, and put them back.
+* **The cartridge was used in another printer.** Brother says a partly used cartridge won't clear the message.
+* **It's a different color.** On color printers, check which color the message names.
+* **You need a drum, not toner.** The drum is a separate part with its own counter. See [how to reset drum life on a Brother printer](https://www.compandsave.com/blog/posts/brother-printer-reset-drum-life-guide-fix-drum-unit-errors-fast.html).
+* **The printer can't read a compatible cartridge.** See our fixes for a [Brother printer not recognizing new toner](https://www.compandsave.com/blog/posts/brother-printer-not-recognizing-new-toner-cartridge-easy-fixes.html).
 
-If your Brother still shows a low toner warning after replacing the cartridge, it’s likely due to how it tracks toner use by page count, not actual toner levels. This is common with these models. Whether using original or compatible toner, a quick reset solves it. Here's a simple guide.
+## **What to Do If the Reset Doesn't Work**
 
-### **Step-by-Step Guide: Brother MFC-L3770CDW Toner Reset**
+1. Try the button sequence at least twice. Press the two buttons at exactly the same moment.
+2. Check that you chose the right size. Picking STD for a high yield cartridge makes the printer ask for toner too early.
+3. Turn the printer off, unplug it for a minute, and turn it on again.
+4. Try another new cartridge. If the message clears, the first one was faulty, so ask the seller for a replacement.
 
-* **Open the Front Cover:** Flip down the front cover to access your toner cartridges. This cover is directly under the touchscreen panel.
-* **Enter the Toner Reset Menu:** While the cover is open, press the “Cancel” (X) button. Then press and hold the blank area in the upper-left corner of the touchscreen. Hold for 5–10 seconds until the hidden Brother toner cartridge reset menu appears.
-* **Choose the Correct Toner:** The screen will show toner color options:
+## **Conclusion**
 
-  * Black (BK)
-  * Cyan (C)
-  * Magenta (M)
-  * Yellow (Y)
-
-Tap each one and select either:
-
-* STD (Standard Yield)
-* STR (Starter Cartridge)
-
-Repeat the Brother MFC toner reset process for every cartridge you replaced.
-
-* **Confirm and Exit:** Tap “Reset.” A confirmation message like “Accepted” will appear. This confirms that the toner reset worked for that color.
-* **Close the Cover and Run a Test Print:** Close the front panel. The low toner warning should disappear. Print a test page to ensure everything is working properly.
-
-### **How to Reset Toner on Brother MFC-L3740CDWE**
-
-* **Open the Front Cover:** Lift the printer’s front cover (where you insert the toner cartridges). Keep it open during the entire reset process.
-* **Press the “Back” or “Clear” Button:** On the display panel, press the Back/Return (⤺) button. Do this quickly and multiple times (usually 2–3 presses) until the Reset Menu appears.
-* **Choose the Toner to Reset:** Use the arrow keys to select the toner you want to reset:
-
-1. **K.TNR-HC** (Black High Yield) 
-2. **C.TNR-HC** (Cyan)
-3. **M.TNR-HC** (Magenta)
-4. **Y.TNR-HC** (Yellow)
-
-**Confirm Reset:** Press OK on the selected toner. Choose “Yes” to confirm the reset.
-
-**Close the Cover:** Close the front cover. The toner warning should disappear, and your printer should be ready to use. You can follow the official steps shown in this [reset video guide](https://www.youtube.com/watch?v=11wwpAsHgdk).
-
-## **Resetting Toner on Other Brother Printer Models (Non-Touchscreen)**
-
-Still seeing a “low toner” message after replacing the cartridge on your Brother printer without a touchscreen? This is common, as many models track toner through page counts rather than actual levels. This often leads to [printer toner cartridge problems](https://www.compandsave.com/blog/posts/common-toner-cartridge-problems-and-how-to-solve-them.html), even with new cartridges installed. Luckily, resetting the toner is easy once you know the right button sequence. Here’s how to do it.
-
-### **Reset Process for Brother MFC-L2710DW:**
-
-1. Open the front cover (the one where you insert the toner).
-2. The screen will show: "Front Cover is Open".
-3. Press and hold the “Cancel” (X) button for 5 seconds.
-4. The Reset Menu will appear.
-5. Use the arrow keys to select your cartridge type:
-6. * TNR-DRUM STD (Standard)
-
-   * TNR-DRUM HC (High Capacity)
-
-   * TNR-DRUM SUP (Super High Capacity)
-7. Press OK, then press the Up arrow to confirm the reset.
-8. Close the front cover.
-
-### **Brother HL-L2390DW / HL-L2395DW: Manual Toner Reset**
-
-1. Open the front panel.
-2. Press the “Back” button and hold for 2–3 seconds.
-3. A reset menu appears — use arrow keys to choose the toner color.
-4. Select the correct cartridge (e.g., Black – STD).
-5. Press “OK” to confirm and close the door.
-
-### **Brother HL-L3210CW and Similar Models: Reset Sequence**
-
-These color printers require resetting toner on Brother printer for each color.
-
-1. Open front cover.
-2. Press and hold the “Cancel” (X) button for 5 seconds.
-3. Reset menu shows up — scroll to choose toner color (Black, Cyan, Magenta, Yellow).
-4. Choose “STD” or “STR” based on the cartridge type.
-5. Press “OK” and close the panel.
-
-This is a common step in toner reset as well. Make sure to repeat the process if you replace more than one toner.
-
-## **Troubleshooting Toner Reset Problems**
-
-After you replace the toner on Brother printer, the "Toner Low" alert should clear. If not, the resetting toner on Brother printer process may have failed. Below are direct steps to fix this.
-
-* **Check Cartridge Seating:** Remove and reinsert the toner. Ensure it's fully locked into the drum unit. Improper seating often causes printer toner cartridge problems.
-* **Reset Each Color:** For color models, reset all cartridges: Black, Cyan, Magenta, Yellow. Skipping one can prevent a complete Brother toner reset.
-* **Use Alternate Reset Method:** Some models need different inputs (e.g., "Cancel" + "Go"). Try again using a verified method for your model. Visit the [Brother support site](https://support.brother.com) if needed.
-* **Confirm Reset Worked:** A message like “Accepted” or removal of the warning confirms the Brother toner cartridge reset. If the message remains, retry or try another method.
-* **Replace Chip or Cartridge:** If toner reset fails after multiple tries, the cartridge chip may be faulty. Know what is a toner cartridge—it includes a chip that must sync with the printer.
-
-
-## **Final Thoughts**
-
-Resetting toner on Brother printer models is a simple way to fix annoying low toner messages without replacing a working cartridge. It works on most Brother printers, including touchscreen and non-touchscreen versions. Whether you're using OEM or aftermarket cartridges, the Brother toner reset method can save time and money. You’ll avoid unnecessary replacements and fix printer toner cartridge problems quickly. Understanding [what is a toner cartridge](https://www.youtube.com/watch?v=N28HcN0Wjk8) and how it works makes troubleshooting easier. Always ensure proper installation before resetting. If the message returns, try the steps again or check the cartridge chip. For best results, follow the exact reset process for your model. 
-
-**Bookmark this guide—you’ll likely use it more than once.**
+A Brother toner reset takes less than a minute once you know the buttons for your model. Open the front cover, enter the sequence within two seconds, choose the size you installed, and wait for "Accepted." If your printer has no reset menu, reseat the cartridge or use Continue Mode. Need a new cartridge? Find [toner for your Brother printer](https://www.compandsave.com/brother) by model.
 
 ## **Frequently Asked Questions**
 
-**1. Will resetting toner damage my Brother printer?**
+**1. How do I reset the toner on a Brother HL-L2350DW?**
 
-No. Resetting toner on a Brother printer only resets the internal page counter. It doesn’t affect the printer’s hardware or performance and is completely safe when done correctly.
+Open the front cover. Press **Back** and **Go** together, release them, and press **Back** again. Choose TNR-STD or TNR-HC, press **OK**, and press the down arrow to reset.
 
-**2. Do I have to replace the toner on Brother printer as soon as I see the low toner warning?**
+**2. Can I reset the toner without replacing the cartridge?**
 
-Not necessarily. The warning appears early to prevent running out mid-job, but many cartridges still have toner left. A reset allows you to use the full toner capacity before replacing.
+The menu lets you, but the counter will be wrong. If you only want to use up the toner that's left, turn on Continue Mode instead. Replace the cartridge when your pages look faded.
 
-**3. Can I perform a Brother toner cartridge reset with third-party or compatible cartridges?**
+**3. Does the reset work with compatible toner?**
 
-Yes. The Brother toner reset works with original and third-party toner. It’s a great way to extend usability and avoid printer toner cartridge problems with compatible options.
+Brother wrote its steps for new, genuine cartridges, and the same menu is used with compatible ones. If a compatible cartridge isn't recognized at all, the cause is more likely the chip than the counter.
 
-**4. Does a low toner message mean my Brother printer is broken?**
+**4. Is resetting toner the same as resetting the drum?**
 
-No. This alert is a standard feature and doesn't mean the printer is faulty. Learning how to fix low toner on Brother printer can keep you printing without needing immediate replacement.
-
-**5. Is resetting toner too technical for the average user?**
-
-Not at all. The process is quick, easy, and doesn’t require tech skills. Most users can complete a HL-series reset in under a minute using basic buttons or menu steps.
+No. The toner and drum have separate counters and different steps. Reset the drum counter only when you install a new drum.
 
 ## **Related Articles**
 
 [How to Replace Toner on Brother Printer?](https://www.compandsave.com/blog/posts/how-to-replace-toner-on-brother-printer.html)
 
-[Printer Toner Cartridge Problems: Reasons And Solutions](https://www.compandsave.com/blog/posts/common-toner-cartridge-problems-and-how-to-solve-them.html)
+[What Is Brother Toner Continue Mode? How to Turn It On & Use It](https://www.compandsave.com/blog/posts/what-is-brother-toner-continue-mode-how-to-turn-it-on-use-it.html)
 
-[What Is a Toner Cartridge? Everything You Need to Know](https://www.compandsave.com/blog/posts/what-is-a-printer-toner-cartridge-all-that-you-need-to-know.html)
+[Brother Printer Not Printing? Causes and Fixes That Work](https://www.compandsave.com/blog/posts/brother-printer-not-printing-causes-and-fixes-that-work.html)
