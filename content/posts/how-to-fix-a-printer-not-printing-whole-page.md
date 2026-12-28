@@ -1,192 +1,172 @@
 ---
-title: How to Fix a Printer Not Printing Whole Page
+title: Printer Not Printing the Whole Page? 8 Easy Fixes
 date: 2026-10-17T05:09:00.000+08:00
+lastmod: 2026-12-27T23:30:00.000-08:00
 authors: Trisha Olivar
 featured_image: /blog/images/printer-not-printing-whole-page.png
-description: Is your printer not printing whole page? Discover common causes and
-  fixes for cut-off text, incorrect margins and missing content to get complete
-  prints.
+description: Printer cutting off the bottom or sides of the page? Match the paper size
+  and choose Fit when you print. See the steps for Word, Excel, PDFs, and photos.
 tags:
   - Printing Tips
   - Print Quality
   - Printing Problems
   - Printer Troubleshooting
 ---
-![Printer Not Printing Whole Page](/blog/images/printer-not-printing-whole-page.png "How to Fix a Printer Not Printing Whole Page")
+![Printer Not Printing Whole Page](/blog/images/printer-not-printing-whole-page.png "Printer Not Printing the Whole Page? 8 Easy Fixes")
 
-Have you ever printed an important document only to discover that the bottom lines are missing or the sides have been cut off? If your printer not printing whole page issue is causing frustration, the problem may be related to paper size, page margins, scaling settings, or your printer driver.
+If your printer isn't printing the whole page, check two settings first. Set the paper size to match the paper in the tray, usually **Letter** in the U.S. Then choose **Fit** or **Fit to page** in the print window. Print one page to test it.
 
-A printer cutting off bottom of page can make school assignments, business documents, and photos look incomplete. Fortunately, you don't always need a new printer to solve the problem. A few simple adjustments can often restore your documents to their intended layout and help you [improve print quality](https://www.compandsave.com/blog/posts/how-to-improve-print-quality-10-easy-tips-for-better-prints.html).
+If that doesn't work, the part that's missing tells you what to fix next.
 
-In this guide, we'll cover seven common causes and easy fixes to help you print complete pages again. 
+**In this guide, you’ll find:**
 
-## **Why Is My Printer Not Printing Whole Page?**
+* What each kind of cut-off page means
+* How to set the right paper size on Windows, Mac, and the printer
+* The exact steps for Word, Excel, PDFs, web pages, and photos
+* What to do when every page is cut off
 
-When a printer cuts off text or images, it usually means the content extends beyond the area the printer can print or the paper settings don't match the document.
+## **What Part of the Page Is Missing?**
 
-For example, your document might be formatted for A4 paper while your printer is set to Letter size. Incorrect margins or scaling settings can also prevent the entire page from printing.
+| What you see | Likely cause | Try this first |
+| --- | --- | --- |
+| The bottom is cut off | The file is set to A4, but the paper is Letter | Fix 1 |
+| All four edges are trimmed | The page is printing at actual size or borderless | Fix 2 or Fix 6 |
+| The right side is missing | A wide table, spreadsheet, or web page | Fix 4 or Fix 5 |
+| Text near the edges is gone | The margins are too small | Fix 3 |
+| Only one file prints wrong | The problem is in that file | Fix 2 or Fix 3 |
+| Printing stops partway down the page | The file is too complex, or the driver has a problem | Fix 5 or Fix 8 |
+| Lines or colors are missing, but the layout is right | Clogged nozzles or low ink | [Fix poor print quality](https://www.compandsave.com/blog/posts/poor-print-quality-fix-stop-smudges-and-blurry-prints-fast.html) |
 
-Before replacing ink cartridges or seeking professional help, try the following troubleshooting steps:
+## **Why Printers Cut Off the Edges**
 
-### **1. Check Your Printer's Paper Size Settings**
+Most printers can't print all the way to the edge of plain paper. They leave a small blank border on every side. Anything in that border won't print.
 
-One of the most common reasons a printer cuts off part of a document is a mismatch between the paper size selected in your document and the paper loaded in the printer.
+Paper size causes the other half of the problem. An A4 page is 11.7 inches tall, and a Letter page is 11 inches. If your file is set to A4 and you print it on Letter paper at full size, about 0.7 inch won't fit.
 
-For example, if your document is formatted for A4 paper but your printer settings specify Letter size, some content may extend beyond the printable area.
+## **1. Match the Paper Size in All Three Places**
 
-**How to fix it:**
+The size has to be the same in your document, in the printer settings, and on the printer itself.
 
-1. Open the document you want to print.
-2. Go to the **Page Setup**, **Layout**, or similar settings in your application.
-3. Check the selected paper size, such as A4 or Letter.
-4. Open the print dialog and verify that the printer uses the same paper size.
-5. Make sure the paper loaded in the tray matches the selected size.
-6. Print the document again.
+**In Windows 11:**
 
-Always check both your document settings and printer preferences. Correcting a mismatch may resolve the problem immediately.
+1. Open **Settings**, then **Bluetooth & devices**, then **Printers & scanners**.
+2. Click your printer, and then click **Printing preferences**.
+3. Find **Paper size**. It's often on a tab called Paper/Quality.
+4. Choose the size that's in the tray, and click **OK**.
 
-### **2. Adjust the Page Margins**
+**On a Mac:**
 
-If your printer is cutting off text at the bottom or sides, your document's margins may be too narrow.
+1. Open the file and choose **File**, then **Print**.
+2. Pick your size in the **Paper Size** menu.
+3. If the page still doesn't fit, open **Paper Handling**, turn on **Scale to fit paper size**, and choose your paper.
 
-Most printers cannot print all the way to the edges of ordinary paper. This means text or images placed too close to an edge may not appear in the final print.
+**On the printer:** If the screen asks for the paper size when you load the tray, confirm it. A tray set to the wrong size can cut off the page even when the computer is right.
 
-**How to fix it:**
+## **2. Choose "Fit" in the Print Window**
 
-1. Open your document.
-2. Find the **Margins** option under the Layout or Page Layout menu.
-3. Select a standard margin setting or increase the margins manually.
-4. Check that all text, tables, and images fit within the page.
-5. Open Print Preview before printing.
+This setting shrinks the page so everything lands inside the printable area. Look for one of these names:
 
-If you're printing a document with a large table or a long paragraph near the bottom, slightly increasing the bottom margin may help.
+* **Fit**
+* **Fit to page**
+* **Fit to printable area**
+* **Scale to fit paper size**
 
-Keep in mind that changing margins can shift content onto another page, so review the layout before printing again.
+If you see **Actual size** or **100%**, change it. Actual size prints without shrinking, so anything that doesn't fit gets cut off.
 
-### **3. Change the Print Scaling Settings**
+If there's no Fit option, set the scale to 95% and print again. Go down a little more if you need to.
 
-Print scaling controls how a document's content fits onto the paper. If the scaling setting is incorrect, parts of your document may be cut off.
+## **3. Make the Margins Bigger**
 
-For example, a document created at a larger page size may not fit correctly when printed on smaller paper.
+Set the margins to at least 0.5 inch on every side.
 
-**How to fix it:**
+**In Microsoft Word:**
 
-1. Open the document's print dialog.
-2. Look for options such as **Scale**, **Fit to Page**, **Fit to Printable Area**, or **Shrink to Fit**.
-3. Choose an option that fits the document to the selected paper size, if available.
-4. Check the preview to see whether all content is visible.
-5. Print one test copy.
+1. Open the **Layout** tab.
+2. Click **Margins**, and choose **Normal**. That gives you 1 inch on each side.
+3. Click **Size**, and choose **Letter**.
+4. Open **File**, then **Print**, and check the preview.
 
-The exact options vary by application and printer model. If the document is already the correct size, avoid reducing it unnecessarily because the text may become too small to read.
+Check the header and footer too. They sit closer to the edge than the main text, so they often go missing first.
 
-### **4. Check the Printable Area of Your Printer**
+Some HP printers also have a **Minimize margins** setting on the Advanced tab. It lets the printer print closer to the bottom edge.
 
-Sometimes the printer is working correctly, but the document contains text or images outside the printer's supported printing area.
+## **4. Fit a Wide Excel Sheet on the Page**
 
-Many standard printers leave small unprinted borders around the edges of the paper. These areas are often called non-printable margins.
+1. Open the **Page Layout** tab.
+2. In the **Scale to Fit** group, set **Width** to **1 page**.
+3. Leave **Height** on **Automatic** so long sheets can run onto more pages.
+4. Click **Orientation**, and choose **Landscape** if the text gets too small.
 
-If your printer is cutting off bottom of page content, check whether the final lines sit too close to the bottom edge.
+For more ways to keep the text readable, see [how to print Excel on one page](https://www.compandsave.com/blog/posts/how-to-print-excel-on-one-page-without-tiny-text.html).
 
-**How to fix it:**
+## **5. Fix PDFs and Web Pages**
 
-* Move text and images away from the edges.
-* Increase the bottom margin.
-* Reduce the size of large images or tables.
-* Check whether your printer supports borderless printing if you need content to extend to the edges.
+**PDFs in Adobe Acrobat or Reader:**
 
-If you are printing photos, borderless printing may be useful. However, some printers slightly enlarge borderless images, which can crop small portions of the image around the edges.
+1. Choose **File**, then **Print**.
+2. Under **Page Sizing & Handling**, choose **Fit** or **Shrink oversized pages**.
+3. If the page prints only partway, click **Advanced**, turn on **Print As Image**, and try again.
 
-### **5. Make Sure the Document Fits the Page**
+**Web pages in Google Chrome:**
 
-A document may look correct on your computer but still print incorrectly if its layout extends beyond the page boundaries.
+1. Press **Ctrl + P**, or **Command + P** on a Mac.
+2. Open **More settings**.
+3. Set **Scale** to **Custom**, and try 80 or 90.
+4. If a wide table is still cut off, change **Layout** to **Landscape**.
 
-This can happen in Microsoft Word, Excel, PDFs, and other applications. Wide spreadsheets, large images, and tables are especially likely to cause problems.
+## **6. Check the Borderless Setting for Photos**
 
-**How to fix it:**
+Borderless printing makes the photo slightly larger than the paper so no white edge shows. That trims a little from every side, which can cut off a head or a caption.
 
-* **Microsoft Word:** Check the page size, margins, and Print Preview.
-* **Microsoft Excel:** Use the scaling options to fit the sheet to one page wide, if appropriate.
-* **PDF files:** Check the print dialog and select a suitable option such as Fit.
-* **Images:** Resize the image or choose a paper size that accommodates it.
+To print the whole photo, turn off **Borderless** in the printer settings and choose **Fit**. You'll get a thin white border, but nothing will be missing.
 
-If only one document has the problem, the issue may be its formatting rather than the printer itself.
+## **7. Fix Copies That Are Cut Off**
 
-### **6. Update or Reinstall Your Printer Driver**
+If only copies are cut off, the computer isn't the problem.
 
-A printer driver helps your computer communicate with your printer. If the driver is outdated, corrupted, or incompatible with your operating system, it may cause unexpected printing problems.
+1. Place the page face down on the glass, against the corner with the arrow or mark.
+2. Set the paper size on the printer to match your original.
+3. Look for **Resize** or **Fit to Page** in the copy menu, and turn it on.
+4. If you use the feeder on top, slide the guides so they touch the paper.
 
-If your printer keeps cutting off bottom of page content even after you check the document and paper settings, updating the driver is worth trying.
+## **8. Reinstall the Printer Driver**
 
-**How to fix it:**
+Do this if every file is cut off after you've checked the size and scale.
 
-1. Identify your printer's exact model.
-2. Visit the manufacturer's official support website.
-3. Look for the latest driver compatible with your computer.
-4. Follow the manufacturer's installation instructions.
-5. Restart your computer and print a test document.
+1. In Windows, open **Printers & scanners**, click your printer, and choose **Remove**.
+2. Download the latest driver for your exact model from the printer maker's website.
+3. Install it, and restart the computer.
+4. Set the paper size again. A new driver goes back to its default size.
+5. [Print a test page](https://www.compandsave.com/blog/posts/how-to-print-test-page-on-windows-and-mac.html) to check it.
 
-Avoid downloading drivers from unfamiliar websites. Using the correct driver from the manufacturer can help prevent additional printing issues.
+If the test page is complete, the printer is fine and the problem is in the file or the app. If the test page is cut off too, check the paper size on the printer again, and then contact the printer maker.
 
-### **7. Try Printing From Another Application**
+## **Conclusion**
 
-If the previous fixes don't work and still show the printer cutting off bottom of page, try printing the same content from another application.
-
-For example, if a PDF prints incorrectly, open a different PDF or print a simple document from a word processor.
-
-This helps you determine whether the problem comes from a specific file or application.
-
-**How to test it:**
-
-1. Open a simple document.
-2. Make sure the paper size and margins are correct.
-3. Select your printer and choose one copy.
-4. Review the print preview.
-5. Print the document.
-
-If the new document prints correctly, check the formatting or print settings of the original file. If every document is affected, the issue may be related to the printer driver, paper settings, or printer itself.
-
-For additional troubleshooting, see our guide on [printer won't print](https://www.compandsave.com/blog/posts/printer-wont-print-tips-to-fix-the-problem-easily.html).
-
-## **Printer Cutting Off Bottom Page: What To Do If Issue Persists?**
-
-If your **printer not printing whole page** problem continues after trying these steps, check whether the issue occurs with every document and application.
-
-Print a test page, inspect the paper settings once more, and confirm that the printer is using the correct driver. You can also consult the printer manufacturer's support instructions for model-specific guidance.
-
-If the page is complete but the text appears faded, streaky, or blurry, the issue may be related to ink or printhead performance rather than page layout. In that case, our guide can help you [fix poor print quality](https://www.compandsave.com/blog/posts/poor-print-quality-fix-stop-smudges-and-blurry-prints-fast.html).
-
-## **Final Thoughts**
-
-A printer not printing whole page problem can be frustrating, especially when you're printing important schoolwork, business documents, or photos. Fortunately, the cause is often something simple, such as incorrect paper size, narrow margins, unsuitable scaling settings, or a document that extends beyond the printable area.
-
-If your printer cutting off bottom of page issue persists, start by checking the paper size and margins, then review the scaling settings and update the printer driver if needed.
-
-With these simple troubleshooting steps, you can often identify the cause, restore your document layout, and get complete pages without unnecessary repairs or replacements.
+Most cut-off pages come down to paper size or scaling. Set both to match the paper in your tray, choose Fit, and check the preview before you print a long file. If the page is complete but looks faded, you may need fresh ink. You can find [ink and toner for your printer](https://www.compandsave.com/) by model at CompAndSave.
 
 ## **Frequently Asked Questions**
 
 ### **1. Why is my printer cutting off the bottom of the page?**
 
-This usually happens because the bottom margin is too small, the document extends beyond the printable area, or the selected paper size doesn't match the document. Increase the bottom margin, check the paper size, and review the print preview.
+The file is often set to A4 while the printer has Letter paper. A4 is about 0.7 inch taller, so the bottom doesn't fit. Set both to Letter, or choose Fit in the print window.
 
-### **2. Why does my printer keep cutting off the bottom of the page in Word?**
+### **2. Why does Word cut off the page when I print?**
 
-In Word, the document may have incorrect page dimensions, narrow margins, or content positioned too close to the bottom edge. Check the Layout settings, increase the margins if necessary, and review the document in Print Preview.
+Check **Layout**, then **Size**, to make sure it says Letter. Then set **Margins** to **Normal**. If the footer is missing, move it up a little.
 
-### **3. How can I print an entire page without cutting off the edges?**
+### **3. How do I print to the very edge of the paper?**
 
-Make sure the document and printer use the same paper size. Then check the margins and choose an appropriate scaling option, such as Fit to Page, if your application supports it. Remember that standard printers generally cannot print all the way to the paper's edges.
+You need a printer that supports borderless printing, and often photo paper too. On most printers, plain paper always keeps a small white border.
 
-### **4. Can a printer driver cause a page to print incorrectly?**
+### **4. Why is only the right side cut off?**
 
-Yes. An outdated or incompatible printer driver may affect how documents are processed. Updating or reinstalling the correct driver from the manufacturer's official website may help if the problem affects multiple documents.
+The page is wider than your paper. Switch to Landscape, or set the width to one page in Excel. Also check that the paper guides touch the paper.
 
 ## **Related Articles**
 
-[How to Improve Print Quality: 10 Easy Tips for Better Prints](https://www.compandsave.com/blog/posts/how-to-improve-print-quality-10-easy-tips-for-better-prints.html)
+[How to Print Excel on One Page Without Tiny Text](https://www.compandsave.com/blog/posts/how-to-print-excel-on-one-page-without-tiny-text.html)
 
-[Printer Won't Print: Top 15 FAQs & Fixes](https://www.compandsave.com/blog/posts/printer-wont-print-top-15-faqs-fixes-2025-guide.html)
+[Printer Test Page Done Right: How-to Guide for Windows & Mac](https://www.compandsave.com/blog/posts/how-to-print-test-page-on-windows-and-mac.html)
 
 [Poor Print Quality Fix: Stop Smudges and Blurry Prints Fast!](https://www.compandsave.com/blog/posts/poor-print-quality-fix-stop-smudges-and-blurry-prints-fast.html)
-
-[Common Printer Problems And Solutions](https://www.compandsave.com/blog/posts/common-printer-problems-and-solutions-compandsave-2024.html)
