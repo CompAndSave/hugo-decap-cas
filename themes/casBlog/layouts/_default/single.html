@@ -6,7 +6,7 @@
             {{ if $featured_image }}
               <meta itemprop="image" content="{{ $featured_image }}" />
             {{ end }}
-            {{ partial "author-with-link.html" (dict "taxonomy" "authors" "page" .) }}&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;<span class="date" itemprop="datePublished">{{ .Date.Format .Site.Params.dateFormat }}</span>
+            {{ partial "author-with-link.html" (dict "taxonomy" "authors" "page" .) }}&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;{{ if .Params.lastmod }}<span class="date">Updated <time itemprop="dateModified" datetime="{{ .Lastmod.Format "2006-01-02T15:04:05Z07:00" }}">{{ .Lastmod.Format .Site.Params.dateFormat }}</time></span>&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;<span class="date">Published <time itemprop="datePublished" datetime="{{ .Date.Format "2006-01-02T15:04:05Z07:00" }}">{{ .Date.Format .Site.Params.dateFormat }}</time></span>{{ else }}<span class="date" itemprop="datePublished">{{ .Date.Format .Site.Params.dateFormat }}</span>{{ end }}
             {{ partial "terms.html" (dict "taxonomy" "tags" "page" .) }}
             {{ partial "sharing-buttons.html" . }}
             <div class="content-body">
