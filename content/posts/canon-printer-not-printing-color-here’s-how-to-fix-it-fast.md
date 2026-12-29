@@ -1,306 +1,172 @@
 ---
-title: Canon Printer Not Printing Color? Here’s How to Fix It Fast!
+title: "Canon Printer Not Printing Color? Here’s How to Fix It"
 date: 2025-03-31T09:20:00.000+08:00
+lastmod: 2026-12-29T07:15:00.000-08:00
 authors: Trisha Olivar
 featured_image: /blog/images/canon-printer-not-printing-color.png
-description: Struggling with your Canon printer not printing color? Learn quick
-  and easy solutions to resolve color printing issues and get flawless prints
-  every time!
+description: Canon printer not printing color, or printing the wrong colors? Turn off
+  Grayscale, print a nozzle check, and follow the steps for your type of PIXMA.
 tags:
   - color printing problems
   - Canon printer printing wrong colors
   - Canon printer not printing color
 ---
-{{< embedImage image="/blog/images/canon-printer-not-printing-color.png" alt="Canon Printer Not Printing Color" title="Canon Printer Not Printing Color? Here’s How to Fix It Fast!" alignment="center" >}}
+{{< embedImage image="/blog/images/canon-printer-not-printing-color.png" alt="Canon Printer Not Printing Color" title="Canon Printer Not Printing Color? Here’s How to Fix It" alignment="center" >}}
 
+If your Canon printer isn't printing color, check two things first. Turn off **Grayscale Printing** in the print settings. Then print a **nozzle check** from the printer's Maintenance menu.
 
+If the nozzle check shows every color, the problem is a setting on your computer. If a color is missing or has gaps, that ink is low or its nozzles are clogged.
 
-Don't let Canon color printing problems stop you—get vibrant prints again! [Canon printer problems](https://www.compandsave.com/blog/posts/canon-printer-problems-and-solutions-guide-compandsave.html) like streaky, dull, or incorrect shades often result from clogged printheads, low ink, or incorrect settings. A Canon printer printing the wrong colors may also be due to air bubbles in cartridges or outdated drivers. Fortunately, these commono printer problems have simple fixes. With the right troubleshooting steps, you can restore vibrant, high-quality prints.
+**In this guide, you’ll find:**
 
-**This guide covers:**
+* How to tell which color is missing
+* Where the grayscale and black-only settings are hidden
+* The cleaning steps Canon recommends, in order
+* When to replace the cartridge, and which one
 
-* Why is Your Canon Printer Not Printing Color
-* Fixes for Canon Printer Printing Wrong Colors
-* Preventing Future Canon Printing Problems
+If your printer isn't printing anything at all, start with [Canon printer not printing](https://www.compandsave.com/blog/posts/canon-printer-not-printing-causes-and-fixes-that-work.html) instead.
 
+## **What Does Your Page Look Like?**
 
+| What you see | Likely cause | Go to |
+| --- | --- | --- |
+| Everything is black and gray | Grayscale or a black-only setting is on | Fix 1 |
+| Black text is fine, but all color is missing | The color cartridge is empty, taped, or clogged | Fixes 2 to 4 |
+| Pink or red tint, and greens look yellow | Cyan (blue) is missing | Fixes 2 to 4 |
+| Green tint, and reds look yellow or orange | Magenta (pink) is missing | Fixes 2 to 4 |
+| Blue or purple tint, and greens look blue | Yellow is missing | Fixes 2 to 4 |
+| White lines through the color | Some nozzles are clogged | Fix 4 |
+| Colors are all there but don't match the screen | Paper setting, or a normal screen difference | Fix 5 |
 
-## **Why Is Your Canon Printer Not Printing Color? (Causes & Diagnosis)**
+A printer mixes every shade from cyan, magenta, and yellow. When one runs out, the whole picture shifts toward the other two. That's why one empty color can make a photo look pink, green, or blue.
 
-A Canon printer may not print color due to hardware malfunctions or software errors. If your Canon printer prints the wrong colors, diagnosing the problem correctly is crucial. Below are the most common causes and how to identify them.
+## **1. Turn Off Grayscale and Black-Only Printing**
 
-### **1. Low or Empty Ink Cartridges**
+This is the fastest fix, so try it first.
 
-Ink depletion or faulty cartridges cause Canon printers to print color issues. Even non-empty cartridges may fail due to dried ink or clogs.
+**In Windows 11:**
 
-**Diagnosis:**
+1. Open **Settings**, then **Bluetooth & devices**, then **Printers & scanners**.
+2. Click your Canon printer, and then click **Printing preferences**.
+3. On the **Main** tab, clear the **Grayscale Printing** check box.
+4. Click **OK**.
 
-* Check ink levels through your printer’s display or Canon’s software.
-* If ink levels are low, replace the cartridges with genuine or high quality compatible Canon ink.
-* Remove the cartridges and inspect them for leaks or damage.
+**On a Mac:**
 
-### **2. Clogged Printhead Nozzles**
+1. Open your file and choose **File**, then **Print**.
+2. If you see a **Black & White** box near the number of copies, clear it.
+3. If you don't, open **Quality & Media**, and clear **Grayscale Printing**.
 
-Ink residue buildup leads to Canon color printing problems, causing missing or faded colors, especially after long inactivity.
+**Check for a black-only setting too.** Canon printers that use one black and one color cartridge can be told to use only one of them. If someone chose Black Only, set it back to use both:
 
-**Diagnosis:**
+* **Newer models, such as the TS3700 series:** On the **Page Setup** tab, click **Print Options**, and check **Print With**.
+* **Older models, such as the MG2500 series:** On the **Maintenance** tab, click **Ink Cartridge Settings**.
 
-* Print a nozzle check test to see if any colors are missing.
-* Use the printer’s built-in cleaning function to unclog the nozzles.
-* If the issue persists, perform a deep cleaning or manually clean the printhead.
+Some apps have their own color setting as well. In Word or your browser, look for **Color** or **Black and white** in the print window.
 
-### **3. Incorrect Printer and Paper Settings**
+## **2. Print a Nozzle Check**
 
-Wrong settings, such as "Grayscale" mode or incorrect paper selection, result in Canon printers printing wrong colors or faded prints.
+The nozzle check prints a small pattern in every color. It shows whether the problem is in the printer or on your computer.
 
-**Diagnosis:**
+1. Load a sheet of plain Letter paper.
+2. On a printer with a touch screen, tap **Setup**, then **Maintenance**, then **Nozzle Check**.
+3. On a small model with no touch screen, use the Setup button. On the TS3700 series, press **Setup** until **1** appears, and then press **Black** or **Color**.
+4. Look at the pattern.
 
-* Open the printer settings and ensure that "Color" mode is selected instead of "Grayscale."
-* Check that the correct paper type is selected in the print settings.
-* Ensure the "High-Quality" setting is enabled for better color accuracy.
+| Nozzle check | What it means |
+| --- | --- |
+| Every color is complete | The printer is fine. Go back to Fix 1, or go to Fix 5. |
+| One color is missing | That ink is out, or its nozzles are blocked. |
+| Lines are broken or have white streaks | The nozzles are partly clogged. |
+| All colors are missing, but black is fine | Check the color cartridge first. |
 
-### **4. Outdated or Corrupt Printer Drivers**
+## **3. Check the Ink and the Cartridges**
 
-Corrupt or outdated drivers disrupt communication, leading to Canon printers printing wrong colors or color printing failure.
+Low ink spoils the nozzle check, so rule it out before you clean anything.
 
-**Diagnosis:**
+1. Check the ink level on the printer's screen or in the Canon software. On a MegaTank printer, look at the tanks themselves.
+2. Open the cover, and take out the cartridge for the missing color.
+3. Make sure the orange tape and all the plastic wrap are gone. Tape or wrap left over the air vent can stop the ink.
+4. Put it back in the right slot, and push until it clicks.
+5. Print the nozzle check again.
 
-* Open "Device Manager" on your computer and check for driver issues.
-* Update or reinstall the drivers from Canon’s official website.
-* Restart your printer and computer after installing new drivers.
+If the ink is out, replace it. If the printer shows an error for the cartridge, see [Canon printer not recognizing ink cartridge](https://www.compandsave.com/blog/posts/canon-printer-not-recognizing-ink-cartridge-how-to-fix-it-fast.html).
 
-### **5. Air Bubbles in Ink Cartridges**
+## **4. Clean the Print Head in Canon's Order**
 
-Trapped air disrupts ink flow, causing inconsistent prints. This often happens after refilling or long printer inactivity.
+Do this only if the ink isn't empty and a color is still missing. Print a nozzle check after each step, and stop when the color comes back.
 
-**Diagnosis:**
+1. Run **Cleaning** once.
+2. If it isn't fixed, run **Cleaning** a second time.
+3. If it still isn't fixed, run **Deep Cleaning** once.
+4. Turn the printer off with its power button, and leave it plugged in for 24 hours.
+5. Run **Deep Cleaning** one more time.
 
-* Remove the ink cartridge and gently shake it to disperse air bubbles.
-* Reinsert the cartridge securely and run a test print.
-* If the issue persists, try running a cleaning cycle to push out trapped air.
+You'll find both options in the printer's **Maintenance** menu. In the Canon software on Windows, you can also choose which ink group to clean. Choose **Color** so you don't waste black ink.
 
-### **6. Third-Party Ink Compatibility Issues**
+Don't keep repeating this. Deep Cleaning uses much more ink than a normal cleaning. If the color hasn't returned after the second one, the next step depends on your printer:
 
-Low quality, non-genuine ink may clog nozzles and cause Canon printers to print the right colors, leading to poor print quality.
+| Your Canon printer | How to tell | What to do next |
+| --- | --- | --- |
+| Two cartridges | One black and one color, such as PG-245 and CL-246 | Replace the color cartridge. The nozzles are built into it, so you get new ones. |
+| Separate ink tanks | One tank per color, such as PGI-280 and CLI-281 | Replace that color's tank if it's low. If it isn't, the print head may be damaged and need service. |
+| MegaTank | Ink bottles and tanks you refill | Refill any low tank, and then run **Ink Flush** or **System Cleaning** once. |
 
-**Diagnosis:**
+**Before an Ink Flush or System Cleaning:** Canon warns that running it with too little ink can damage the printer. Make sure each tank is above the single dot marked on it. It also uses a lot of ink, so treat it as a last step.
 
-* If you’re using third-party ink, switch to genuine or high quality compatible Canon ink cartridges.
-* Run a cleaning cycle to remove any ink residue from the printhead.
-* Check if the problem persists after replacing the cartridges.
+**Should you rinse the print head?** Canon's manual for the TR8600 series says not to rinse or wipe the print head or the ink tanks, because it can cause damage. Try the built-in cleaning first. Our [Canon printhead cleaning guide](https://www.compandsave.com/blog/posts/canon-printhead-cleaning-restore-sharp-vibrant-prints-fast.html) explains your options if you're ready to replace the head anyway.
 
-### **7. Firmware or Software Glitches**
+## **5. Fix Colors That Look Wrong or Dull**
 
-Outdated firmware or software glitches can result in Canon printers not printing color or misaligned prints.
+If the nozzle check is perfect but your colors look off, work through these:
 
-**Diagnosis:**
+* **Match the paper type.** In the print settings, set **Media Type** to the paper you loaded. Photo paper printed as plain paper looks dull.
+* **Check the paper side.** Most photo paper prints on only one side, usually the shiny one.
+* **Raise the quality.** Choose **High** instead of **Standard** or **Draft**.
+* **Reinstall the Canon driver.** If Windows added the printer by itself, it may be using a basic driver. Download the one for your exact model from Canon's website.
+* **Align the print head** if colors look doubled or blurry at the edges.
 
-* Check for firmware updates on Canon’s website.
-* Install updates and restart the printer to apply changes.
-* If necessary, reset the printer to factory settings and reconfigure it.
+Prints rarely match a screen exactly. A screen makes color with light, and a printer makes it with ink.
 
+## **How to Keep Your Canon Printing in Color**
 
-
-## **How to Fix a Canon Printer Printing Wrong Colors: Step-by-Step Guide**
-
-A Canon printer not printing color is a common issue that can occur due to clogged printheads, incorrect settings, or driver problems. If your Canon printer is printing the wrong colors, follow this guide to troubleshoot and resolve the issue.
-
-### **Step#1 Clean Printhead Nozzles to Fix Canon Printer Color Issues**
-
-A clogged printhead is a major cause of Canon printer problems. Dried ink can block nozzles, leading to faded prints or missing colors. Learning [how to clean printhead](https://www.compandsave.com/blog/posts/how-to-clean-printhead-automatic-and-manual-guide-2024.html) properly can restore ink flow and improve print quality.
-
-#### **Manual Printhead Cleaning Method**
-
-* Remove the ink cartridges and take out the printhead.
-* Soak the printhead in warm water for 10–15 minutes.
-* Dry completely and reinstall it.
-
-#### **Automatic Printhead Cleaning via Printer Settings**
-
-* Open the printer menu and select "Maintenance."
-* Choose how to clean the printhead and run a cleaning cycle.
-* Print a test page to check improvements.
-
-#### **Deep Cleaning for Severe Clogging Problems**
-
-* If colors are still missing, perform a deep cleaning through the printer settings.
-* Run another nozzle check after cleaning.
-* If the issue persists, consider replacing the printhead.
-
-### **Step#2 Check & Replace Canon Printer Ink Cartridges**
-
-Faulty or empty cartridges can cause a Canon printer not to print the right colors. Checking and replacing them ensures consistent print quality.
-
-#### **Checking Ink Levels Accurately**
-
-* Open the Canon printer utility on your computer.
-* Check the ink levels under the "Maintenance" tab.
-* If a cartridge is low or empty, replace it.
-
-#### **Proper Method to Replace Faulty or Empty Cartridges**
-
-* Turn off the printer and open the ink compartment.
-* Remove the empty cartridge and insert a new one securely.
-* Run a test print to verify the color output.
-
-#### **Why Using Original Canon Ink Is Important**
-
-* Low quality third-party ink can cause Canon printers to print the wrong colors.
-* Genuine or high quality compatible Canon ink prevents clogs and improves print quality.
-
-### **Step#3 Update or Reinstall Canon Printer Drivers**
-
-Outdated drivers can lead to [Canon printer problems](https://www.compandsave.com/blog/posts/canon-printer-problems-and-solutions-guide-compandsave.html) and affect color accuracy. Updating or reinstalling them can resolve printing issues.
-
-#### **Steps to Update Canon Printer Drivers**
-
-* Visit Canon’s official website and find your printer model.
-* Download the latest drivers for your operating system.
-* Install the updated drivers and restart your printer.
-
-#### **How to Uninstall & Reinstall Printer Drivers**
-
-* Open "Device Manager" on your computer.
-* Locate your Canon printer, right-click, and select "Uninstall."
-* Restart your system and reinstall the drivers from Canon’s website.
-
-#### **Checking for Software & Firmware Updates**
-
-* Open Canon’s printer software and check for firmware updates.
-* Install any available updates to improve performance.
-* Restart the printer to apply the changes.
-
-### **Step#4 Adjust Canon Printer Settings for Correct Color Printing**
-
-Incorrect settings can result in a Canon printer not printing color correctly. Adjusting them ensures accurate color output.
-
-#### **Ensuring Correct Color Mode Selection**
-
-* Open the print settings before printing a document.
-* Make sure "Color" mode is selected instead of "Grayscale."
-
-#### **Resetting Printer Settings to Default**
-
-* If print quality issues persist, reset all settings to default.
-* This can be done through the printer’s menu under "Restore Default Settings."
-
-#### **Choosing the Right Paper Type for Printing**
-
-* Select the correct paper type in the print settings (e.g., Glossy, Matte).
-* Using the wrong paper type may cause Canon printer printing wrong colors.
-
-### **Step#5 Remove Air Bubbles from Canon Printer Ink Cartridges**
-
-Trapped air bubbles can block ink flow, causing faded or missing colors. Removing them can fix the Canon printer not printing right colors.
-
-#### **How Air Bubbles Affect Color Printing**
-
-* Air pockets prevent ink from reaching the printhead.
-* This leads to uneven prints and missing colors.
-
-#### **Step-by-Step Guide to Remove Trapped Air**
-
-* Remove the ink cartridge and gently shake it.
-* Reinstall the cartridge and run a cleaning cycle.
-* Print a test page to check color output.
-
-### **Step#6 Fix Canon Printer Printing Wrong Colors**
-
-You might ask, “My Canon printer prints wrong colors, what should I do?” It may need color calibration. Aligning the colors ensures accurate printing.
-
-#### **Identifying Color Misalignment Issues**
-
-* Print a color test page and check if colors are shifted.
-* Misaligned colors appear streaky or incorrect.
-
-
-### **Running a Color Calibration Test**
-
-* Open the printer settings and select "Calibration."
-* Run the calibration test and check the results.
-
-#### **Adjusting Color Balance in Printer Settings**
-
-* Open the "Color Adjustment" tab in printer settings.
-* Manually adjust color intensity if needed.
-
-### **Step#7 Advanced Fixes for Persistent Canon Printer Color Issues**
-
-If the Canon printer still won’t print colors, try a factory reset, firmware update, or professional support to fix the Canon printer printing wrong colors problems.
-
-#### **Performing a Factory Reset on the Canon Printer**
-
-* Press the "Setup" or "Menu" button on your printer.
-* Navigate to "Device Settings" and select "Reset."
-* Choose "Reset All" or "Factory Reset."
-* Confirm and wait for the printer to restart.
-
-#### **When to Contact Canon Support**
-
-* Persistent missing or incorrect colors.
-* Hardware-related issues, such as a faulty printhead.
-* Error messages that won’t clear.
-
-If your Canon printer prints the wrong colors even after troubleshooting, professional support may be required.
-
-
-
-## **How to Prevent Canon Printer Not Printing Colors in the Future?**
-
-Preventing Canon printer not printing colors ensures reliability. Poor upkeep and outdated software cause Canon printer printing wrong colors problems. Regular maintenance helps avoid Canon printer problems.
-
-**1. Regularly Clean Printhead & Perform Maintenance**
-
-Cleaning the printhead prevents clogs that cause Canon printers not to print color issues. Run automatic cleaning through printer settings or clean manually if needed.
-
-**2. Use High-Quality Paper & Genuine Canon Ink**
-
-Low-quality ink and paper can cause a Canon printer to print wrong colors or faded prints. Always use genuine Canon ink and recommended paper for optimal results.
-
-**3. Avoid Long Periods of Printer Inactivity**
-
-Infrequent use can dry out ink and clog nozzles, leading to Canon printers not printing the right colors. Print a test page weekly and store the printer in a dust-free area.
-
-**4. Keep Printer Software & Drivers Up to Date**
-
-Outdated drivers or firmware can cause Canon color printing problems. Regularly check for updates on Canon’s official website to ensure smooth performance.
-
-**5. Replace Expired Cartridges**
-
-Old or dried-up ink cartridges may result in poor color output. Always replace them on time with genuine Canon products to prevent print quality issues.
-
-
+* Print a page with some color every week or two. Canon suggests using its inkjets at least once a month.
+* Turn the printer off with its power button, not at a power strip. That lets it cap the print head.
+* Replace a color when it runs low, before it's completely empty.
+* If your printer uses two cartridges, leave both in, even if you print only in black.
 
 ## **Conclusion**
 
-Solving Canon printer not printing color issues requires checking ink levels, updating drivers, and using high quality Canon ink cartridges. Ignoring these steps can lead to ongoing Canon printer printing wrong colors problems. Regular maintenance helps prevent [Canon printer problems](https://www.compandsave.com/blog/posts/canon-printer-problems-and-solutions-guide-compandsave.html) and ensures high-quality prints.
+When a Canon printer stops printing color, start with the Grayscale setting and a nozzle check. They tell you whether to fix a setting, replace a cartridge, or clean the print head. If one color won't come back after two deep cleanings, new ink is usually the next step on a two-cartridge PIXMA.
 
-Simple habits like keeping drivers updated, avoiding long inactivity, and using the right paper reduce Canon printing problems. If the Canon printer prints the wrong colors after troubleshooting, try advanced fixes like a factory reset or firmware update.
+CompAndSave carries [Canon ink](https://www.compandsave.com/canon) for most PIXMA printers, including the [PG-245XL and CL-246XL combo pack](https://www.compandsave.com/canon/245xl-246xl-ink-pg-245xl-cl-246xl-2-combo) and the [PGI-280XXL and CLI-281XXL set](https://www.compandsave.com/canon/280-281-xxl-ink-cartridges/pgi-280xxl-cli-281xxl-5-combo).
 
-Maintain print quality—check Canon’s official support for quick solutions!
+## **Frequently Asked Questions**
 
+### **1. Why is my Canon printer only printing in black?**
 
+Grayscale Printing or a black-only setting is usually on. Turn both off, and then print a nozzle check. If the color blocks are missing there too, the color cartridge is empty or clogged.
 
-## **Frequently Asked Questions:**
+### **2. Why is my Canon printer not printing color when the ink is full?**
 
-**1. Will resetting my printer fix all color printing issues?**
+The nozzles may be clogged, or tape may still be on the cartridge. Check for tape, and then run Cleaning up to twice. A cartridge that sat for months can also dry out while it still has ink.
 
-Not always. A reset may resolve minor Canon color printing problems, but deeper issues like clogged printheads or outdated drivers may need cleaning cycles, software updates, or firmware fixes.
+### **3. Why is my Canon printer printing the wrong colors?**
 
-**2. Does my Canon printer need regular maintenance?**
+One color is probably missing. A pink tint points to cyan, a green tint points to magenta, and a blue tint points to yellow. Print a nozzle check to confirm it.
 
-Yes, skipping maintenance can cause [common printer problems](https://www.compandsave.com/blog/posts/common-printer-problems-and-solutions-compandsave-2024.html) like clogged nozzles, faded prints, or misalignment. Regular cleaning, using genuine ink, and updating software ensure consistent and accurate color output.
+### **4. Can I print in color if the black cartridge is empty?**
 
-**3. Can poor paper quality affect color printing?**
+Sometimes. On some two-cartridge models, you can set the printer to use only the color cartridge until you replace the black one. Leave the empty cartridge in, because the printer won't print with one missing.
 
-Yes, using low-quality paper can lead to my Canon printer prints wrong colors, smudging, or uneven ink absorption. High-quality, compatible paper helps maintain color accuracy and prevents ink from bleeding.
+### **5. How many times should I run a cleaning?**
 
+Run a normal cleaning up to two times, and a deep cleaning up to two times with a 24-hour rest in between. More than that mostly wastes ink.
 
+## **Related Articles**
 
-## **Related Articles:**
+[Canon Printer Not Printing? Causes and Fixes That Work](https://www.compandsave.com/blog/posts/canon-printer-not-printing-causes-and-fixes-that-work.html)
 
-[Canon Printer Problems And Solutions](https://www.compandsave.com/blog/posts/canon-printer-problems-and-solutions-guide-compandsave.html)
+[Canon Printer Not Printing Black? Solve It in Minutes](https://www.compandsave.com/blog/posts/canon-printer-not-printing-black-solve-it-in-minutes.html)
 
-[Common Printer Problems And Solutions](https://www.compandsave.com/blog/posts/common-printer-problems-and-solutions-compandsave-2024.html)
-
-[How to Clean Printhead: Automatic and Manual](https://www.compandsave.com/blog/posts/how-to-clean-printhead-automatic-and-manual-guide-2024.html)
+[Canon Printhead Cleaning: Restore Sharp, Vibrant Prints Fast](https://www.compandsave.com/blog/posts/canon-printhead-cleaning-restore-sharp-vibrant-prints-fast.html)
